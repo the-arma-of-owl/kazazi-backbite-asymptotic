@@ -1,6 +1,6 @@
 # Backbite reconfiguration of Hamiltonian paths: the minimum-degree threshold is asymptotically $n/2$
 
-*Efe Çam — with AI assistance (see "How this was produced" at the end). Version 1.2, 29 November 2026 (v1.1 plus precision fixes from an independent audit; see `CHANGELOG.md`).*
+*Efe Çam — with AI assistance (see "How this was produced" at the end). Version 1.2, 29 November 2026 (v1.1 plus precision fixes from an independent audit, and a complete Lean formalization; see `CHANGELOG.md`).*
 
 ## Abstract
 
@@ -10,7 +10,7 @@ We prove the conjecture asymptotically:
 
 > **Theorem 1.** For every $\gamma>0$ there is $n_0(\gamma)$ such that every graph $G$ on $n\ge n_0(\gamma)$ vertices with $\delta(G)\ge(1/2+\gamma)n$ has a connected backbite reconfiguration graph $R(G)$.
 
-Together with Kazazi's construction, the minimum-degree threshold for connectivity of $R(G)$ is therefore $n/2+o(n)$. The main new tool is a *vertex-extension lemma* (Lemma 3). It says that connectivity of $R$ survives adding one vertex of large degree to a graph of minimum degree a little above half its order. We also report computations:
+Together with Kazazi's construction, the minimum-degree threshold for connectivity of $R(G)$ is therefore $n/2+o(n)$. The whole proof of Theorem 1 has been formalized in Lean 4 and is checked by the Lean kernel, using only the standard axioms (`lean/` in the repository). The main new tool is a *vertex-extension lemma* (Lemma 3). It says that connectivity of $R$ survives adding one vertex of large degree to a graph of minimum degree a little above half its order. We also report computations:
 
 - Conjecture 7.8 holds for all $n\le 12$.
 - A stronger "fixed-endpoint" (Pósa-rotation) version holds for all $n\le 10$ and fails just below the Dirac threshold.
@@ -165,7 +165,7 @@ Hence $R(G)=\mathcal K$ is connected. $\square$
 
 ## 4. A typical core
 
-We use two standard tools.
+Besides Dirac's theorem [D], we use two standard tools.
 
 **Hoeffding [H, §6].** Let $X$ be the number of marked elements in a uniform random sample without replacement of size $q\ge 1$ from a finite population. Then $\Pr[X\le\mathbb E X-u]\le e^{-2u^2/q}$ for every $u\ge 0$.
 
@@ -313,6 +313,7 @@ This note was produced with AI assistance and then checked.
   - filled in details (e.g. the multiplicity and Euler-trail argument and the probability estimates);
   - wrote this text.
 - **Independent checks.** A separate Claude instance, with no access to the reasoning above, refereed v1 adversarially and re-ran the computations with its own code; see `VERIFICATION.md`. GPT-6.2 Sol refereed v1 independently; see `REVIEW_GPT-6.2-Sol.md`. Both found the proof of Theorem 1 correct.
-- **Audit of v1.1 (29 Nov 2026).** A further Claude (Opus) instance re-derived the proof of Theorem 1 step by step and recomputed every figure of §6 with its own code, including the full $n=12$ containment test. It found no mathematical error, only the precision fixes listed for v1.2 in `CHANGELOG.md`; see `verification/audit_2026-11-29/`.Their minor fixes, and the corrections they found in §6 and the remarks, are incorporated in v1.1 (`CHANGELOG.md`).
+- **Audit of v1.1 (29 Nov 2026).** A further Claude (Opus) instance re-derived the proof of Theorem 1 step by step and recomputed every figure of §6 with its own code, including the full $n=12$ containment test. It found no mathematical error, only the precision fixes listed for v1.2 in `CHANGELOG.md`; see `verification/audit_2026-11-29/`.
+- **Lean formalization.** Claude (Opus 5.5) agents formalized Theorem 1 and every lemma it uses in Lean 4 with Mathlib (`lean/`). The Lean kernel checks the whole proof, using only the standard axioms. The coordinating Claude session checked that the Lean statement of Theorem 1 and the underlying definitions match this paper.Their minor fixes, and the corrections they found in §6 and the remarks, are incorporated in v1.1 (`CHANGELOG.md`).
 
 Errors are possible. Corrections are welcome via GitHub issues.

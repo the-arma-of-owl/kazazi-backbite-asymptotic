@@ -12,7 +12,7 @@ A. Kazazi ([arXiv:2610.05068](https://arxiv.org/abs/2610.05068), Oct 2026) prove
 
 So the minimum-degree threshold is $n/2+o(n)$. This improves the proven ratio from $2/3$ to the conjectured $1/2$, asymptotically. The exact conjecture ($\delta\ge n/2$ for every $n$) remains open.
 
-**Key new tool: the vertex-extension lemma.** If $\delta(H)\ge |H|/2+2$ and $R(H)$ is connected, then adding a vertex with at least $|H|/2+2$ neighbours in $H$ keeps $R$ connected. This lemma is fully proved in Lean 4 ([`lean/`](lean/)), as are Lemma 1, Facts A and B, and the Hamiltonicity example below. Theorem 1 itself is not formalized.
+**Key new tool: the vertex-extension lemma.** If $\delta(H)\ge |H|/2+2$ and $R(H)$ is connected, then adding a vertex with at least $|H|/2+2$ neighbours in $H$ keeps $R$ connected. **The whole proof is machine-checked.** Theorem 1 and every lemma it uses are fully proved in Lean 4 with Mathlib ([`lean/`](lean/)), using only the standard axioms. These are Lemmas 1–4, the Erdős box theorem, Hoeffding's inequality for sampling without replacement and Dirac's theorem. Facts A and B and the Hamiltonicity example below are formalized too.
 
 The proof has three further ingredients:
 
@@ -41,7 +41,7 @@ Ayrıca bilgisayarla şunları gösterdik:
 - Hamilton döngüsü olması tek başına yetmez; $n=10$'da bir örnek var.
 - Daha güçlü bir "sabit uçlu" sürüm $n\le 10$'da doğrudur ve $n/2$'nin hemen altında bozulur. Bunu yeni bir sanı olarak öneriyoruz.
 
-Sonlu hesapları GPT-6.2 Astra da kendi koduyla ve kısmen farklı yöntemlerle yeniden doğruladı (`verification/astra/`). İspatın yeni anahtar lemması (Lemma 3, tepe ekleme) Lean 4'te eksiksiz doğrulandı. Lemma 1, Olgu A, Olgu B ve "Hamilton yetmez" örneği de Lean'de doğrulandı (`lean/`). Teorem 1'in tamamı Lean'e geçirilmedi.
+Sonlu hesapları GPT-6.2 Astra da kendi koduyla ve kısmen farklı yöntemlerle yeniden doğruladı (`verification/astra/`). Teorem 1'in ispatı, kullandığı bütün lemmalarla birlikte Lean 4'te eksiksiz kanıtlandı ve yalnız standart aksiyomları kullanıyor. Bu lemmalar Lemma 1–4, Erdős kutu teoremi, örneklemede Hoeffding eşitsizliği ve Dirac teoremi. Olgu A, Olgu B ve "Hamilton yetmez" örneği de Lean'de doğrulandı (`lean/`).
 
 ## How this was produced
 
@@ -55,7 +55,7 @@ Sonlu hesapları GPT-6.2 Astra da kendi koduyla ve kısmen farklı yöntemlerle 
   - a descent over all $12!/2$ orderings showing that the ladder and $d_{13}$ are forcing.
 
   It does not referee the written proof of Theorem 1. The package and our re-run are in [`verification/astra/`](verification/astra/).
-- **Lean.** A Claude (Opus 5.5) agent wrote the Lean 4 formalization in [`lean/`](lean/). The coordinating Claude session then audited it:
+- **Lean.** Claude (Opus 5.5) agents wrote the Lean 4 formalization in [`lean/`](lean/) in two steps. The first covered the definitions, Lemmas 1 and 3, Facts A and B and the Hamiltonicity example. The second, on 29 Nov 2026, covered Theorem 1 itself: Lemma 2, the Erdős box theorem, Hoeffding, Dirac, Lemma 4 and §5 ([`lean/KazaziLean/Thm1/`](lean/KazaziLean/Thm1/)). The coordinating Claude session audited both parts:
   - compared the definitions and statements with the paper;
   - checked the code for `sorry`, extra axioms and `native_decide`;
   - rebuilt it from scratch.

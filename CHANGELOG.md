@@ -2,12 +2,16 @@
 
 ## v1.2 (29 Nov 2026)
 
-None of these changes affects the mathematics. They come from an independent audit of v1.1 ([`verification/audit_2026-11-29/`](verification/audit_2026-11-29/)). The audit re-derived the proof of Theorem 1, recomputed every figure of §6 with its own code (including the containment test on all 495,369,040 graphs at $n=12$) and found no mathematical error.
+None of these changes affects the mathematics.
+
+- **Lean: Theorem 1 is fully formalized.** [`lean/KazaziLean/Thm1/`](lean/KazaziLean/Thm1/) proves Theorem 1 (`theorem1`) and everything it uses that was not formalized before: Lemma 2, the Erdős box theorem, Hoeffding's inequality for sampling without replacement, Dirac's theorem, Lemma 4 and the §5 assembly. It uses only the standard axioms. The formalization found no error in the proof; [`lean/THM1_PLAN.md`](lean/THM1_PLAN.md) §1 lists minor remarks.
+- **Independent audit.** [`verification/audit_2026-11-29/`](verification/audit_2026-11-29/) re-derived the proof of Theorem 1 and recomputed every figure of §6 with its own code, including the containment test on all 495,369,040 graphs at $n=12$. It found no mathematical error. The text fixes below come from it.
 
 - **§6.1.** The 400-graph brute-force cross-check of the containment test was at $n=8$; the text now says so. The audit's full $n=12$ rerun is reported: $P_{12}^2$ and the ladder already cover every graph, so $d_{13}$ is not needed.
 - **§6.4.** The $n=11$ sample is the deterministic `geng` res/mod slices $0,5,\dots,35$ of 400, not a random sample. The fixed-endpoint property also fails at $n=5$, $\delta=2$ (2 graphs).
 - **Remark 2.** [KPS] proves irreducibility with switches of size at most 10.
-- **How this was produced.** Added the audit.
+- **§4.** Dirac's theorem, used in Lemma 4, is now named next to the two standard tools.
+- **Abstract, How this was produced.** Added the Lean formalization and the audit.
 
 ## After v1.1 (26 Nov 2026)
 
