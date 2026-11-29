@@ -1,0 +1,360 @@
+FAIL G?`vvo b=0 deg_b=3 ham=0 paths=24 comps=2 comps[size:pred:front]: 12:10:e 12:10:e
+FAIL G?`vvo b=1 deg_b=3 ham=0 paths=32 comps=4 comps[size:pred:front]: 8:80:1d 8:20:1d 8:20:1d 8:40:1d
+FAIL G?`vvo b=2 deg_b=3 ham=0 paths=32 comps=4 comps[size:pred:front]: 8:80:1b 8:20:1b 8:20:1b 8:40:1b
+FAIL G?`vvo b=3 deg_b=3 ham=0 paths=32 comps=4 comps[size:pred:front]: 8:80:17 8:20:17 8:20:17 8:40:17
+FAIL G?`vvo b=4 deg_b=3 ham=0 paths=24 comps=2 comps[size:pred:front]: 12:1:e 12:1:e
+FAIL G?`vvw b=0 deg_b=3 ham=0 paths=24 comps=2 comps[size:pred:front]: 12:10:e 12:10:e
+FAIL G?`vvw b=1 deg_b=3 ham=0 paths=32 comps=4 comps[size:pred:front]: 8:80:1d 8:20:1d 8:20:1d 8:40:1d
+FAIL G?`vvw b=2 deg_b=3 ham=0 paths=32 comps=4 comps[size:pred:front]: 8:80:1b 8:20:1b 8:20:1b 8:40:1b
+FAIL G?`vvw b=3 deg_b=3 ham=0 paths=32 comps=4 comps[size:pred:front]: 8:80:17 8:20:17 8:20:17 8:40:17
+FAIL G?`vvw b=4 deg_b=3 ham=0 paths=24 comps=2 comps[size:pred:front]: 12:1:e 12:1:e
+FAIL G?`vvs b=0 deg_b=3 ham=0 paths=24 comps=2 comps[size:pred:front]: 12:10:e 12:10:e
+FAIL G?`vvs b=1 deg_b=3 ham=0 paths=32 comps=4 comps[size:pred:front]: 8:80:1d 8:20:1d 8:20:1d 8:40:1d
+FAIL G?`vvs b=2 deg_b=3 ham=0 paths=32 comps=4 comps[size:pred:front]: 8:80:1b 8:20:1b 8:20:1b 8:40:1b
+FAIL G?`vvs b=3 deg_b=3 ham=0 paths=32 comps=4 comps[size:pred:front]: 8:80:17 8:20:17 8:20:17 8:40:17
+FAIL G?`vvs b=4 deg_b=3 ham=0 paths=24 comps=2 comps[size:pred:front]: 12:1:e 12:1:e
+FAIL G?`vv{ b=0 deg_b=3 ham=0 paths=24 comps=2 comps[size:pred:front]: 12:10:e 12:10:e
+FAIL G?`vv{ b=1 deg_b=3 ham=0 paths=32 comps=4 comps[size:pred:front]: 8:80:1d 8:20:1d 8:20:1d 8:40:1d
+FAIL G?`vv{ b=2 deg_b=3 ham=0 paths=32 comps=4 comps[size:pred:front]: 8:80:1b 8:20:1b 8:20:1b 8:40:1b
+FAIL G?`vv{ b=3 deg_b=3 ham=0 paths=32 comps=4 comps[size:pred:front]: 8:80:17 8:20:17 8:20:17 8:40:17
+FAIL G?`vv{ b=4 deg_b=3 ham=0 paths=24 comps=2 comps[size:pred:front]: 12:1:e 12:1:e
+FAIL G?`v~w b=0 deg_b=3 ham=0 paths=24 comps=2 comps[size:pred:front]: 12:10:e 12:10:e
+FAIL G?`v~w b=1 deg_b=3 ham=0 paths=32 comps=4 comps[size:pred:front]: 8:80:1d 8:20:1d 8:20:1d 8:40:1d
+FAIL G?`v~w b=2 deg_b=3 ham=0 paths=32 comps=4 comps[size:pred:front]: 8:80:1b 8:20:1b 8:20:1b 8:40:1b
+FAIL G?`v~w b=3 deg_b=3 ham=0 paths=32 comps=4 comps[size:pred:front]: 8:80:17 8:20:17 8:20:17 8:40:17
+FAIL G?`v~w b=4 deg_b=3 ham=0 paths=24 comps=2 comps[size:pred:front]: 12:1:e 12:1:e
+FAIL G?`v~{ b=0 deg_b=3 ham=0 paths=24 comps=2 comps[size:pred:front]: 12:10:e 12:10:e
+FAIL G?`v~{ b=1 deg_b=3 ham=0 paths=32 comps=4 comps[size:pred:front]: 8:80:1d 8:20:1d 8:20:1d 8:40:1d
+FAIL G?`v~{ b=2 deg_b=3 ham=0 paths=32 comps=4 comps[size:pred:front]: 8:80:1b 8:20:1b 8:20:1b 8:40:1b
+FAIL G?`v~{ b=3 deg_b=3 ham=0 paths=32 comps=4 comps[size:pred:front]: 8:80:17 8:20:17 8:20:17 8:40:17
+FAIL G?`v~{ b=4 deg_b=3 ham=0 paths=24 comps=2 comps[size:pred:front]: 12:1:e 12:1:e
+FAIL G?brvo b=0 deg_b=3 ham=0 paths=24 comps=2 comps[size:pred:front]: 12:10:e 12:10:e
+FAIL G?brvo b=1 deg_b=3 ham=0 paths=40 comps=3 comps[size:pred:front]: 12:80:1d 14:20:1d 14:40:1d
+FAIL G?brvo b=2 deg_b=3 ham=0 paths=40 comps=3 comps[size:pred:front]: 12:80:1b 14:20:1b 14:40:1b
+FAIL G?brvo b=3 deg_b=3 ham=0 paths=40 comps=3 comps[size:pred:front]: 12:80:17 14:20:17 14:40:17
+FAIL G?brvo b=4 deg_b=3 ham=0 paths=24 comps=2 comps[size:pred:front]: 12:1:e 12:1:e
+FAIL G?brvw b=0 deg_b=3 ham=0 paths=24 comps=2 comps[size:pred:front]: 12:10:e 12:10:e
+FAIL G?brvw b=1 deg_b=3 ham=0 paths=40 comps=3 comps[size:pred:front]: 12:80:1d 14:20:1d 14:40:1d
+FAIL G?brvw b=2 deg_b=3 ham=0 paths=40 comps=3 comps[size:pred:front]: 12:80:1b 14:20:1b 14:40:1b
+FAIL G?brvw b=3 deg_b=3 ham=0 paths=40 comps=3 comps[size:pred:front]: 12:80:17 14:20:17 14:40:17
+FAIL G?brvw b=4 deg_b=3 ham=0 paths=24 comps=2 comps[size:pred:front]: 12:1:e 12:1:e
+FAIL G?brv{ b=0 deg_b=3 ham=0 paths=24 comps=2 comps[size:pred:front]: 12:10:e 12:10:e
+FAIL G?brv{ b=1 deg_b=3 ham=0 paths=40 comps=3 comps[size:pred:front]: 12:80:1d 14:20:1d 14:40:1d
+FAIL G?brv{ b=2 deg_b=3 ham=0 paths=40 comps=3 comps[size:pred:front]: 12:80:1b 14:20:1b 14:40:1b
+FAIL G?brv{ b=3 deg_b=3 ham=0 paths=40 comps=3 comps[size:pred:front]: 12:80:17 14:20:17 14:40:17
+FAIL G?brv{ b=4 deg_b=3 ham=0 paths=24 comps=2 comps[size:pred:front]: 12:1:e 12:1:e
+FAIL G?bvvo b=0 deg_b=4 ham=0 paths=24 comps=2 comps[size:pred:front]: 12:10:e 12:10:e
+FAIL G?bvvo b=1 deg_b=3 ham=0 paths=52 comps=3 comps[size:pred:front]: 16:80:1d 20:20:1d 16:40:1d
+FAIL G?bvvo b=2 deg_b=3 ham=0 paths=52 comps=3 comps[size:pred:front]: 16:80:1b 20:20:1b 16:40:1b
+FAIL G?bvvo b=3 deg_b=3 ham=0 paths=52 comps=3 comps[size:pred:front]: 16:80:17 20:20:17 16:40:17
+FAIL G?bvvo b=4 deg_b=3 ham=0 paths=36 comps=3 comps[size:pred:front]: 12:1:e 12:1:e 12:1:e
+FAIL G?bvrw b=0 deg_b=3 ham=0 paths=24 comps=2 comps[size:pred:front]: 12:10:e 12:10:e
+FAIL G?bvrw b=1 deg_b=3 ham=0 paths=40 comps=3 comps[size:pred:front]: 14:80:1d 14:20:1d 12:40:1d
+FAIL G?bvrw b=2 deg_b=3 ham=0 paths=40 comps=3 comps[size:pred:front]: 14:80:1b 14:20:1b 12:40:1b
+FAIL G?bvrw b=3 deg_b=3 ham=0 paths=40 comps=3 comps[size:pred:front]: 14:80:17 14:20:17 12:40:17
+FAIL G?bvrw b=4 deg_b=3 ham=0 paths=24 comps=2 comps[size:pred:front]: 12:1:e 12:1:e
+FAIL G?bvvw b=0 deg_b=4 ham=0 paths=24 comps=2 comps[size:pred:front]: 12:10:e 12:10:e
+FAIL G?bvvw b=1 deg_b=3 ham=0 paths=52 comps=3 comps[size:pred:front]: 16:80:1d 20:20:1d 16:40:1d
+FAIL G?bvvw b=2 deg_b=3 ham=0 paths=52 comps=3 comps[size:pred:front]: 16:80:1b 20:20:1b 16:40:1b
+FAIL G?bvvw b=3 deg_b=3 ham=0 paths=52 comps=3 comps[size:pred:front]: 16:80:17 20:20:17 16:40:17
+FAIL G?bvvw b=4 deg_b=3 ham=0 paths=36 comps=3 comps[size:pred:front]: 12:1:e 12:1:e 12:1:e
+FAIL G?bvvs b=0 deg_b=4 ham=0 paths=24 comps=2 comps[size:pred:front]: 12:10:e 12:10:e
+FAIL G?bvvs b=1 deg_b=3 ham=0 paths=52 comps=3 comps[size:pred:front]: 16:80:1d 20:20:1d 16:40:1d
+FAIL G?bvvs b=2 deg_b=3 ham=0 paths=52 comps=3 comps[size:pred:front]: 16:80:1b 20:20:1b 16:40:1b
+FAIL G?bvvs b=3 deg_b=3 ham=0 paths=52 comps=3 comps[size:pred:front]: 16:80:17 20:20:17 16:40:17
+FAIL G?bvvs b=4 deg_b=3 ham=0 paths=36 comps=3 comps[size:pred:front]: 12:1:e 12:1:e 12:1:e
+FAIL G?bvr{ b=0 deg_b=3 ham=0 paths=24 comps=2 comps[size:pred:front]: 12:10:e 12:10:e
+FAIL G?bvr{ b=1 deg_b=3 ham=0 paths=40 comps=3 comps[size:pred:front]: 14:80:1d 14:20:1d 12:40:1d
+FAIL G?bvr{ b=2 deg_b=3 ham=0 paths=40 comps=3 comps[size:pred:front]: 14:80:1b 14:20:1b 12:40:1b
+FAIL G?bvr{ b=3 deg_b=3 ham=0 paths=40 comps=3 comps[size:pred:front]: 14:80:17 14:20:17 12:40:17
+FAIL G?bvr{ b=4 deg_b=3 ham=0 paths=24 comps=2 comps[size:pred:front]: 12:1:e 12:1:e
+FAIL G?bvv{ b=0 deg_b=4 ham=0 paths=24 comps=2 comps[size:pred:front]: 12:10:e 12:10:e
+FAIL G?bvv{ b=1 deg_b=3 ham=0 paths=52 comps=3 comps[size:pred:front]: 16:80:1d 20:20:1d 16:40:1d
+FAIL G?bvv{ b=2 deg_b=3 ham=0 paths=52 comps=3 comps[size:pred:front]: 16:80:1b 20:20:1b 16:40:1b
+FAIL G?bvv{ b=3 deg_b=3 ham=0 paths=52 comps=3 comps[size:pred:front]: 16:80:17 20:20:17 16:40:17
+FAIL G?bvv{ b=4 deg_b=3 ham=0 paths=36 comps=3 comps[size:pred:front]: 12:1:e 12:1:e 12:1:e
+FAIL G?br~{ b=0 deg_b=3 ham=0 paths=24 comps=2 comps[size:pred:front]: 12:10:e 12:10:e
+FAIL G?br~{ b=1 deg_b=3 ham=0 paths=40 comps=3 comps[size:pred:front]: 12:80:1d 14:20:1d 14:40:1d
+FAIL G?br~{ b=2 deg_b=3 ham=0 paths=40 comps=3 comps[size:pred:front]: 12:80:1b 14:20:1b 14:40:1b
+FAIL G?br~{ b=3 deg_b=3 ham=0 paths=40 comps=3 comps[size:pred:front]: 12:80:17 14:20:17 14:40:17
+FAIL G?br~{ b=4 deg_b=3 ham=0 paths=24 comps=2 comps[size:pred:front]: 12:1:e 12:1:e
+FAIL G?bv~{ b=0 deg_b=4 ham=0 paths=24 comps=2 comps[size:pred:front]: 12:10:e 12:10:e
+FAIL G?bv~{ b=1 deg_b=3 ham=0 paths=52 comps=3 comps[size:pred:front]: 16:80:1d 20:20:1d 16:40:1d
+FAIL G?bv~{ b=2 deg_b=3 ham=0 paths=52 comps=3 comps[size:pred:front]: 16:80:1b 20:20:1b 16:40:1b
+FAIL G?bv~{ b=3 deg_b=3 ham=0 paths=52 comps=3 comps[size:pred:front]: 16:80:17 20:20:17 16:40:17
+FAIL G?bv~{ b=4 deg_b=3 ham=0 paths=36 comps=3 comps[size:pred:front]: 12:1:e 12:1:e 12:1:e
+FAIL G?b~vo b=0 deg_b=4 ham=0 paths=36 comps=3 comps[size:pred:front]: 12:10:e 12:10:e 12:10:e
+FAIL G?b~vo b=1 deg_b=3 ham=0 paths=72 comps=3 comps[size:pred:front]: 24:80:1d 24:40:1d 24:20:1d
+FAIL G?b~vo b=2 deg_b=3 ham=0 paths=72 comps=3 comps[size:pred:front]: 24:80:1b 24:40:1b 24:20:1b
+FAIL G?b~vo b=3 deg_b=3 ham=0 paths=72 comps=3 comps[size:pred:front]: 24:80:17 24:40:17 24:20:17
+FAIL G?b~vo b=4 deg_b=4 ham=0 paths=36 comps=3 comps[size:pred:front]: 12:1:e 12:1:e 12:1:e
+FAIL G?b~vw b=0 deg_b=4 ham=0 paths=36 comps=3 comps[size:pred:front]: 12:10:e 12:10:e 12:10:e
+FAIL G?b~vw b=1 deg_b=3 ham=0 paths=72 comps=3 comps[size:pred:front]: 24:80:1d 24:40:1d 24:20:1d
+FAIL G?b~vw b=2 deg_b=3 ham=0 paths=72 comps=3 comps[size:pred:front]: 24:80:1b 24:40:1b 24:20:1b
+FAIL G?b~vw b=3 deg_b=3 ham=0 paths=72 comps=3 comps[size:pred:front]: 24:80:17 24:40:17 24:20:17
+FAIL G?b~vw b=4 deg_b=4 ham=0 paths=36 comps=3 comps[size:pred:front]: 12:1:e 12:1:e 12:1:e
+FAIL G?b~vk b=0 deg_b=4 ham=0 paths=24 comps=2 comps[size:pred:front]: 12:10:e 12:10:e
+FAIL G?b~vk b=1 deg_b=3 ham=0 paths=52 comps=3 comps[size:pred:front]: 20:80:1d 16:40:1d 16:20:1d
+FAIL G?b~vk b=2 deg_b=3 ham=0 paths=52 comps=3 comps[size:pred:front]: 20:80:1b 16:40:1b 16:20:1b
+FAIL G?b~vk b=3 deg_b=3 ham=0 paths=52 comps=3 comps[size:pred:front]: 20:80:17 16:40:17 16:20:17
+FAIL G?b~vk b=4 deg_b=3 ham=0 paths=36 comps=3 comps[size:pred:front]: 12:1:e 12:1:e 12:1:e
+FAIL G?b~v{ b=0 deg_b=4 ham=0 paths=36 comps=3 comps[size:pred:front]: 12:10:e 12:10:e 12:10:e
+FAIL G?b~v{ b=1 deg_b=3 ham=0 paths=72 comps=3 comps[size:pred:front]: 24:80:1d 24:40:1d 24:20:1d
+FAIL G?b~v{ b=2 deg_b=3 ham=0 paths=72 comps=3 comps[size:pred:front]: 24:80:1b 24:40:1b 24:20:1b
+FAIL G?b~v{ b=3 deg_b=3 ham=0 paths=72 comps=3 comps[size:pred:front]: 24:80:17 24:40:17 24:20:17
+FAIL G?b~v{ b=4 deg_b=4 ham=0 paths=36 comps=3 comps[size:pred:front]: 12:1:e 12:1:e 12:1:e
+FAIL G?b~~{ b=0 deg_b=4 ham=0 paths=36 comps=3 comps[size:pred:front]: 12:10:e 12:10:e 12:10:e
+FAIL G?b~~{ b=1 deg_b=3 ham=0 paths=72 comps=3 comps[size:pred:front]: 24:80:1d 24:40:1d 24:20:1d
+FAIL G?b~~{ b=2 deg_b=3 ham=0 paths=72 comps=3 comps[size:pred:front]: 24:80:1b 24:40:1b 24:20:1b
+FAIL G?b~~{ b=3 deg_b=3 ham=0 paths=72 comps=3 comps[size:pred:front]: 24:80:17 24:40:17 24:20:17
+FAIL G?b~~{ b=4 deg_b=4 ham=0 paths=36 comps=3 comps[size:pred:front]: 12:1:e 12:1:e 12:1:e
+FAIL G?ovfw b=4 deg_b=3 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:3:f 8:3:f
+FAIL G?ovfw b=5 deg_b=3 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:c:f 8:c:f
+FAIL G?ovf{ b=4 deg_b=3 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:3:f 8:3:f
+FAIL G?ovf{ b=5 deg_b=3 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:c:f 8:c:f
+FAIL G?ovvg b=4 deg_b=3 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:3:f 8:3:f
+FAIL G?ovvg b=5 deg_b=3 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:c:f 8:c:f
+FAIL G?ovvw b=4 deg_b=4 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:3:f 8:3:f
+FAIL G?ovvw b=5 deg_b=3 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:c:f 8:c:f
+FAIL G?ovvk b=4 deg_b=3 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:3:f 8:3:f
+FAIL G?ovvk b=5 deg_b=3 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:c:f 8:c:f
+FAIL G?ovv{ b=4 deg_b=4 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:3:f 8:3:f
+FAIL G?ovv{ b=5 deg_b=3 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:c:f 8:c:f
+FAIL G?ov~w b=4 deg_b=4 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:3:f 8:3:f
+FAIL G?ov~w b=5 deg_b=4 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:c:f 8:c:f
+FAIL G?ov~{ b=4 deg_b=4 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:3:f 8:3:f
+FAIL G?ov~{ b=5 deg_b=4 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:c:f 8:c:f
+FAIL G?o~f_ b=4 deg_b=3 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:3:f 8:3:f
+FAIL G?o~f_ b=5 deg_b=3 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:c:f 8:c:f
+FAIL G?o~fo b=4 deg_b=4 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:3:f 8:3:f
+FAIL G?o~fo b=5 deg_b=3 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:c:f 8:c:f
+FAIL G?o~fc b=4 deg_b=3 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:3:f 8:3:f
+FAIL G?o~fc b=5 deg_b=3 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:c:f 8:c:f
+FAIL G?o~fw b=4 deg_b=4 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:3:f 8:3:f
+FAIL G?o~fw b=5 deg_b=4 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:c:f 8:c:f
+FAIL G?o~fs b=4 deg_b=4 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:3:f 8:3:f
+FAIL G?o~fs b=5 deg_b=3 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:c:f 8:c:f
+FAIL G?o~f{ b=4 deg_b=4 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:3:f 8:3:f
+FAIL G?o~f{ b=5 deg_b=4 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:c:f 8:c:f
+FAIL G?o~vg b=4 deg_b=4 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:3:f 8:3:f
+FAIL G?o~vg b=5 deg_b=4 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:c:f 8:c:f
+FAIL G?o~vw b=4 deg_b=5 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:3:f 8:3:f
+FAIL G?o~vw b=5 deg_b=4 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:c:f 8:c:f
+FAIL G?o~vs b=4 deg_b=5 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:3:f 8:3:f
+FAIL G?o~vs b=5 deg_b=3 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:c:f 8:c:f
+FAIL G?o~vk b=4 deg_b=4 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:3:f 8:3:f
+FAIL G?o~vk b=5 deg_b=4 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:c:f 8:c:f
+FAIL G?o~v{ b=4 deg_b=5 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:3:f 8:3:f
+FAIL G?o~v{ b=5 deg_b=4 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:c:f 8:c:f
+FAIL G?o~~w b=4 deg_b=5 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:3:f 8:3:f
+FAIL G?o~~w b=5 deg_b=5 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:c:f 8:c:f
+FAIL G?o~~{ b=4 deg_b=5 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:3:f 8:3:f
+FAIL G?o~~{ b=5 deg_b=5 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:c:f 8:c:f
+FAIL G?rv`{ b=4 deg_b=3 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:3:f 8:3:f
+FAIL G?rv`{ b=7 deg_b=5 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:c:f 8:c:f
+FAIL G?zTb_ b=0 deg_b=3 ham=1 paths=18 comps=2 comps[size:pred:front]: 9:70:f0 9:70:f0
+FAIL G?zTb_ b=1 deg_b=3 ham=1 paths=18 comps=2 comps[size:pred:front]: 9:b0:f0 9:b0:f0
+FAIL G?zTb_ b=2 deg_b=3 ham=1 paths=18 comps=2 comps[size:pred:front]: 9:d0:f0 9:d0:f0
+FAIL G?zTb_ b=3 deg_b=3 ham=1 paths=18 comps=2 comps[size:pred:front]: 9:e0:f0 9:e0:f0
+FAIL G?zTb_ b=4 deg_b=3 ham=1 paths=18 comps=2 comps[size:pred:front]: 9:7:f 9:7:f
+FAIL G?zTb_ b=5 deg_b=3 ham=1 paths=18 comps=2 comps[size:pred:front]: 9:b:f 9:b:f
+FAIL G?zTb_ b=6 deg_b=3 ham=1 paths=18 comps=2 comps[size:pred:front]: 9:d:f 9:d:f
+FAIL G?zTb_ b=7 deg_b=3 ham=1 paths=18 comps=2 comps[size:pred:front]: 9:e:f 9:e:f
+FAIL G?zTbo b=4 deg_b=4 ham=1 paths=18 comps=2 comps[size:pred:front]: 9:7:f 9:7:f
+FAIL G?zTbo b=5 deg_b=3 ham=1 paths=18 comps=2 comps[size:pred:front]: 9:b:f 9:b:f
+FAIL G?zTbo b=6 deg_b=3 ham=1 paths=18 comps=2 comps[size:pred:front]: 9:d:f 9:d:f
+FAIL G?zTbo b=7 deg_b=4 ham=1 paths=18 comps=2 comps[size:pred:front]: 9:e:f 9:e:f
+FAIL G?zTbw b=4 deg_b=4 ham=1 paths=18 comps=2 comps[size:pred:front]: 9:7:f 9:7:f
+FAIL G?zTbw b=5 deg_b=4 ham=1 paths=18 comps=2 comps[size:pred:front]: 9:b:f 9:b:f
+FAIL G?zTbw b=6 deg_b=3 ham=1 paths=18 comps=2 comps[size:pred:front]: 9:d:f 9:d:f
+FAIL G?zTbw b=7 deg_b=5 ham=1 paths=18 comps=2 comps[size:pred:front]: 9:e:f 9:e:f
+FAIL G?zTb{ b=4 deg_b=4 ham=1 paths=18 comps=2 comps[size:pred:front]: 9:7:f 9:7:f
+FAIL G?zTb{ b=5 deg_b=4 ham=1 paths=18 comps=2 comps[size:pred:front]: 9:b:f 9:b:f
+FAIL G?zTb{ b=6 deg_b=4 ham=1 paths=18 comps=2 comps[size:pred:front]: 9:d:f 9:d:f
+FAIL G?zTb{ b=7 deg_b=6 ham=1 paths=18 comps=2 comps[size:pred:front]: 9:e:f 9:e:f
+FAIL G?zTrg b=4 deg_b=4 ham=1 paths=18 comps=2 comps[size:pred:front]: 9:7:f 9:7:f
+FAIL G?zTrg b=5 deg_b=4 ham=1 paths=18 comps=2 comps[size:pred:front]: 9:b:f 9:b:f
+FAIL G?zTrg b=6 deg_b=4 ham=1 paths=18 comps=2 comps[size:pred:front]: 9:d:f 9:d:f
+FAIL G?zTrg b=7 deg_b=4 ham=1 paths=18 comps=2 comps[size:pred:front]: 9:e:f 9:e:f
+FAIL G?zTrw b=4 deg_b=5 ham=1 paths=18 comps=2 comps[size:pred:front]: 9:7:f 9:7:f
+FAIL G?zTrw b=5 deg_b=4 ham=1 paths=18 comps=2 comps[size:pred:front]: 9:b:f 9:b:f
+FAIL G?zTrw b=6 deg_b=4 ham=1 paths=18 comps=2 comps[size:pred:front]: 9:d:f 9:d:f
+FAIL G?zTrw b=7 deg_b=5 ham=1 paths=18 comps=2 comps[size:pred:front]: 9:e:f 9:e:f
+FAIL G?zTrs b=4 deg_b=5 ham=1 paths=18 comps=2 comps[size:pred:front]: 9:7:f 9:7:f
+FAIL G?zTrs b=5 deg_b=3 ham=1 paths=18 comps=2 comps[size:pred:front]: 9:b:f 9:b:f
+FAIL G?zTrs b=6 deg_b=5 ham=1 paths=18 comps=2 comps[size:pred:front]: 9:d:f 9:d:f
+FAIL G?zTrs b=7 deg_b=5 ham=1 paths=18 comps=2 comps[size:pred:front]: 9:e:f 9:e:f
+FAIL G?zTr{ b=4 deg_b=5 ham=1 paths=18 comps=2 comps[size:pred:front]: 9:7:f 9:7:f
+FAIL G?zTr{ b=5 deg_b=4 ham=1 paths=18 comps=2 comps[size:pred:front]: 9:b:f 9:b:f
+FAIL G?zTr{ b=6 deg_b=5 ham=1 paths=18 comps=2 comps[size:pred:front]: 9:d:f 9:d:f
+FAIL G?zTr{ b=7 deg_b=6 ham=1 paths=18 comps=2 comps[size:pred:front]: 9:e:f 9:e:f
+FAIL G?zTzw b=4 deg_b=5 ham=1 paths=18 comps=2 comps[size:pred:front]: 9:7:f 9:7:f
+FAIL G?zTzw b=5 deg_b=5 ham=1 paths=18 comps=2 comps[size:pred:front]: 9:b:f 9:b:f
+FAIL G?zTzw b=6 deg_b=5 ham=1 paths=18 comps=2 comps[size:pred:front]: 9:d:f 9:d:f
+FAIL G?zTzw b=7 deg_b=5 ham=1 paths=18 comps=2 comps[size:pred:front]: 9:e:f 9:e:f
+FAIL G?zTz{ b=4 deg_b=5 ham=1 paths=18 comps=2 comps[size:pred:front]: 9:7:f 9:7:f
+FAIL G?zTz{ b=5 deg_b=5 ham=1 paths=18 comps=2 comps[size:pred:front]: 9:b:f 9:b:f
+FAIL G?zTz{ b=6 deg_b=6 ham=1 paths=18 comps=2 comps[size:pred:front]: 9:d:f 9:d:f
+FAIL G?zTz{ b=7 deg_b=6 ham=1 paths=18 comps=2 comps[size:pred:front]: 9:e:f 9:e:f
+FAIL G?z\z{ b=4 deg_b=6 ham=1 paths=18 comps=2 comps[size:pred:front]: 9:7:f 9:7:f
+FAIL G?z\z{ b=5 deg_b=6 ham=1 paths=18 comps=2 comps[size:pred:front]: 9:b:f 9:b:f
+FAIL G?z\z{ b=6 deg_b=6 ham=1 paths=18 comps=2 comps[size:pred:front]: 9:d:f 9:d:f
+FAIL G?z\z{ b=7 deg_b=6 ham=1 paths=18 comps=2 comps[size:pred:front]: 9:e:f 9:e:f
+FAIL GCOf~w b=0 deg_b=3 ham=0 paths=16 comps=2 comps[size:pred:front]: 8:8:36 8:8:36
+FAIL GCOf~w b=1 deg_b=3 ham=0 paths=16 comps=2 comps[size:pred:front]: 8:10:2d 8:10:2d
+FAIL GCOf~w b=2 deg_b=3 ham=0 paths=16 comps=2 comps[size:pred:front]: 8:20:1b 8:20:1b
+FAIL GCOf~w b=3 deg_b=3 ham=0 paths=16 comps=2 comps[size:pred:front]: 8:1:36 8:1:36
+FAIL GCOf~w b=4 deg_b=3 ham=0 paths=16 comps=2 comps[size:pred:front]: 8:2:2d 8:2:2d
+FAIL GCOf~w b=5 deg_b=3 ham=0 paths=16 comps=2 comps[size:pred:front]: 8:4:1b 8:4:1b
+FAIL GCOf~{ b=0 deg_b=3 ham=0 paths=16 comps=2 comps[size:pred:front]: 8:8:36 8:8:36
+FAIL GCOf~{ b=1 deg_b=3 ham=0 paths=16 comps=2 comps[size:pred:front]: 8:10:2d 8:10:2d
+FAIL GCOf~{ b=2 deg_b=3 ham=0 paths=16 comps=2 comps[size:pred:front]: 8:20:1b 8:20:1b
+FAIL GCOf~{ b=3 deg_b=3 ham=0 paths=16 comps=2 comps[size:pred:front]: 8:1:36 8:1:36
+FAIL GCOf~{ b=4 deg_b=3 ham=0 paths=16 comps=2 comps[size:pred:front]: 8:2:2d 8:2:2d
+FAIL GCOf~{ b=5 deg_b=3 ham=0 paths=16 comps=2 comps[size:pred:front]: 8:4:1b 8:4:1b
+FAIL GCQbvw b=0 deg_b=3 ham=1 paths=18 comps=2 comps[size:pred:front]: 8:28:3a 10:28:3e
+FAIL GCQbvw b=5 deg_b=3 ham=1 paths=18 comps=2 comps[size:pred:front]: 8:5:17 10:5:1f
+FAIL GCQbv{ b=0 deg_b=3 ham=1 paths=18 comps=2 comps[size:pred:front]: 8:28:3a 10:28:3e
+FAIL GCQbv{ b=5 deg_b=3 ham=1 paths=18 comps=2 comps[size:pred:front]: 8:5:17 10:5:1f
+FAIL GCQfrw b=0 deg_b=3 ham=1 paths=18 comps=2 comps[size:pred:front]: 8:28:3a 10:28:3e
+FAIL GCQfrw b=5 deg_b=3 ham=1 paths=18 comps=2 comps[size:pred:front]: 10:5:1f 8:5:17
+FAIL GCQfvw b=0 deg_b=4 ham=1 paths=18 comps=2 comps[size:pred:front]: 8:28:3a 10:28:3e
+FAIL GCQfvw b=5 deg_b=3 ham=1 paths=24 comps=2 comps[size:pred:front]: 12:5:1f 12:5:1f
+FAIL GCQfr{ b=0 deg_b=3 ham=1 paths=18 comps=2 comps[size:pred:front]: 8:28:3a 10:28:3e
+FAIL GCQfr{ b=5 deg_b=3 ham=1 paths=18 comps=2 comps[size:pred:front]: 10:5:1f 8:5:17
+FAIL GCQfv{ b=0 deg_b=4 ham=1 paths=18 comps=2 comps[size:pred:front]: 8:28:3a 10:28:3e
+FAIL GCQfv{ b=5 deg_b=3 ham=1 paths=24 comps=2 comps[size:pred:front]: 12:5:1f 12:5:1f
+FAIL GCQf~w b=0 deg_b=4 ham=1 paths=24 comps=2 comps[size:pred:front]: 12:28:3e 12:28:3e
+FAIL GCQf~w b=5 deg_b=4 ham=1 paths=24 comps=2 comps[size:pred:front]: 12:5:1f 12:5:1f
+FAIL GCQf~{ b=0 deg_b=4 ham=1 paths=24 comps=2 comps[size:pred:front]: 12:28:3e 12:28:3e
+FAIL GCQf~{ b=5 deg_b=4 ham=1 paths=24 comps=2 comps[size:pred:front]: 12:5:1f 12:5:1f
+FAIL GCQvRo b=5 deg_b=3 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:5:17 8:c:1e
+FAIL GCQvVo b=5 deg_b=3 ham=1 paths=22 comps=2 comps[size:pred:front]: 14:d:1f 8:c:1e
+FAIL GCQvRw b=5 deg_b=4 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:5:17 8:c:1e
+FAIL GCQvRs b=5 deg_b=3 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:5:17 8:c:1e
+FAIL GCQvVw b=5 deg_b=4 ham=1 paths=22 comps=2 comps[size:pred:front]: 14:d:1f 8:c:1e
+FAIL GCQvVs b=5 deg_b=3 ham=1 paths=22 comps=2 comps[size:pred:front]: 14:d:1f 8:c:1e
+FAIL GCQvR{ b=5 deg_b=4 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:5:17 8:c:1e
+FAIL GCQvV{ b=5 deg_b=4 ham=1 paths=22 comps=2 comps[size:pred:front]: 14:d:1f 8:c:1e
+FAIL GCQr^o b=2 deg_b=3 ham=1 paths=32 comps=2 comps[size:pred:front]: 8:80:1b 24:60:7b
+FAIL GCQr^w b=2 deg_b=3 ham=1 paths=36 comps=2 comps[size:pred:front]: 8:80:1b 28:60:7b
+FAIL GCQr^{ b=2 deg_b=3 ham=1 paths=40 comps=2 comps[size:pred:front]: 8:80:1b 32:60:7b
+FAIL GCQvvo b=5 deg_b=3 ham=1 paths=32 comps=2 comps[size:pred:front]: 16:d:1f 16:d:1f
+FAIL GCQvvw b=5 deg_b=4 ham=1 paths=32 comps=2 comps[size:pred:front]: 16:d:1f 16:d:1f
+FAIL GCQvvs b=5 deg_b=3 ham=1 paths=32 comps=2 comps[size:pred:front]: 16:d:1f 16:d:1f
+FAIL GCQvv{ b=5 deg_b=4 ham=1 paths=32 comps=2 comps[size:pred:front]: 16:d:1f 16:d:1f
+FAIL GCQv^o b=5 deg_b=4 ham=1 paths=22 comps=2 comps[size:pred:front]: 14:d:1f 8:c:1e
+FAIL GCQv^w b=5 deg_b=5 ham=1 paths=22 comps=2 comps[size:pred:front]: 14:d:1f 8:c:1e
+FAIL GCQv^s b=5 deg_b=4 ham=1 paths=22 comps=2 comps[size:pred:front]: 14:d:1f 8:c:1e
+FAIL GCQvZ{ b=5 deg_b=5 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:5:17 8:c:1e
+FAIL GCQv^{ b=5 deg_b=5 ham=1 paths=22 comps=2 comps[size:pred:front]: 14:d:1f 8:c:1e
+FAIL GCQv~w b=5 deg_b=5 ham=1 paths=32 comps=2 comps[size:pred:front]: 16:d:1f 16:d:1f
+FAIL GCQv~{ b=5 deg_b=5 ham=1 paths=32 comps=2 comps[size:pred:front]: 16:d:1f 16:d:1f
+FAIL GCRtr[ b=7 deg_b=5 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:14:1d 8:6:f
+FAIL GCrb`o b=0 deg_b=3 ham=1 paths=18 comps=2 comps[size:pred:front]: 8:28:ee 10:38:fe
+FAIL GCrb`o b=1 deg_b=3 ham=1 paths=18 comps=2 comps[size:pred:front]: 10:70:fd 8:50:dd
+FAIL GCrb`o b=2 deg_b=3 ham=1 paths=18 comps=2 comps[size:pred:front]: 8:a0:bb 10:e0:fb
+FAIL GCrb`o b=3 deg_b=3 ham=1 paths=18 comps=2 comps[size:pred:front]: 8:41:77 10:c1:f7
+FAIL GCrb`o b=4 deg_b=3 ham=1 paths=18 comps=2 comps[size:pred:front]: 10:83:ef 8:82:ee
+FAIL GCrb`o b=5 deg_b=3 ham=1 paths=18 comps=2 comps[size:pred:front]: 10:7:df 8:5:dd
+FAIL GCrb`o b=6 deg_b=3 ham=1 paths=18 comps=2 comps[size:pred:front]: 10:e:bf 8:a:bb
+FAIL GCrb`o b=7 deg_b=3 ham=1 paths=18 comps=2 comps[size:pred:front]: 8:14:77 10:1c:7f
+FAIL GCXedw b=2 deg_b=3 ham=1 paths=20 comps=2 comps[size:pred:front]: 10:30:79 10:30:79
+FAIL GCXefw b=2 deg_b=3 ham=1 paths=20 comps=2 comps[size:pred:front]: 10:30:79 10:30:79
+FAIL GCXed{ b=2 deg_b=3 ham=1 paths=24 comps=2 comps[size:pred:front]: 12:30:79 12:30:79
+FAIL GCXef{ b=2 deg_b=3 ham=1 paths=24 comps=2 comps[size:pred:front]: 12:30:79 12:30:79
+FAIL GCXfcw b=6 deg_b=4 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:f:f 8:f:f
+FAIL GCXfcw b=7 deg_b=4 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:39:39 8:39:39
+FAIL GCXfew b=7 deg_b=5 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:39:39 8:39:39
+FAIL GCXfc{ b=6 deg_b=5 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:f:f 8:f:f
+FAIL GCXfc{ b=7 deg_b=5 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:39:39 8:39:39
+FAIL GCXffw b=7 deg_b=6 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:39:39 8:39:39
+FAIL GCXfe{ b=7 deg_b=6 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:39:39 8:39:39
+FAIL GCXff{ b=7 deg_b=7 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:39:39 8:39:39
+FAIL GCXncw b=6 deg_b=4 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:f:f 8:f:f
+FAIL GCXk~o b=7 deg_b=5 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:f:f 8:f:f
+FAIL GCXk~c b=7 deg_b=5 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:f:f 8:f:f
+FAIL GCXk~w b=7 deg_b=6 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:f:f 8:f:f
+FAIL GCXk~s b=7 deg_b=6 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:f:f 8:f:f
+FAIL GCXk~{ b=7 deg_b=7 ham=1 paths=16 comps=2 comps[size:pred:front]: 8:f:f 8:f:f
+FAIL GCY^B_ b=0 deg_b=3 ham=1 paths=20 comps=2 comps[size:pred:front]: 10:68:fe 10:68:fe
+FAIL GCY^B_ b=3 deg_b=3 ham=1 paths=20 comps=2 comps[size:pred:front]: 10:a1:f7 10:a1:f7
+FAIL GCY^B_ b=5 deg_b=3 ham=1 paths=20 comps=2 comps[size:pred:front]: 10:19:df 10:19:df
+FAIL GCdbF{ b=0 deg_b=3 ham=0 paths=16 comps=2 comps[size:pred:front]: 8:10:66 8:8:66
+FAIL GCdbF{ b=1 deg_b=3 ham=0 paths=12 comps=2 comps[size:pred:front]: 6:40:19 6:20:19
+FAIL GCdbF{ b=2 deg_b=3 ham=0 paths=12 comps=2 comps[size:pred:front]: 6:40:19 6:20:19
+FAIL GCdbF{ b=3 deg_b=3 ham=0 paths=16 comps=2 comps[size:pred:front]: 8:10:66 8:1:66
+FAIL GCdbF{ b=4 deg_b=3 ham=0 paths=16 comps=2 comps[size:pred:front]: 8:8:66 8:1:66
+FAIL GCdbF{ b=5 deg_b=3 ham=0 paths=12 comps=2 comps[size:pred:front]: 6:4:19 6:2:19
+FAIL GCdbF{ b=6 deg_b=3 ham=0 paths=12 comps=2 comps[size:pred:front]: 6:4:19 6:2:19
+FAIL GCdbNo b=0 deg_b=3 ham=0 paths=16 comps=2 comps[size:pred:front]: 8:10:66 8:8:66
+FAIL GCdbNo b=1 deg_b=3 ham=0 paths=12 comps=2 comps[size:pred:front]: 6:40:19 6:20:19
+FAIL GCdbNo b=2 deg_b=3 ham=0 paths=12 comps=2 comps[size:pred:front]: 6:40:19 6:20:19
+FAIL GCdbNo b=3 deg_b=3 ham=0 paths=16 comps=2 comps[size:pred:front]: 8:10:66 8:1:66
+FAIL GCdbNo b=4 deg_b=3 ham=0 paths=16 comps=2 comps[size:pred:front]: 8:8:66 8:1:66
+FAIL GCdbNo b=5 deg_b=3 ham=0 paths=12 comps=2 comps[size:pred:front]: 6:4:19 6:2:19
+FAIL GCdbNo b=6 deg_b=3 ham=0 paths=12 comps=2 comps[size:pred:front]: 6:4:19 6:2:19
+FAIL GCdbNw b=0 deg_b=3 ham=0 paths=20 comps=2 comps[size:pred:front]: 10:10:66 10:8:66
+FAIL GCdbNw b=1 deg_b=3 ham=0 paths=18 comps=3 comps[size:pred:front]: 6:40:19 6:20:19 6:40:19
+FAIL GCdbNw b=2 deg_b=3 ham=0 paths=18 comps=3 comps[size:pred:front]: 6:40:19 6:20:19 6:40:19
+FAIL GCdbNw b=3 deg_b=3 ham=0 paths=20 comps=2 comps[size:pred:front]: 10:10:66 10:1:66
+FAIL GCdbNw b=4 deg_b=3 ham=0 paths=20 comps=2 comps[size:pred:front]: 10:8:66 10:1:66
+FAIL GCdbNw b=5 deg_b=4 ham=0 paths=12 comps=2 comps[size:pred:front]: 6:4:19 6:2:19
+FAIL GCdbNw b=6 deg_b=3 ham=0 paths=12 comps=2 comps[size:pred:front]: 6:4:19 6:2:19
+FAIL GCdbN{ b=0 deg_b=3 ham=0 paths=24 comps=2 comps[size:pred:front]: 12:10:66 12:8:66
+FAIL GCdbN{ b=1 deg_b=3 ham=0 paths=24 comps=4 comps[size:pred:front]: 6:40:19 6:20:19 6:40:19 6:20:19
+FAIL GCdbN{ b=2 deg_b=3 ham=0 paths=24 comps=4 comps[size:pred:front]: 6:40:19 6:20:19 6:40:19 6:20:19
+FAIL GCdbN{ b=3 deg_b=3 ham=0 paths=24 comps=2 comps[size:pred:front]: 12:10:66 12:1:66
+FAIL GCdbN{ b=4 deg_b=3 ham=0 paths=24 comps=2 comps[size:pred:front]: 12:8:66 12:1:66
+FAIL GCdbN{ b=5 deg_b=4 ham=0 paths=12 comps=2 comps[size:pred:front]: 6:4:19 6:2:19
+FAIL GCdbN{ b=6 deg_b=4 ham=0 paths=12 comps=2 comps[size:pred:front]: 6:4:19 6:2:19
+FAIL GCdffW b=5 deg_b=3 ham=1 paths=28 comps=2 comps[size:pred:front]: 14:6:1f 14:6:1f
+FAIL GCdffw b=5 deg_b=3 ham=1 paths=36 comps=2 comps[size:pred:front]: 18:6:1f 18:6:1f
+FAIL GCdff[ b=5 deg_b=3 ham=1 paths=28 comps=2 comps[size:pred:front]: 14:6:1f 14:6:1f
+FAIL GCdff{ b=5 deg_b=3 ham=1 paths=36 comps=2 comps[size:pred:front]: 18:6:1f 18:6:1f
+FAIL GCdfJo b=5 deg_b=3 ham=1 paths=20 comps=2 comps[size:pred:front]: 10:6:1f 10:6:1f
+FAIL GCdfNo b=5 deg_b=3 ham=1 paths=24 comps=2 comps[size:pred:front]: 12:6:1f 12:6:1f
+FAIL GCdfJw b=5 deg_b=4 ham=1 paths=20 comps=2 comps[size:pred:front]: 10:6:1f 10:6:1f
+FAIL GCdfJs b=5 deg_b=3 ham=1 paths=20 comps=2 comps[size:pred:front]: 10:6:1f 10:6:1f
+FAIL GCdfNw b=5 deg_b=4 ham=1 paths=24 comps=2 comps[size:pred:front]: 12:6:1f 12:6:1f
+FAIL GCdfNs b=5 deg_b=3 ham=1 paths=24 comps=2 comps[size:pred:front]: 12:6:1f 12:6:1f
+FAIL GCdfJ{ b=5 deg_b=4 ham=1 paths=20 comps=2 comps[size:pred:front]: 10:6:1f 10:6:1f
+FAIL GCdfN{ b=5 deg_b=4 ham=1 paths=24 comps=2 comps[size:pred:front]: 12:6:1f 12:6:1f
+FAIL GCdfvw b=5 deg_b=3 ham=1 paths=48 comps=2 comps[size:pred:front]: 24:6:1f 24:6:1f
+FAIL GCdfv{ b=5 deg_b=3 ham=1 paths=48 comps=2 comps[size:pred:front]: 24:6:1f 24:6:1f
+FAIL GCdfno b=5 deg_b=3 ham=1 paths=36 comps=2 comps[size:pred:front]: 18:6:1f 18:6:1f
+FAIL GCdfnW b=5 deg_b=4 ham=1 paths=28 comps=2 comps[size:pred:front]: 14:6:1f 14:6:1f
+FAIL GCdfnw b=5 deg_b=4 ham=1 paths=36 comps=2 comps[size:pred:front]: 18:6:1f 18:6:1f
+FAIL GCdfns b=5 deg_b=3 ham=1 paths=36 comps=2 comps[size:pred:front]: 18:6:1f 18:6:1f
+FAIL GCdfn[ b=5 deg_b=4 ham=1 paths=28 comps=2 comps[size:pred:front]: 14:6:1f 14:6:1f
+FAIL GCdfn{ b=5 deg_b=4 ham=1 paths=36 comps=2 comps[size:pred:front]: 18:6:1f 18:6:1f
+FAIL GCdf~w b=5 deg_b=4 ham=1 paths=48 comps=2 comps[size:pred:front]: 24:6:1f 24:6:1f
+FAIL GCdf~{ b=5 deg_b=4 ham=1 paths=48 comps=2 comps[size:pred:front]: 24:6:1f 24:6:1f
+FAIL GQhTUg b=1 deg_b=3 ham=0 paths=12 comps=2 comps[size:pred:front]: 6:20:54 6:8:54
+FAIL GQhTUg b=2 deg_b=3 ham=0 paths=12 comps=2 comps[size:pred:front]: 6:40:2a 6:10:2a
+FAIL GQhTUg b=3 deg_b=3 ham=0 paths=12 comps=2 comps[size:pred:front]: 6:20:54 6:2:54
+FAIL GQhTUg b=4 deg_b=3 ham=0 paths=12 comps=2 comps[size:pred:front]: 6:40:2a 6:4:2a
+FAIL GQhTUg b=5 deg_b=3 ham=0 paths=12 comps=2 comps[size:pred:front]: 6:8:54 6:2:54
+FAIL GQhTUg b=6 deg_b=3 ham=0 paths=12 comps=2 comps[size:pred:front]: 6:10:2a 6:4:2a
+FAIL GQhTVg b=0 deg_b=4 ham=0 paths=12 comps=2 comps[size:pred:front]: 6:40:2a 6:10:2a
+FAIL GQhTVg b=1 deg_b=3 ham=0 paths=24 comps=2 comps[size:pred:front]: 12:20:55 12:8:55
+FAIL GQhTVg b=2 deg_b=4 ham=0 paths=12 comps=2 comps[size:pred:front]: 6:40:2a 6:10:2a
+FAIL GQhTVg b=3 deg_b=3 ham=0 paths=24 comps=2 comps[size:pred:front]: 12:20:55 12:2:55
+FAIL GQhTVg b=4 deg_b=3 ham=0 paths=24 comps=4 comps[size:pred:front]: 6:40:2a 6:4:2a 6:40:2a 6:1:2a
+FAIL GQhTVg b=5 deg_b=3 ham=0 paths=24 comps=2 comps[size:pred:front]: 12:8:55 12:2:55
+FAIL GQhTVg b=6 deg_b=3 ham=0 paths=24 comps=4 comps[size:pred:front]: 6:10:2a 6:4:2a 6:10:2a 6:1:2a
+FAIL GQhTVw b=0 deg_b=4 ham=0 paths=24 comps=4 comps[size:pred:front]: 6:40:2a 6:10:2a 6:40:2a 6:4:2a
+FAIL GQhTVw b=1 deg_b=3 ham=0 paths=36 comps=2 comps[size:pred:front]: 18:20:55 18:8:55
+FAIL GQhTVw b=2 deg_b=4 ham=0 paths=24 comps=4 comps[size:pred:front]: 6:40:2a 6:10:2a 6:40:2a 6:1:2a
+FAIL GQhTVw b=3 deg_b=3 ham=0 paths=36 comps=2 comps[size:pred:front]: 18:20:55 18:2:55
+FAIL GQhTVw b=4 deg_b=4 ham=0 paths=24 comps=4 comps[size:pred:front]: 6:40:2a 6:4:2a 6:40:2a 6:1:2a
+FAIL GQhTVw b=5 deg_b=3 ham=0 paths=36 comps=2 comps[size:pred:front]: 18:8:55 18:2:55
+FAIL GQhTVw b=6 deg_b=3 ham=0 paths=36 comps=6 comps[size:pred:front]: 6:10:2a 6:4:2a 6:10:2a 6:1:2a 6:4:2a 6:1:2a
+FAIL GQhTV{ b=0 deg_b=4 ham=0 paths=36 comps=6 comps[size:pred:front]: 6:40:2a 6:10:2a 6:40:2a 6:4:2a 6:10:2a 6:4:2a
+FAIL GQhTV{ b=1 deg_b=3 ham=0 paths=48 comps=2 comps[size:pred:front]: 24:20:55 24:8:55
+FAIL GQhTV{ b=2 deg_b=4 ham=0 paths=36 comps=6 comps[size:pred:front]: 6:40:2a 6:10:2a 6:40:2a 6:1:2a 6:10:2a 6:1:2a
+FAIL GQhTV{ b=3 deg_b=3 ham=0 paths=48 comps=2 comps[size:pred:front]: 24:20:55 24:2:55
+FAIL GQhTV{ b=4 deg_b=4 ham=0 paths=36 comps=6 comps[size:pred:front]: 6:40:2a 6:4:2a 6:40:2a 6:1:2a 6:4:2a 6:1:2a
+FAIL GQhTV{ b=5 deg_b=3 ham=0 paths=48 comps=2 comps[size:pred:front]: 24:8:55 24:2:55
+FAIL GQhTV{ b=6 deg_b=4 ham=0 paths=36 comps=6 comps[size:pred:front]: 6:10:2a 6:4:2a 6:10:2a 6:1:2a 6:4:2a 6:1:2a
+SUMMARY graphs=2590 pairs=20720 skip_sq=0 skip_c13=0 direct=20720 no_hampath=119 max_paths=5040 failing_graphs=136

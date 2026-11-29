@@ -1,6 +1,6 @@
 # Backbite reconfiguration of Hamiltonian paths: the minimum-degree threshold is asymptotically $n/2$
 
-*Efe Çam — with AI assistance (see "How this was produced" at the end). Version 1.2, 29 November 2026 (v1.1 plus precision fixes from an independent audit, and a complete Lean formalization; see `CHANGELOG.md`).*
+*Efe Çam — with AI assistance (see "How this was produced" at the end). Version 1.3, 30 November 2026. v1.2 added precision fixes from an independent audit and a complete Lean formalization. v1.3 adds §7, partial results on the anchored backbite conjecture; see `CHANGELOG.md`.*
 
 ## Abstract
 
@@ -20,14 +20,14 @@ We also propose a stronger conjecture, in which one endpoint is held fixed:
 
 > **Anchored backbite conjecture.** If $\delta(G)\ge n/2$, then for every vertex $b$ the Hamiltonian paths of $G$ ending at $b$ are connected by backbites at the other end alone (Pósa rotations).
 
-It implies Conjecture 7.8. It holds for all $n\le 10$ and fails just below the Dirac threshold (§6, item 4).
+It implies Conjecture 7.8. For odd $n$ it even implies Conjecture 7.8 for graphs with $\delta\ge(n-1)/2$ (Proposition 2). It holds for all $n\le 13$ and fails just below the Dirac threshold. It suffices to prove it for even $n$ (§7).
 
 **Priority and later work (note added 29 November 2026).** Version 1.1 of this note became public on 26 November 2026 at 04:23 UTC (GitHub server time; commit `6e5e894`). It contained Theorem 1 and the anchored backbite conjecture. Two later works overlap with it:
 
 - On 27 November 2026 at 04:00 UTC, A. Garib posted a proof of the same asymptotic statement [Ga]. It also proves the exact case for graphs that contain a spanning $K_{\lfloor n/2\rfloor,\lceil n/2\rceil}$.
 - On 27–28 November 2026, Estereg posted a computer-assisted proof of the exact case $\delta\ge n/2$, formalized in Lean 4 [Es]. It credits this note for the asymptotic theorem and for the anchored backbite conjecture. We have not verified [Es] independently.
 
-Neither work proves the anchored backbite conjecture. The diameters in §6, item 7 agree with the exact formula of Yonezu [Y], which predates this note.
+Neither work proves the anchored backbite conjecture. Section 7, added 30 November 2026, contains new partial results on it. The diameters in §6, item 7 agree with the exact formula of Yonezu [Y], which predates this note.
 
 ## 1. Definitions and elementary facts
 
@@ -283,7 +283,7 @@ All code is in `code/` and all raw outputs are in `data/`. Graphs were generated
    - The property fails for some graphs with $\delta=(n-1)/2$ ($n=5$: 2 graphs, $n=7$: 9 graphs, $n=9$: 12 graphs).
    - Connectivity of all $R_b(G)$ implies connectivity of $R(G)$ for Hamiltonian $G$. Walk around a Hamiltonian cycle: $C-bb^+$ has endpoints $b$ and $b^+$.
 
-   We conjecture that $\delta(G)\ge n/2$ implies $R_b(G)$ connected for every $b$. This is the anchored backbite conjecture of the abstract. It would imply Conjecture 7.8.
+   We conjecture that $\delta(G)\ge n/2$ implies $R_b(G)$ connected for every $b$. This is the anchored backbite conjecture of the abstract. It would imply Conjecture 7.8. Section 7 extends the verification to all $n\le 13$.
 
    *Equivalent form.* Let $G^b$ be $G$ with a new pendant vertex $z$ attached to $b$. Every Hamiltonian path of $G^b$ ends with $b,z$, and no backbite is possible at $z$, so $R(G^b)\cong R_b(G)$. The fixed-endpoint conjecture therefore says that Kazazi's conjecture survives the addition of one pendant vertex. Two pendant vertices can destroy everything: in Kazazi's graphs $H_t$ the graph $R$ has no edges. We checked $R_b(G)\cong R(G^b)$ on 150 random graphs.
 
@@ -305,6 +305,128 @@ All code is in `code/` and all raw outputs are in `data/`. Graphs were generated
 
    These values agree with the exact formula of Yonezu [Y], posted before this note. For $n\ge10$ the diameter is $\max\{2n+2-2\lceil2\sqrt n\rceil,\ 2n+1-2\lceil2\sqrt{n-2}\rceil,\ 2n-2\lceil2\sqrt{n-4}\rceil\}$.
 
+## 7. The anchored backbite conjecture: partial results
+
+*Section added 30 November 2026.*
+
+Write $\mathrm{FE}(n)$ for this statement: every graph $G$ on $n$ vertices with $\delta(G)\ge n/2$ has $R_b(G)$ connected for every vertex $b$. Here $R_b(G)$ is as in §6, item 4. Its vertices are the Hamiltonian paths $w_1\cdots w_n$ with $w_n=b$, and its moves are the backbites at $w_1$.
+
+**Proposition 1.** $\mathrm{FE}(n)$ holds for every $n\le 12$.
+
+This is an exhaustive computation in C over the output of `geng`.
+
+- $n=11$: all 868,311 graphs with $\delta\ge6$ and every $b$, a total of 9,551,421 pairs.
+- $n=12$: all 495,369,040 graphs with $\delta\ge6$ and every $b$, a total of 5,944,428,480 pairs.
+- Most pairs are settled by a spanning skeleton that is forcing for the anchored moves:
+  - the square of a Hamiltonian path, anchored at one of its three end vertices on either side;
+  - the circulant $C_n(1,3)$, anchored anywhere.
+
+  Both skeletons were verified to be forcing in this sense by exhaustive search for $n=7,\dots,12$.
+- The remaining 557,522 pairs at $n=12$ were checked directly.
+- The pruned and unpruned computations agree for $n=7,8,9$. An independent audit recomputed $n\le10$ with separate code.
+
+Code and logs are in `verification/anchored/`.
+
+**Lemma 5 (decomposition).** Fix $c\in V(G)$. For $p\in N(c)$ let $X_p$ be the set of Hamiltonian paths of $G$ ending with $p,c$.
+
+- (i) Deleting $c$ is an isomorphism from the subgraph of $R_c(G)$ induced by $X_p$ onto $R_p(G-c)$.
+- (ii) Every other move of $R_c(G)$ has target $c$. It maps $Pc\in X_p$ to $P^{R}c\in X_f$, where $P$ is a Hamiltonian path of $G-c$ from some $f\in N(c)$ to $p$.
+
+Hence $R_c(G)$ is connected if two conditions hold:
+
+- (a) $R_p(G-c)$ is nonempty and connected for every $p\in N(c)$;
+- (b) the graph $\Gamma_c$ on $N(c)$ is connected. In $\Gamma_c$, $p\sim f$ when $G-c$ has a Hamiltonian $p$–$f$ path.
+
+*Proof.* A backbite at $w_1$ with target $w_k$, $k\le n-1$, keeps the edge $w_{n-1}w_n$. On $w_1\cdots w_{n-1}$ it acts as a backbite of $G-c$ at the free end, and conversely. A backbite with target $w_n=c$ requires $w_1\sim c$ and reverses $w_1\cdots w_{n-1}$. $\square$
+
+The "if" part of Lemma 5 is formalized in Lean, in the folder `lean-anchored/`.
+
+**Lemma 6.** Let $X$ have $2k+1$ vertices and $\delta(X)\ge k\ge1$. If $X$ is not Hamiltonian, then $\alpha(X)\ge k+1$ or $X\cong K_1\vee 2K_k$.
+
+This is Theorem 2 of [BGOS]; we include a short proof.
+
+*Proof.*
+
+- Every component of $X$ has at least $k+1$ vertices, so $X$ is connected.
+- *$X$ has a cut vertex $z$.* Every component of $X-z$ has at least $k$ vertices. So there are exactly two components, and $X\cong K_1\vee 2K_k$.
+- *$X$ is 2-connected.* By Dirac's theorem [D], $X$ has a cycle $c_1\cdots c_{2k}$. Let $x$ be the vertex off it.
+  - The neighbours of $x$ lie on the cycle, and no two of them are consecutive. So $N(x)=\{c_1,c_3,\dots,c_{2k-1}\}$.
+  - Suppose $c_{p+1}\sim c_{q+1}$ for some odd $p<q$. Then $x\,c_p\cdots c_1\,c_{2k}\cdots c_{q+1}\,c_{p+1}\cdots c_q\,x$ is a Hamiltonian cycle.
+  - So $\{x,c_2,c_4,\dots,c_{2k}\}$ is independent. $\square$
+
+**Lemma 7.** Let $F$ be $r$-regular on $2r+s$ vertices, with $s\ge2$. Then $F$ can be covered by at most $s-1$ vertex-disjoint paths, except in two cases: $r=0$, or $s=2$ and $F\cong2K_{r+1}$.
+
+*Proof.* Let $r\ge1$.
+
+- *$F$ has no independent set $I$ of size $r+s$.* The $r(r+s)$ edges leaving $I$ would end on the other $r$ vertices, which have only $r^2$ edge-ends.
+- *$s\ge3$.* Let $Y=K_{s-1}\vee F$ and $k=r+s-1$.
+  - $Y$ has $2k+1$ vertices, $\delta(Y)=k$ and $\alpha(Y)\le k$.
+  - $Y$ has at least two universal vertices, so $Y\not\cong K_1\vee 2K_k$.
+  - By Lemma 6, $Y$ is Hamiltonian. Removing the $s-1$ clique vertices from a Hamiltonian cycle leaves at most $s-1$ paths covering $F$.
+- *$s=2$ and $F$ connected.* Add a vertex adjacent to all of $F$. The result has $2r+3$ vertices and minimum degree $r+1$, and it is not $K_1\vee 2K_{r+1}$. By Lemma 6 it is Hamiltonian, so $F$ has a Hamiltonian path.
+- *$s=2$ and $F$ disconnected.* Each component has at least $r+1$ vertices, so $F\cong 2K_{r+1}$. $\square$
+
+**Lemma 8.** Let $h\ge2$, let $G'$ have $2h$ vertices with $\delta(G')\ge h$, and let $u\ne v$. Then $G'$ has no Hamiltonian $u$–$v$ path if and only if one of these holds:
+
+- (A) $G'-\{u,v\}\cong 2K_{h-1}$, and $u$ and $v$ are adjacent to all other vertices;
+- (B) $G'$ has an independent set of size $h$ containing neither $u$ nor $v$.
+
+Lemma 8 is essentially known. Its "only if" direction is closely related to Theorem 1.5 of [LL], which is stated for degree sums at least $n$. [SSK] characterize the graphs that satisfy Ore's condition but are not Hamiltonian-connected, and the regular case is due to Tomescu [To]. We include a self-contained proof of the exact form we use.
+
+*Proof.*
+
+- *Sufficiency.* Under (A), $G'-\{u,v\}$ is disconnected. Under (B), the $h$ independent vertices would need pairwise non-consecutive interior positions, and there are at most $h-1$ of these.
+- *Setup.* Let $X=G'+w$ with $N(w)=\{u,v\}$. A Hamiltonian $u$–$v$ path of $G'$ is the same as a Hamiltonian cycle of $X$.
+- *Closure.* Let $K$ be the closure of $X$ [BC]: repeatedly join non-adjacent vertices whose degree sum is at least $2h+1$. Then $X$ is Hamiltonian if and only if $K$ is.
+- *Structure of $K$.*
+  - Every vertex of $G'$ with $K$-degree at least $h+1$ is adjacent in $K$ to all of $V(G')$. Let $U$ be the set of these vertices, $s=|U|$, and $W=V(G')\smallsetminus U$.
+  - $U$ contains $u$ and $v$, so $s\ge 2$.
+  - If $w$ had $K$-degree at least $h+1$, it would be joined to every vertex and $W$ would be empty. So assume $W\ne\emptyset$.
+  - Each $z\in W$ has $K$-degree exactly $h$ and $G'$-degree at least $h$, so no edge at $z$ was added. Hence $N_K(z)=N_{G'}(z)$, which contains $U$ and not $w$.
+  - Hence $F=G'[W]$ is $(h-s)$-regular on $2h-s$ vertices, and $N_K(w)\subseteq U$.
+- *Counting paths.* A Hamiltonian cycle of $K$ passes through $w$ and two vertices of $U$. Between consecutive vertices of $U$ it covers $W$ by at most $s-1$ paths of $F$.
+
+  Conversely, such a cover gives a Hamiltonian cycle. Its ends can be taken to be $u$ and $v$, because $U$ is complete to $V(G')$.
+- *Conclusion.* There is no Hamiltonian $u$–$v$ path if and only if $W\ne\emptyset$ and $F$ needs at least $s$ paths. By Lemma 7 this happens exactly in two cases:
+  - $h=s$: then $W$ is an independent $h$-set, which is (B);
+  - $s=2$ and $F\cong 2K_{h-1}$: this is (A). $\square$
+
+**Theorem 2.** Let $G'$ have $2h$ vertices with $\delta(G')\ge h$, and let $S\subseteq V(G')$ with $|S|\ge h+1$. Then the graph $\Gamma[S]$ on $S$ is connected. In $\Gamma[S]$, $p\sim f$ when $G'$ has a Hamiltonian $p$–$f$ path.
+
+*Proof.* For $h\le 2$ this is a finite check, so let $h\ge3$. Suppose $S=A\sqcup B$, with $A$ and $B$ nonempty and no Hamiltonian path between $A$ and $B$.
+
+- *Some pair is of type (A).* Then $G'$ has no independent set of size $h$. Moreover, $u$ and $v$ are its only universal vertices. So $\{u,v\}$ is the only pair without a Hamiltonian path, and $|S|=2$, a contradiction.
+- *Every pair is of type (B).*
+  - Two different independent $h$-sets force $G'=K_{h,h}$. In $K_{h,h}$ a Hamiltonian path joins any two vertices on opposite sides, and $S$ meets both sides.
+  - Otherwise the independent $h$-set $W$ is unique, and $S\subseteq V\smallsetminus W$ has at most $h$ vertices, a contradiction. $\square$
+
+Lemma 8 and Theorem 2 were also checked by exhaustive computation for all graphs with $2h\le 12$, with no mismatch. That includes 495,369,040 graphs at $2h=12$.
+
+**Theorem 3 (odd step).** $\mathrm{FE}(2h)$ implies $\mathrm{FE}(2h+1)$ for every $h\ge1$.
+
+Consequently $\mathrm{FE}(13)$ holds, and the anchored backbite conjecture holds for all $n$ if and only if it holds for all even $n$.
+
+*Proof.* Let $G$ have $n=2h+1$ vertices and $\delta(G)\ge n/2$, so $\delta(G)\ge h+1$. Fix $c\in V(G)$.
+
+- $G-c$ has $2h$ vertices and minimum degree at least $h$.
+- $G-c$ is Hamiltonian [D], so every $R_p(G-c)$ is nonempty. By $\mathrm{FE}(2h)$, every $R_p(G-c)$ is connected.
+- $|N(c)|\ge h+1$, so $\Gamma_c=\Gamma[N(c)]$ is connected by Theorem 2.
+- Lemma 5 gives that $R_c(G)$ is connected. $\square$
+
+**Proposition 2 (universal anchor).** If $c$ is adjacent to every other vertex of $G$, then $R_c(G)$ and $R(G-c)$ have the same number of components.
+
+Consequently, $\mathrm{FE}(n+1)$ implies Conjecture 7.8 for every graph on $n$ vertices with $\delta\ge(n-1)/2$. For odd $n$ this is below the Dirac threshold. The implication is also noted in [Es]. In particular, by Proposition 1, every graph on 11 vertices with $\delta\ge5$ has connected $R(G)$.
+
+*Proof.* Write $H=G-c$.
+
+- The paths of $G$ ending at $c$ are the oriented Hamiltonian paths of $H$, followed by $c$.
+- A move with target in $H$ is a backbite of $H$ at its front end. The move with target $c$ is always available and reverses the path.
+- A backbite of $H$ at its back end is a reversal, followed by a front backbite, followed by a reversal.
+- So the components of $R_c(G)$ are closed under reversal, and they correspond one-to-one to the components of $R(H)$.
+- For the consequence, apply this to $G=K_1\vee H$. $\square$
+
+**Remark (what remains).** The even step $\mathrm{FE}(2h+1)\Rightarrow\mathrm{FE}(2h+2)$ is open. At a universal anchor it contains Conjecture 7.8 for graphs of odd order $2h+1$ with $\delta\ge h$, which is also open: the crossing lemma of [Es] needs degree sum at least $n$. So a proof of the anchored backbite conjecture for all $n$ must go below the Dirac threshold in Kazazi's conjecture.
+
 ## References
 
 - [K] A. Kazazi, *Connectivity of the reconfiguration graph of Hamiltonian paths*, arXiv:2610.05068 (2026).
@@ -316,6 +438,11 @@ All code is in `code/` and all raw outputs are in `data/`. Graphs were generated
 - [KPS] P. Kleer, V. Patel, F. Stroh, Switch-based Markov chains for sampling Hamiltonian cycles in dense graphs, *Electron. J. Combin.* 27(4) (2020), #P4.29.
 - [Y] R. Yonezu, *Exact Backbite Diameter of Squared Paths*, v0.4, Zenodo, 22 October 2026, doi:10.5281/zenodo.23548698.
 - [Ga] A. Garib, *Backbite connectivity above the Dirac threshold*, GitHub repository `Repla09/solved-conjectures`, folder `results/backbite-dirac`, commit `dd680f4`, 27 November 2026.
+- [BC] J. A. Bondy, V. Chvátal, A method in graph theory, *Discrete Math.* 15 (1976), 111–135.
+- [To] I. Tomescu, On Hamiltonian-connected regular graphs, *J. Graph Theory* 7 (1983), 429–436.
+- [BGOS] Y. Büyükçolak, D. Gözüpek, S. Özkan, M. Shalom, A simple extension of Dirac's theorem on Hamiltonicity, arXiv:1606.03687 (2016).
+- [LL] Y. Li, R. Luo, Ore's theorem for rainbow Hamiltonian-connected graphs, arXiv:2512.12143 (2025).
+- [SSK] Y.-K. Shih, H. Su, S.-S. Kao, On the Hamiltonian-connectedness for graphs satisfying Ore's theorem, in: *Advances in Intelligent Systems and Applications*, Vol. 1, Springer (2013), 25–31.
 - [Es] Estereg, *Kazazi's Conjecture 7.8: backbite connectivity at minimum degree n/2*, GitHub repository `Estereg/math-results`, folder `kazazi-backbite-conjecture`, 27–28 November 2026.
 
 ## How this was produced
@@ -331,6 +458,7 @@ This note was produced with AI assistance and then checked.
   - wrote this text.
 - **Independent checks.** A separate Claude instance, with no access to the reasoning above, refereed v1 adversarially and re-ran the computations with its own code; see `VERIFICATION.md`. GPT-6.2 Sol refereed v1 independently; see `REVIEW_GPT-6.2-Sol.md`. Both found the proof of Theorem 1 correct.
 - **Audit of v1.1 (29 Nov 2026).** A further Claude (Opus) instance re-derived the proof of Theorem 1 step by step and recomputed every figure of §6 with its own code, including the full $n=12$ containment test. It found no mathematical error, only the precision fixes listed for v1.2 in `CHANGELOG.md`; see `verification/audit_2026-11-29/`.
+- **Section 7 (30 Nov 2026).** Claude (Opus 5.5) agents ran the exhaustive computations and found and proved Lemmas 6–8, Theorem 2 and Theorem 3. The coordinating Claude session checked the proofs line by line.
 - **Lean formalization.** Claude (Opus 5.5) agents formalized Theorem 1 and every lemma it uses in Lean 4 with Mathlib (`lean/`). The Lean kernel checks the whole proof, using only the standard axioms. The coordinating Claude session checked that the Lean statement of Theorem 1 and the underlying definitions match this paper.Their minor fixes, and the corrections they found in §6 and the remarks, are incorporated in v1.1 (`CHANGELOG.md`).
 
 Errors are possible. Corrections are welcome via GitHub issues.

@@ -1,0 +1,6 @@
+m=7
+SUMMARY graphs=150 ham_closure_incomplete=41 with_phi=29 failing pairs by type (0=T,1=M,2=L): TT=55 TM=12 TL=0 MM=0 ML=4 LL=1
+m=9
+SUMMARY graphs=15471 ham_closure_incomplete=348 with_phi=104 failing pairs by type (0=T,1=M,2=L): TT=484 TM=6 TL=0 MM=0 ML=0 LL=0
+m=11
+SUMMARY graphs=22849510 ham_closure_incomplete=19663 with_phi=388 failing pairs by type (0=T,1=M,2=L): TT=3544 TM=6 TL=0 MM=0 ML=0 LL=0

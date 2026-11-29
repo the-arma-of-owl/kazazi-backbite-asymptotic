@@ -1,0 +1,8 @@
+m=7
+SUMMARY pairs=1050 G1_fail_ham=0 (dirty 0) G1_fail_nonham=22
+m=9
+SUMMARY pairs=139239 G1_fail_ham=0 (dirty 0) G1_fail_nonham=63
+m=11
+../logs/statgl11_1.log:SUMMARY pairs=91022943 G1_fail_ham=0 (dirty 0) G1_fail_nonham=6
+../logs/statgl11_2.log:SUMMARY pairs=88597663 G1_fail_ham=0 (dirty 0) G1_fail_nonham=10
+../logs/statgl11_0.log:SUMMARY pairs=71724004 G1_fail_ham=0 (dirty 0) G1_fail_nonham=198

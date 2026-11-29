@@ -1,0 +1,9 @@
+m=5
+SUMMARY graphs=11 closure_complete=3 dp=8 endpoint_mismatch=0 gammaodd_fail=0 clean_not_universal=0 nw_fail=0
+m=7
+SUMMARY graphs=150 closure_complete=104 dp=46 endpoint_mismatch=0 gammaodd_fail=0 clean_not_universal=0 nw_fail=0
+m=9
+SUMMARY graphs=15471 closure_complete=15111 dp=360 endpoint_mismatch=0 gammaodd_fail=0 clean_not_universal=0 nw_fail=0
+m=11
+../logs/odd11_0.log:SUMMARY graphs=10459609 closure_complete=10450413 dp=9196 endpoint_mismatch=0 gammaodd_fail=0 clean_not_universal=0 nw_fail=0
+../logs/odd11_1.log:SUMMARY graphs=12389901 closure_complete=12379399 dp=10502 endpoint_mismatch=0 gammaodd_fail=0 clean_not_universal=0 nw_fail=0

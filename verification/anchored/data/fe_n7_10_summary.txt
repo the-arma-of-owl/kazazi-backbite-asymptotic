@@ -1,0 +1,8 @@
+n=7 d>=4
+SUMMARY graphs=29 pairs=203 skip_sq=188 skip_c13=0 direct=15 no_hampath=0 max_paths=96 failing_graphs=0
+n=8 d>=4
+SUMMARY graphs=424 pairs=3392 skip_sq=2993 skip_c13=124 direct=275 no_hampath=0 max_paths=480 failing_graphs=0
+n=9 d>=5
+SUMMARY graphs=1165 pairs=10485 skip_sq=10222 skip_c13=4 direct=259 no_hampath=0 max_paths=7200 failing_graphs=0
+n=10 d>=5
+SUMMARY graphs=108376 pairs=1083760 skip_sq=1067214 skip_c13=5654 direct=10892 no_hampath=0 max_paths=14400 failing_graphs=0

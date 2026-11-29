@@ -1,0 +1,13 @@
+m=4 (DP on every graph)
+SUMMARY closure_complete=0 graphs=3 mismatches=0 with_phi=2 typeA_only=0 typeB_unique_W=0 Khh=0 mixed=2 maxbeta=2
+m=6 (DP on every graph)
+SUMMARY closure_complete=0 graphs=19 mismatches=0 with_phi=6 typeA_only=2 typeB_unique_W=3 Khh=1 mixed=0 maxbeta=3
+m=8 (DP on every graph)
+SUMMARY closure_complete=0 graphs=424 mismatches=0 with_phi=13 typeA_only=2 typeB_unique_W=10 Khh=1 mixed=0 maxbeta=4
+m=10 (DP on every graph)
+SUMMARY closure_complete=0 graphs=108376 mismatches=0 with_phi=36 typeA_only=2 typeB_unique_W=33 Khh=1 mixed=0 maxbeta=5
+m=12 (closure fast path), 4 shards:
+SUMMARY closure_complete=121012036 graphs=121014325 mismatches=0 with_phi=118 typeA_only=2 typeB_unique_W=115 Khh=1 mixed=0 maxbeta=6
+SUMMARY closure_complete=107868213 graphs=107870182 mismatches=0 with_phi=36 typeA_only=0 typeB_unique_W=36 Khh=0 mixed=0 maxbeta=6
+SUMMARY closure_complete=149440116 graphs=149442369 mismatches=0 with_phi=3 typeA_only=0 typeB_unique_W=3 Khh=0 mixed=0 maxbeta=6
+SUMMARY closure_complete=117040518 graphs=117042164 mismatches=0 with_phi=1 typeA_only=0 typeB_unique_W=1 Khh=0 mixed=0 maxbeta=6

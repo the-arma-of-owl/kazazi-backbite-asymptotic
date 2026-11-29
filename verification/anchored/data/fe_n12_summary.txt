@@ -1,0 +1,1 @@
+shards=4000 pairs=5944428480 graphs=495369040 no_hampath=0 skip_c13=2926629 failing_graphs=0 direct=557522 skip_sq=5940944329 max_paths=739584

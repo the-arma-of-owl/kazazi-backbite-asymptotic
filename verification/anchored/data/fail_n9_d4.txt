@@ -1,0 +1,63 @@
+FAIL H?B~vrw b=0 paths=576 comps=4 sizes: 144 144 144 144
+FAIL H?B~vrw b=1 paths=576 comps=4 sizes: 144 144 144 144
+FAIL H?B~vrw b=2 paths=576 comps=4 sizes: 144 144 144 144
+FAIL H?B~vrw b=3 paths=576 comps=4 sizes: 144 144 144 144
+FAIL H?B~vrw b=4 paths=576 comps=4 sizes: 144 144 144 144
+FAIL H?B~vr{ b=0 paths=576 comps=4 sizes: 144 144 144 144
+FAIL H?B~vr{ b=1 paths=576 comps=4 sizes: 144 144 144 144
+FAIL H?B~vr{ b=2 paths=576 comps=4 sizes: 144 144 144 144
+FAIL H?B~vr{ b=3 paths=576 comps=4 sizes: 144 144 144 144
+FAIL H?B~vr{ b=4 paths=576 comps=4 sizes: 144 144 144 144
+FAIL H?B~vr} b=0 paths=576 comps=4 sizes: 144 144 144 144
+FAIL H?B~vr} b=1 paths=576 comps=4 sizes: 144 144 144 144
+FAIL H?B~vr} b=2 paths=576 comps=4 sizes: 144 144 144 144
+FAIL H?B~vr} b=3 paths=576 comps=4 sizes: 144 144 144 144
+FAIL H?B~vr} b=4 paths=576 comps=4 sizes: 144 144 144 144
+FAIL H?B~vr~ b=0 paths=576 comps=4 sizes: 144 144 144 144
+FAIL H?B~vr~ b=1 paths=576 comps=4 sizes: 144 144 144 144
+FAIL H?B~vr~ b=2 paths=576 comps=4 sizes: 144 144 144 144
+FAIL H?B~vr~ b=3 paths=576 comps=4 sizes: 144 144 144 144
+FAIL H?B~vr~ b=4 paths=576 comps=4 sizes: 144 144 144 144
+FAIL H?B~vzy b=0 paths=576 comps=4 sizes: 144 144 144 144
+FAIL H?B~vzy b=1 paths=576 comps=4 sizes: 144 144 144 144
+FAIL H?B~vzy b=2 paths=576 comps=4 sizes: 144 144 144 144
+FAIL H?B~vzy b=3 paths=576 comps=4 sizes: 144 144 144 144
+FAIL H?B~vzy b=4 paths=576 comps=4 sizes: 144 144 144 144
+FAIL H?B~vz} b=0 paths=576 comps=4 sizes: 144 144 144 144
+FAIL H?B~vz} b=1 paths=576 comps=4 sizes: 144 144 144 144
+FAIL H?B~vz} b=2 paths=576 comps=4 sizes: 144 144 144 144
+FAIL H?B~vz} b=3 paths=576 comps=4 sizes: 144 144 144 144
+FAIL H?B~vz} b=4 paths=576 comps=4 sizes: 144 144 144 144
+FAIL H?B~vz| b=0 paths=576 comps=4 sizes: 144 144 144 144
+FAIL H?B~vz| b=1 paths=576 comps=4 sizes: 144 144 144 144
+FAIL H?B~vz| b=2 paths=576 comps=4 sizes: 144 144 144 144
+FAIL H?B~vz| b=3 paths=576 comps=4 sizes: 144 144 144 144
+FAIL H?B~vz| b=4 paths=576 comps=4 sizes: 144 144 144 144
+FAIL H?B~vz~ b=0 paths=576 comps=4 sizes: 144 144 144 144
+FAIL H?B~vz~ b=1 paths=576 comps=4 sizes: 144 144 144 144
+FAIL H?B~vz~ b=2 paths=576 comps=4 sizes: 144 144 144 144
+FAIL H?B~vz~ b=3 paths=576 comps=4 sizes: 144 144 144 144
+FAIL H?B~vz~ b=4 paths=576 comps=4 sizes: 144 144 144 144
+FAIL H?B~v~} b=0 paths=576 comps=4 sizes: 144 144 144 144
+FAIL H?B~v~} b=1 paths=576 comps=4 sizes: 144 144 144 144
+FAIL H?B~v~} b=2 paths=576 comps=4 sizes: 144 144 144 144
+FAIL H?B~v~} b=3 paths=576 comps=4 sizes: 144 144 144 144
+FAIL H?B~v~} b=4 paths=576 comps=4 sizes: 144 144 144 144
+FAIL H?B~v~~ b=0 paths=576 comps=4 sizes: 144 144 144 144
+FAIL H?B~v~~ b=1 paths=576 comps=4 sizes: 144 144 144 144
+FAIL H?B~v~~ b=2 paths=576 comps=4 sizes: 144 144 144 144
+FAIL H?B~v~~ b=3 paths=576 comps=4 sizes: 144 144 144 144
+FAIL H?B~v~~ b=4 paths=576 comps=4 sizes: 144 144 144 144
+FAIL H?B~~~~ b=0 paths=576 comps=4 sizes: 144 144 144 144
+FAIL H?B~~~~ b=1 paths=576 comps=4 sizes: 144 144 144 144
+FAIL H?B~~~~ b=2 paths=576 comps=4 sizes: 144 144 144 144
+FAIL H?B~~~~ b=3 paths=576 comps=4 sizes: 144 144 144 144
+FAIL H?B~~~~ b=4 paths=576 comps=4 sizes: 144 144 144 144
+FAIL HQhTQj~ b=0 paths=144 comps=6 sizes: 24 24 24 24 24 24
+FAIL HQhTQj~ b=1 paths=144 comps=6 sizes: 24 24 24 24 24 24
+FAIL HQhTQj~ b=2 paths=144 comps=6 sizes: 24 24 24 24 24 24
+FAIL HQhTQj~ b=3 paths=144 comps=6 sizes: 24 24 24 24 24 24
+FAIL HQhTQj~ b=4 paths=144 comps=6 sizes: 24 24 24 24 24 24
+FAIL HQhTQj~ b=5 paths=144 comps=6 sizes: 24 24 24 24 24 24
+FAIL HQhTQj~ b=6 paths=144 comps=6 sizes: 24 24 24 24 24 24
+FAIL HQhTQj~ b=7 paths=144 comps=6 sizes: 24 24 24 24 24 24

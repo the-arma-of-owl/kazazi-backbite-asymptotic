@@ -1,0 +1,580 @@
+FAIL I?ABvz{~? b=0 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?ABvz{~? b=1 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:3d 144:100:3d 216:40:3d 144:80:3d
+FAIL I?ABvz{~? b=2 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:3b 144:100:3b 216:40:3b 144:80:3b
+FAIL I?ABvz{~? b=3 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:37 144:100:37 216:40:37 144:80:37
+FAIL I?ABvz{~? b=4 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:2f 144:100:2f 216:40:2f 144:80:2f
+FAIL I?ABvz{~? b=5 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e
+FAIL I?ABvz{~_ b=0 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?ABvz{~_ b=1 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:3d 144:100:3d 216:40:3d 144:80:3d
+FAIL I?ABvz{~_ b=2 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:3b 144:100:3b 216:40:3b 144:80:3b
+FAIL I?ABvz{~_ b=3 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:37 144:100:37 216:40:37 144:80:37
+FAIL I?ABvz{~_ b=4 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:2f 144:100:2f 216:40:2f 144:80:2f
+FAIL I?ABvz{~_ b=5 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e
+FAIL I?ABvz{~O b=0 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?ABvz{~O b=1 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:3d 144:100:3d 216:40:3d 144:80:3d
+FAIL I?ABvz{~O b=2 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:3b 144:100:3b 216:40:3b 144:80:3b
+FAIL I?ABvz{~O b=3 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:37 144:100:37 216:40:37 144:80:37
+FAIL I?ABvz{~O b=4 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:2f 144:100:2f 216:40:2f 144:80:2f
+FAIL I?ABvz{~O b=5 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e
+FAIL I?ABvz{~o b=0 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?ABvz{~o b=1 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:3d 144:100:3d 216:40:3d 144:80:3d
+FAIL I?ABvz{~o b=2 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:3b 144:100:3b 216:40:3b 144:80:3b
+FAIL I?ABvz{~o b=3 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:37 144:100:37 216:40:37 144:80:37
+FAIL I?ABvz{~o b=4 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:2f 144:100:2f 216:40:2f 144:80:2f
+FAIL I?ABvz{~o b=5 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e
+FAIL I?ABvz{~W b=0 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?ABvz{~W b=1 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:3d 144:100:3d 216:40:3d 144:80:3d
+FAIL I?ABvz{~W b=2 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:3b 144:100:3b 216:40:3b 144:80:3b
+FAIL I?ABvz{~W b=3 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:37 144:100:37 216:40:37 144:80:37
+FAIL I?ABvz{~W b=4 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:2f 144:100:2f 216:40:2f 144:80:2f
+FAIL I?ABvz{~W b=5 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e
+FAIL I?ABvz{~w b=0 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?ABvz{~w b=1 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:3d 144:100:3d 216:40:3d 144:80:3d
+FAIL I?ABvz{~w b=2 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:3b 144:100:3b 216:40:3b 144:80:3b
+FAIL I?ABvz{~w b=3 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:37 144:100:37 216:40:37 144:80:37
+FAIL I?ABvz{~w b=4 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:2f 144:100:2f 216:40:2f 144:80:2f
+FAIL I?ABvz{~w b=5 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e
+FAIL I?ABvz}~_ b=0 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?ABvz}~_ b=1 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:3d 144:100:3d 216:40:3d 144:80:3d
+FAIL I?ABvz}~_ b=2 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:3b 144:100:3b 216:40:3b 144:80:3b
+FAIL I?ABvz}~_ b=3 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:37 144:100:37 216:40:37 144:80:37
+FAIL I?ABvz}~_ b=4 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:2f 144:100:2f 216:40:2f 144:80:2f
+FAIL I?ABvz}~_ b=5 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e
+FAIL I?ABvz}~O b=0 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?ABvz}~O b=1 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:3d 144:100:3d 216:40:3d 144:80:3d
+FAIL I?ABvz}~O b=2 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:3b 144:100:3b 216:40:3b 144:80:3b
+FAIL I?ABvz}~O b=3 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:37 144:100:37 216:40:37 144:80:37
+FAIL I?ABvz}~O b=4 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:2f 144:100:2f 216:40:2f 144:80:2f
+FAIL I?ABvz}~O b=5 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e
+FAIL I?ABvz}~o b=0 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?ABvz}~o b=1 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:3d 144:100:3d 216:40:3d 144:80:3d
+FAIL I?ABvz}~o b=2 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:3b 144:100:3b 216:40:3b 144:80:3b
+FAIL I?ABvz}~o b=3 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:37 144:100:37 216:40:37 144:80:37
+FAIL I?ABvz}~o b=4 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:2f 144:100:2f 216:40:2f 144:80:2f
+FAIL I?ABvz}~o b=5 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e
+FAIL I?ABvz}~g b=0 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?ABvz}~g b=1 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:3d 144:100:3d 216:40:3d 144:80:3d
+FAIL I?ABvz}~g b=2 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:3b 144:100:3b 216:40:3b 144:80:3b
+FAIL I?ABvz}~g b=3 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:37 144:100:37 216:40:37 144:80:37
+FAIL I?ABvz}~g b=4 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:2f 144:100:2f 216:40:2f 144:80:2f
+FAIL I?ABvz}~g b=5 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e
+FAIL I?ABvz}~W b=0 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?ABvz}~W b=1 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:3d 144:100:3d 216:40:3d 144:80:3d
+FAIL I?ABvz}~W b=2 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:3b 144:100:3b 216:40:3b 144:80:3b
+FAIL I?ABvz}~W b=3 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:37 144:100:37 216:40:37 144:80:37
+FAIL I?ABvz}~W b=4 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:2f 144:100:2f 216:40:2f 144:80:2f
+FAIL I?ABvz}~W b=5 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e
+FAIL I?ABvz}~w b=0 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?ABvz}~w b=1 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:3d 144:100:3d 216:40:3d 144:80:3d
+FAIL I?ABvz}~w b=2 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:3b 144:100:3b 216:40:3b 144:80:3b
+FAIL I?ABvz}~w b=3 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:37 144:100:37 216:40:37 144:80:37
+FAIL I?ABvz}~w b=4 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:2f 144:100:2f 216:40:2f 144:80:2f
+FAIL I?ABvz}~w b=5 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e
+FAIL I?ABvz|~W b=0 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?ABvz|~W b=1 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:3d 144:100:3d 216:40:3d 144:80:3d
+FAIL I?ABvz|~W b=2 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:3b 144:100:3b 216:40:3b 144:80:3b
+FAIL I?ABvz|~W b=3 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:37 144:100:37 216:40:37 144:80:37
+FAIL I?ABvz|~W b=4 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:2f 144:100:2f 216:40:2f 144:80:2f
+FAIL I?ABvz|~W b=5 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e
+FAIL I?ABvz|~w b=0 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?ABvz|~w b=1 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:3d 144:100:3d 216:40:3d 144:80:3d
+FAIL I?ABvz|~w b=2 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:3b 144:100:3b 216:40:3b 144:80:3b
+FAIL I?ABvz|~w b=3 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:37 144:100:37 216:40:37 144:80:37
+FAIL I?ABvz|~w b=4 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:2f 144:100:2f 216:40:2f 144:80:2f
+FAIL I?ABvz|~w b=5 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e
+FAIL I?ABvz~~w b=0 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?ABvz~~w b=1 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:3d 144:100:3d 216:40:3d 144:80:3d
+FAIL I?ABvz~~w b=2 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:3b 144:100:3b 216:40:3b 144:80:3b
+FAIL I?ABvz~~w b=3 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:37 144:100:37 216:40:37 144:80:37
+FAIL I?ABvz~~w b=4 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:2f 144:100:2f 216:40:2f 144:80:2f
+FAIL I?ABvz~~w b=5 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e
+FAIL I?ABv~}~o b=0 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?ABv~}~o b=1 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:3d 144:100:3d 216:40:3d 144:80:3d
+FAIL I?ABv~}~o b=2 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:3b 144:100:3b 216:40:3b 144:80:3b
+FAIL I?ABv~}~o b=3 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:37 144:100:37 216:40:37 144:80:37
+FAIL I?ABv~}~o b=4 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:2f 144:100:2f 216:40:2f 144:80:2f
+FAIL I?ABv~}~o b=5 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e
+FAIL I?ABv~}~W b=0 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?ABv~}~W b=1 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:3d 144:100:3d 216:40:3d 144:80:3d
+FAIL I?ABv~}~W b=2 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:3b 144:100:3b 216:40:3b 144:80:3b
+FAIL I?ABv~}~W b=3 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:37 144:100:37 216:40:37 144:80:37
+FAIL I?ABv~}~W b=4 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:2f 144:100:2f 216:40:2f 144:80:2f
+FAIL I?ABv~}~W b=5 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e
+FAIL I?ABv~}~w b=0 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?ABv~}~w b=1 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:3d 144:100:3d 216:40:3d 144:80:3d
+FAIL I?ABv~}~w b=2 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:3b 144:100:3b 216:40:3b 144:80:3b
+FAIL I?ABv~}~w b=3 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:37 144:100:37 216:40:37 144:80:37
+FAIL I?ABv~}~w b=4 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:2f 144:100:2f 216:40:2f 144:80:2f
+FAIL I?ABv~}~w b=5 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e
+FAIL I?ABv~~~w b=0 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?ABv~~~w b=1 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:3d 144:100:3d 216:40:3d 144:80:3d
+FAIL I?ABv~~~w b=2 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:3b 144:100:3b 216:40:3b 144:80:3b
+FAIL I?ABv~~~w b=3 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:37 144:100:37 216:40:37 144:80:37
+FAIL I?ABv~~~w b=4 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 144:200:2f 144:100:2f 216:40:2f 144:80:2f
+FAIL I?ABv~~~w b=5 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AFrz{~? b=0 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AFrz{~? b=1 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:3d 168:100:3d 192:40:3d 192:80:3d
+FAIL I?AFrz{~? b=2 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:3b 168:100:3b 192:40:3b 192:80:3b
+FAIL I?AFrz{~? b=3 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:37 168:100:37 192:40:37 192:80:37
+FAIL I?AFrz{~? b=4 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:2f 168:100:2f 192:40:2f 192:80:2f
+FAIL I?AFrz{~? b=5 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AFrz{~_ b=0 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AFrz{~_ b=1 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:3d 168:100:3d 192:40:3d 192:80:3d
+FAIL I?AFrz{~_ b=2 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:3b 168:100:3b 192:40:3b 192:80:3b
+FAIL I?AFrz{~_ b=3 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:37 168:100:37 192:40:37 192:80:37
+FAIL I?AFrz{~_ b=4 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:2f 168:100:2f 192:40:2f 192:80:2f
+FAIL I?AFrz{~_ b=5 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AFrz{~G b=0 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AFrz{~G b=1 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:3d 168:100:3d 192:40:3d 192:80:3d
+FAIL I?AFrz{~G b=2 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:3b 168:100:3b 192:40:3b 192:80:3b
+FAIL I?AFrz{~G b=3 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:37 168:100:37 192:40:37 192:80:37
+FAIL I?AFrz{~G b=4 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:2f 168:100:2f 192:40:2f 192:80:2f
+FAIL I?AFrz{~G b=5 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AFrz{~o b=0 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AFrz{~o b=1 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:3d 168:100:3d 192:40:3d 192:80:3d
+FAIL I?AFrz{~o b=2 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:3b 168:100:3b 192:40:3b 192:80:3b
+FAIL I?AFrz{~o b=3 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:37 168:100:37 192:40:37 192:80:37
+FAIL I?AFrz{~o b=4 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:2f 168:100:2f 192:40:2f 192:80:2f
+FAIL I?AFrz{~o b=5 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AFrz{~g b=0 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AFrz{~g b=1 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:3d 168:100:3d 192:40:3d 192:80:3d
+FAIL I?AFrz{~g b=2 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:3b 168:100:3b 192:40:3b 192:80:3b
+FAIL I?AFrz{~g b=3 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:37 168:100:37 192:40:37 192:80:37
+FAIL I?AFrz{~g b=4 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:2f 168:100:2f 192:40:2f 192:80:2f
+FAIL I?AFrz{~g b=5 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AFrz{~w b=0 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AFrz{~w b=1 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:3d 168:100:3d 192:40:3d 192:80:3d
+FAIL I?AFrz{~w b=2 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:3b 168:100:3b 192:40:3b 192:80:3b
+FAIL I?AFrz{~w b=3 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:37 168:100:37 192:40:37 192:80:37
+FAIL I?AFrz{~w b=4 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:2f 168:100:2f 192:40:2f 192:80:2f
+FAIL I?AFrz{~w b=5 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AFrz}~O b=0 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AFrz}~O b=1 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:3d 168:100:3d 192:40:3d 192:80:3d
+FAIL I?AFrz}~O b=2 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:3b 168:100:3b 192:40:3b 192:80:3b
+FAIL I?AFrz}~O b=3 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:37 168:100:37 192:40:37 192:80:37
+FAIL I?AFrz}~O b=4 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:2f 168:100:2f 192:40:2f 192:80:2f
+FAIL I?AFrz}~O b=5 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AFrz}~o b=0 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AFrz}~o b=1 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:3d 168:100:3d 192:40:3d 192:80:3d
+FAIL I?AFrz}~o b=2 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:3b 168:100:3b 192:40:3b 192:80:3b
+FAIL I?AFrz}~o b=3 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:37 168:100:37 192:40:37 192:80:37
+FAIL I?AFrz}~o b=4 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:2f 168:100:2f 192:40:2f 192:80:2f
+FAIL I?AFrz}~o b=5 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AFrz}~g b=0 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AFrz}~g b=1 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:3d 168:100:3d 192:40:3d 192:80:3d
+FAIL I?AFrz}~g b=2 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:3b 168:100:3b 192:40:3b 192:80:3b
+FAIL I?AFrz}~g b=3 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:37 168:100:37 192:40:37 192:80:37
+FAIL I?AFrz}~g b=4 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:2f 168:100:2f 192:40:2f 192:80:2f
+FAIL I?AFrz}~g b=5 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AFrz}~W b=0 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AFrz}~W b=1 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:3d 168:100:3d 192:40:3d 192:80:3d
+FAIL I?AFrz}~W b=2 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:3b 168:100:3b 192:40:3b 192:80:3b
+FAIL I?AFrz}~W b=3 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:37 168:100:37 192:40:37 192:80:37
+FAIL I?AFrz}~W b=4 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:2f 168:100:2f 192:40:2f 192:80:2f
+FAIL I?AFrz}~W b=5 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AFrz}~w b=0 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AFrz}~w b=1 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:3d 168:100:3d 192:40:3d 192:80:3d
+FAIL I?AFrz}~w b=2 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:3b 168:100:3b 192:40:3b 192:80:3b
+FAIL I?AFrz}~w b=3 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:37 168:100:37 192:40:37 192:80:37
+FAIL I?AFrz}~w b=4 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:2f 168:100:2f 192:40:2f 192:80:2f
+FAIL I?AFrz}~w b=5 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AFrz~~o b=0 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AFrz~~o b=1 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:3d 168:100:3d 192:40:3d 192:80:3d
+FAIL I?AFrz~~o b=2 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:3b 168:100:3b 192:40:3b 192:80:3b
+FAIL I?AFrz~~o b=3 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:37 168:100:37 192:40:37 192:80:37
+FAIL I?AFrz~~o b=4 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:2f 168:100:2f 192:40:2f 192:80:2f
+FAIL I?AFrz~~o b=5 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AFrz~~w b=0 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AFrz~~w b=1 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:3d 168:100:3d 192:40:3d 192:80:3d
+FAIL I?AFrz~~w b=2 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:3b 168:100:3b 192:40:3b 192:80:3b
+FAIL I?AFrz~~w b=3 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:37 168:100:37 192:40:37 192:80:37
+FAIL I?AFrz~~w b=4 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:2f 168:100:2f 192:40:2f 192:80:2f
+FAIL I?AFrz~~w b=5 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AFvz{~? b=0 deg_b=5 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AFvz{~? b=1 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:3d 216:100:3d 252:40:3d 216:80:3d
+FAIL I?AFvz{~? b=2 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:3b 216:100:3b 252:40:3b 216:80:3b
+FAIL I?AFvz{~? b=3 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:37 216:100:37 252:40:37 216:80:37
+FAIL I?AFvz{~? b=4 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:2f 216:100:2f 252:40:2f 216:80:2f
+FAIL I?AFvz{~? b=5 deg_b=4 ham=0 paths=576 comps=4 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AFvz{^_ b=0 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AFvz{^_ b=1 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 192:200:3d 168:100:3d 192:40:3d 168:80:3d
+FAIL I?AFvz{^_ b=2 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 192:200:3b 168:100:3b 192:40:3b 168:80:3b
+FAIL I?AFvz{^_ b=3 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 192:200:37 168:100:37 192:40:37 168:80:37
+FAIL I?AFvz{^_ b=4 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 192:200:2f 168:100:2f 192:40:2f 168:80:2f
+FAIL I?AFvz{^_ b=5 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AFvz{~_ b=0 deg_b=5 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AFvz{~_ b=1 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:3d 216:100:3d 252:40:3d 216:80:3d
+FAIL I?AFvz{~_ b=2 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:3b 216:100:3b 252:40:3b 216:80:3b
+FAIL I?AFvz{~_ b=3 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:37 216:100:37 252:40:37 216:80:37
+FAIL I?AFvz{~_ b=4 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:2f 216:100:2f 252:40:2f 216:80:2f
+FAIL I?AFvz{~_ b=5 deg_b=4 ham=0 paths=576 comps=4 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AFvz{~O b=0 deg_b=5 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AFvz{~O b=1 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:3d 216:100:3d 252:40:3d 216:80:3d
+FAIL I?AFvz{~O b=2 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:3b 216:100:3b 252:40:3b 216:80:3b
+FAIL I?AFvz{~O b=3 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:37 216:100:37 252:40:37 216:80:37
+FAIL I?AFvz{~O b=4 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:2f 216:100:2f 252:40:2f 216:80:2f
+FAIL I?AFvz{~O b=5 deg_b=4 ham=0 paths=576 comps=4 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AFvz{^o b=0 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AFvz{^o b=1 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 192:200:3d 168:100:3d 192:40:3d 168:80:3d
+FAIL I?AFvz{^o b=2 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 192:200:3b 168:100:3b 192:40:3b 168:80:3b
+FAIL I?AFvz{^o b=3 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 192:200:37 168:100:37 192:40:37 168:80:37
+FAIL I?AFvz{^o b=4 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 192:200:2f 168:100:2f 192:40:2f 168:80:2f
+FAIL I?AFvz{^o b=5 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AFvz{^W b=0 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AFvz{^W b=1 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 192:200:3d 168:100:3d 192:40:3d 168:80:3d
+FAIL I?AFvz{^W b=2 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 192:200:3b 168:100:3b 192:40:3b 168:80:3b
+FAIL I?AFvz{^W b=3 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 192:200:37 168:100:37 192:40:37 168:80:37
+FAIL I?AFvz{^W b=4 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 192:200:2f 168:100:2f 192:40:2f 168:80:2f
+FAIL I?AFvz{^W b=5 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AFvz{~o b=0 deg_b=5 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AFvz{~o b=1 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:3d 216:100:3d 252:40:3d 216:80:3d
+FAIL I?AFvz{~o b=2 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:3b 216:100:3b 252:40:3b 216:80:3b
+FAIL I?AFvz{~o b=3 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:37 216:100:37 252:40:37 216:80:37
+FAIL I?AFvz{~o b=4 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:2f 216:100:2f 252:40:2f 216:80:2f
+FAIL I?AFvz{~o b=5 deg_b=4 ham=0 paths=576 comps=4 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AFvz{~W b=0 deg_b=5 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AFvz{~W b=1 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:3d 216:100:3d 252:40:3d 216:80:3d
+FAIL I?AFvz{~W b=2 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:3b 216:100:3b 252:40:3b 216:80:3b
+FAIL I?AFvz{~W b=3 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:37 216:100:37 252:40:37 216:80:37
+FAIL I?AFvz{~W b=4 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:2f 216:100:2f 252:40:2f 216:80:2f
+FAIL I?AFvz{~W b=5 deg_b=4 ham=0 paths=576 comps=4 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AFvz{^w b=0 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AFvz{^w b=1 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 192:200:3d 168:100:3d 192:40:3d 168:80:3d
+FAIL I?AFvz{^w b=2 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 192:200:3b 168:100:3b 192:40:3b 168:80:3b
+FAIL I?AFvz{^w b=3 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 192:200:37 168:100:37 192:40:37 168:80:37
+FAIL I?AFvz{^w b=4 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 192:200:2f 168:100:2f 192:40:2f 168:80:2f
+FAIL I?AFvz{^w b=5 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AFvz{~w b=0 deg_b=5 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AFvz{~w b=1 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:3d 216:100:3d 252:40:3d 216:80:3d
+FAIL I?AFvz{~w b=2 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:3b 216:100:3b 252:40:3b 216:80:3b
+FAIL I?AFvz{~w b=3 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:37 216:100:37 252:40:37 216:80:37
+FAIL I?AFvz{~w b=4 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:2f 216:100:2f 252:40:2f 216:80:2f
+FAIL I?AFvz{~w b=5 deg_b=4 ham=0 paths=576 comps=4 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AFvz}~O b=0 deg_b=5 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AFvz}~O b=1 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:3d 216:100:3d 252:40:3d 216:80:3d
+FAIL I?AFvz}~O b=2 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:3b 216:100:3b 252:40:3b 216:80:3b
+FAIL I?AFvz}~O b=3 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:37 216:100:37 252:40:37 216:80:37
+FAIL I?AFvz}~O b=4 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:2f 216:100:2f 252:40:2f 216:80:2f
+FAIL I?AFvz}~O b=5 deg_b=4 ham=0 paths=576 comps=4 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AFvz}^o b=0 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AFvz}^o b=1 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 192:200:3d 168:100:3d 192:40:3d 168:80:3d
+FAIL I?AFvz}^o b=2 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 192:200:3b 168:100:3b 192:40:3b 168:80:3b
+FAIL I?AFvz}^o b=3 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 192:200:37 168:100:37 192:40:37 168:80:37
+FAIL I?AFvz}^o b=4 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 192:200:2f 168:100:2f 192:40:2f 168:80:2f
+FAIL I?AFvz}^o b=5 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AFvz}~o b=0 deg_b=5 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AFvz}~o b=1 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:3d 216:100:3d 252:40:3d 216:80:3d
+FAIL I?AFvz}~o b=2 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:3b 216:100:3b 252:40:3b 216:80:3b
+FAIL I?AFvz}~o b=3 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:37 216:100:37 252:40:37 216:80:37
+FAIL I?AFvz}~o b=4 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:2f 216:100:2f 252:40:2f 216:80:2f
+FAIL I?AFvz}~o b=5 deg_b=4 ham=0 paths=576 comps=4 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AFvz}~g b=0 deg_b=5 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AFvz}~g b=1 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:3d 216:100:3d 252:40:3d 216:80:3d
+FAIL I?AFvz}~g b=2 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:3b 216:100:3b 252:40:3b 216:80:3b
+FAIL I?AFvz}~g b=3 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:37 216:100:37 252:40:37 216:80:37
+FAIL I?AFvz}~g b=4 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:2f 216:100:2f 252:40:2f 216:80:2f
+FAIL I?AFvz}~g b=5 deg_b=4 ham=0 paths=576 comps=4 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AFvz}~W b=0 deg_b=5 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AFvz}~W b=1 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:3d 216:100:3d 252:40:3d 216:80:3d
+FAIL I?AFvz}~W b=2 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:3b 216:100:3b 252:40:3b 216:80:3b
+FAIL I?AFvz}~W b=3 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:37 216:100:37 252:40:37 216:80:37
+FAIL I?AFvz}~W b=4 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:2f 216:100:2f 252:40:2f 216:80:2f
+FAIL I?AFvz}~W b=5 deg_b=4 ham=0 paths=576 comps=4 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AFvz}^w b=0 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AFvz}^w b=1 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 192:200:3d 168:100:3d 192:40:3d 168:80:3d
+FAIL I?AFvz}^w b=2 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 192:200:3b 168:100:3b 192:40:3b 168:80:3b
+FAIL I?AFvz}^w b=3 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 192:200:37 168:100:37 192:40:37 168:80:37
+FAIL I?AFvz}^w b=4 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 192:200:2f 168:100:2f 192:40:2f 168:80:2f
+FAIL I?AFvz}^w b=5 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AFvz}~w b=0 deg_b=5 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AFvz}~w b=1 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:3d 216:100:3d 252:40:3d 216:80:3d
+FAIL I?AFvz}~w b=2 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:3b 216:100:3b 252:40:3b 216:80:3b
+FAIL I?AFvz}~w b=3 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:37 216:100:37 252:40:37 216:80:37
+FAIL I?AFvz}~w b=4 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:2f 216:100:2f 252:40:2f 216:80:2f
+FAIL I?AFvz}~w b=5 deg_b=4 ham=0 paths=576 comps=4 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AFvz|~W b=0 deg_b=5 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AFvz|~W b=1 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:3d 216:100:3d 252:40:3d 216:80:3d
+FAIL I?AFvz|~W b=2 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:3b 216:100:3b 252:40:3b 216:80:3b
+FAIL I?AFvz|~W b=3 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:37 216:100:37 252:40:37 216:80:37
+FAIL I?AFvz|~W b=4 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:2f 216:100:2f 252:40:2f 216:80:2f
+FAIL I?AFvz|~W b=5 deg_b=4 ham=0 paths=576 comps=4 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AFvz|^w b=0 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AFvz|^w b=1 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 192:200:3d 168:100:3d 192:40:3d 168:80:3d
+FAIL I?AFvz|^w b=2 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 192:200:3b 168:100:3b 192:40:3b 168:80:3b
+FAIL I?AFvz|^w b=3 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 192:200:37 168:100:37 192:40:37 168:80:37
+FAIL I?AFvz|^w b=4 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 192:200:2f 168:100:2f 192:40:2f 168:80:2f
+FAIL I?AFvz|^w b=5 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AFvz|~w b=0 deg_b=5 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AFvz|~w b=1 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:3d 216:100:3d 252:40:3d 216:80:3d
+FAIL I?AFvz|~w b=2 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:3b 216:100:3b 252:40:3b 216:80:3b
+FAIL I?AFvz|~w b=3 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:37 216:100:37 252:40:37 216:80:37
+FAIL I?AFvz|~w b=4 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:2f 216:100:2f 252:40:2f 216:80:2f
+FAIL I?AFvz|~w b=5 deg_b=4 ham=0 paths=576 comps=4 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AFvx~~o b=0 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AFvx~~o b=1 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:3d 192:100:3d 192:40:3d 168:80:3d
+FAIL I?AFvx~~o b=2 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:3b 192:100:3b 192:40:3b 168:80:3b
+FAIL I?AFvx~~o b=3 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:37 192:100:37 192:40:37 168:80:37
+FAIL I?AFvx~~o b=4 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:2f 192:100:2f 192:40:2f 168:80:2f
+FAIL I?AFvx~~o b=5 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AFvx~~w b=0 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AFvx~~w b=1 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:3d 192:100:3d 192:40:3d 168:80:3d
+FAIL I?AFvx~~w b=2 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:3b 192:100:3b 192:40:3b 168:80:3b
+FAIL I?AFvx~~w b=3 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:37 192:100:37 192:40:37 168:80:37
+FAIL I?AFvx~~w b=4 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:2f 192:100:2f 192:40:2f 168:80:2f
+FAIL I?AFvx~~w b=5 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AFvz~~w b=0 deg_b=5 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AFvz~~w b=1 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:3d 216:100:3d 252:40:3d 216:80:3d
+FAIL I?AFvz~~w b=2 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:3b 216:100:3b 252:40:3b 216:80:3b
+FAIL I?AFvz~~w b=3 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:37 216:100:37 252:40:37 216:80:37
+FAIL I?AFvz~~w b=4 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:2f 216:100:2f 252:40:2f 216:80:2f
+FAIL I?AFvz~~w b=5 deg_b=4 ham=0 paths=576 comps=4 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AFr~{~G b=0 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AFr~{~G b=1 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:3d 168:100:3d 192:40:3d 192:80:3d
+FAIL I?AFr~{~G b=2 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:3b 168:100:3b 192:40:3b 192:80:3b
+FAIL I?AFr~{~G b=3 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:37 168:100:37 192:40:37 192:80:37
+FAIL I?AFr~{~G b=4 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:2f 168:100:2f 192:40:2f 192:80:2f
+FAIL I?AFr~{~G b=5 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AFr~{~o b=0 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AFr~{~o b=1 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:3d 168:100:3d 192:40:3d 192:80:3d
+FAIL I?AFr~{~o b=2 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:3b 168:100:3b 192:40:3b 192:80:3b
+FAIL I?AFr~{~o b=3 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:37 168:100:37 192:40:37 192:80:37
+FAIL I?AFr~{~o b=4 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:2f 168:100:2f 192:40:2f 192:80:2f
+FAIL I?AFr~{~o b=5 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AFr~{~g b=0 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AFr~{~g b=1 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:3d 168:100:3d 192:40:3d 192:80:3d
+FAIL I?AFr~{~g b=2 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:3b 168:100:3b 192:40:3b 192:80:3b
+FAIL I?AFr~{~g b=3 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:37 168:100:37 192:40:37 192:80:37
+FAIL I?AFr~{~g b=4 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:2f 168:100:2f 192:40:2f 192:80:2f
+FAIL I?AFr~{~g b=5 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AFr~{~w b=0 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AFr~{~w b=1 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:3d 168:100:3d 192:40:3d 192:80:3d
+FAIL I?AFr~{~w b=2 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:3b 168:100:3b 192:40:3b 192:80:3b
+FAIL I?AFr~{~w b=3 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:37 168:100:37 192:40:37 192:80:37
+FAIL I?AFr~{~w b=4 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:2f 168:100:2f 192:40:2f 192:80:2f
+FAIL I?AFr~{~w b=5 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AFr~~~w b=0 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AFr~~~w b=1 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:3d 168:100:3d 192:40:3d 192:80:3d
+FAIL I?AFr~~~w b=2 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:3b 168:100:3b 192:40:3b 192:80:3b
+FAIL I?AFr~~~w b=3 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:37 168:100:37 192:40:37 192:80:37
+FAIL I?AFr~~~w b=4 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 168:200:2f 168:100:2f 192:40:2f 192:80:2f
+FAIL I?AFr~~~w b=5 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AFv~}~o b=0 deg_b=5 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AFv~}~o b=1 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:3d 216:100:3d 252:40:3d 216:80:3d
+FAIL I?AFv~}~o b=2 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:3b 216:100:3b 252:40:3b 216:80:3b
+FAIL I?AFv~}~o b=3 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:37 216:100:37 252:40:37 216:80:37
+FAIL I?AFv~}~o b=4 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:2f 216:100:2f 252:40:2f 216:80:2f
+FAIL I?AFv~}~o b=5 deg_b=4 ham=0 paths=576 comps=4 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AFv~}~W b=0 deg_b=5 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AFv~}~W b=1 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:3d 216:100:3d 252:40:3d 216:80:3d
+FAIL I?AFv~}~W b=2 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:3b 216:100:3b 252:40:3b 216:80:3b
+FAIL I?AFv~}~W b=3 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:37 216:100:37 252:40:37 216:80:37
+FAIL I?AFv~}~W b=4 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:2f 216:100:2f 252:40:2f 216:80:2f
+FAIL I?AFv~}~W b=5 deg_b=4 ham=0 paths=576 comps=4 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AFv~}^w b=0 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AFv~}^w b=1 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 192:200:3d 168:100:3d 192:40:3d 168:80:3d
+FAIL I?AFv~}^w b=2 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 192:200:3b 168:100:3b 192:40:3b 168:80:3b
+FAIL I?AFv~}^w b=3 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 192:200:37 168:100:37 192:40:37 168:80:37
+FAIL I?AFv~}^w b=4 deg_b=4 ham=0 paths=720 comps=4 comps[size:pred:front]: 192:200:2f 168:100:2f 192:40:2f 168:80:2f
+FAIL I?AFv~}^w b=5 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AFv~}~w b=0 deg_b=5 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AFv~}~w b=1 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:3d 216:100:3d 252:40:3d 216:80:3d
+FAIL I?AFv~}~w b=2 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:3b 216:100:3b 252:40:3b 216:80:3b
+FAIL I?AFv~}~w b=3 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:37 216:100:37 252:40:37 216:80:37
+FAIL I?AFv~}~w b=4 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:2f 216:100:2f 252:40:2f 216:80:2f
+FAIL I?AFv~}~w b=5 deg_b=4 ham=0 paths=576 comps=4 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AFv~~~w b=0 deg_b=5 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AFv~~~w b=1 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:3d 216:100:3d 252:40:3d 216:80:3d
+FAIL I?AFv~~~w b=2 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:3b 216:100:3b 252:40:3b 216:80:3b
+FAIL I?AFv~~~w b=3 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:37 216:100:37 252:40:37 216:80:37
+FAIL I?AFv~~~w b=4 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 216:200:2f 216:100:2f 252:40:2f 216:80:2f
+FAIL I?AFv~~~w b=5 deg_b=4 ham=0 paths=576 comps=4 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AF~z{~? b=0 deg_b=5 ham=0 paths=576 comps=4 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AF~z{~? b=1 deg_b=4 ham=0 paths=1152 comps=4 comps[size:pred:front]: 288:200:3d 288:100:3d 288:80:3d 288:40:3d
+FAIL I?AF~z{~? b=2 deg_b=4 ham=0 paths=1152 comps=4 comps[size:pred:front]: 288:200:3b 288:100:3b 288:80:3b 288:40:3b
+FAIL I?AF~z{~? b=3 deg_b=4 ham=0 paths=1152 comps=4 comps[size:pred:front]: 288:200:37 288:100:37 288:80:37 288:40:37
+FAIL I?AF~z{~? b=4 deg_b=4 ham=0 paths=1152 comps=4 comps[size:pred:front]: 288:200:2f 288:100:2f 288:80:2f 288:40:2f
+FAIL I?AF~z{~? b=5 deg_b=5 ham=0 paths=576 comps=4 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AF~z{~_ b=0 deg_b=5 ham=0 paths=576 comps=4 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AF~z{~_ b=1 deg_b=4 ham=0 paths=1152 comps=4 comps[size:pred:front]: 288:200:3d 288:100:3d 288:80:3d 288:40:3d
+FAIL I?AF~z{~_ b=2 deg_b=4 ham=0 paths=1152 comps=4 comps[size:pred:front]: 288:200:3b 288:100:3b 288:80:3b 288:40:3b
+FAIL I?AF~z{~_ b=3 deg_b=4 ham=0 paths=1152 comps=4 comps[size:pred:front]: 288:200:37 288:100:37 288:80:37 288:40:37
+FAIL I?AF~z{~_ b=4 deg_b=4 ham=0 paths=1152 comps=4 comps[size:pred:front]: 288:200:2f 288:100:2f 288:80:2f 288:40:2f
+FAIL I?AF~z{~_ b=5 deg_b=5 ham=0 paths=576 comps=4 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AF~z{}o b=0 deg_b=5 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AF~z{}o b=1 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 252:200:3d 216:100:3d 216:80:3d 216:40:3d
+FAIL I?AF~z{}o b=2 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 252:200:3b 216:100:3b 216:80:3b 216:40:3b
+FAIL I?AF~z{}o b=3 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 252:200:37 216:100:37 216:80:37 216:40:37
+FAIL I?AF~z{}o b=4 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 252:200:2f 216:100:2f 216:80:2f 216:40:2f
+FAIL I?AF~z{}o b=5 deg_b=4 ham=0 paths=576 comps=4 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AF~z{]w b=0 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AF~z{]w b=1 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 216:200:3d 144:100:3d 144:80:3d 144:40:3d
+FAIL I?AF~z{]w b=2 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 216:200:3b 144:100:3b 144:80:3b 144:40:3b
+FAIL I?AF~z{]w b=3 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 216:200:37 144:100:37 144:80:37 144:40:37
+FAIL I?AF~z{]w b=4 deg_b=4 ham=0 paths=648 comps=4 comps[size:pred:front]: 216:200:2f 144:100:2f 144:80:2f 144:40:2f
+FAIL I?AF~z{]w b=5 deg_b=4 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AF~z{~o b=0 deg_b=5 ham=0 paths=576 comps=4 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AF~z{~o b=1 deg_b=4 ham=0 paths=1152 comps=4 comps[size:pred:front]: 288:200:3d 288:100:3d 288:80:3d 288:40:3d
+FAIL I?AF~z{~o b=2 deg_b=4 ham=0 paths=1152 comps=4 comps[size:pred:front]: 288:200:3b 288:100:3b 288:80:3b 288:40:3b
+FAIL I?AF~z{~o b=3 deg_b=4 ham=0 paths=1152 comps=4 comps[size:pred:front]: 288:200:37 288:100:37 288:80:37 288:40:37
+FAIL I?AF~z{~o b=4 deg_b=4 ham=0 paths=1152 comps=4 comps[size:pred:front]: 288:200:2f 288:100:2f 288:80:2f 288:40:2f
+FAIL I?AF~z{~o b=5 deg_b=5 ham=0 paths=576 comps=4 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AF~z{}w b=0 deg_b=5 ham=0 paths=432 comps=3 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AF~z{}w b=1 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 252:200:3d 216:100:3d 216:80:3d 216:40:3d
+FAIL I?AF~z{}w b=2 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 252:200:3b 216:100:3b 216:80:3b 216:40:3b
+FAIL I?AF~z{}w b=3 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 252:200:37 216:100:37 216:80:37 216:40:37
+FAIL I?AF~z{}w b=4 deg_b=4 ham=0 paths=900 comps=4 comps[size:pred:front]: 252:200:2f 216:100:2f 216:80:2f 216:40:2f
+FAIL I?AF~z{}w b=5 deg_b=4 ham=0 paths=576 comps=4 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AF~z{~w b=0 deg_b=5 ham=0 paths=576 comps=4 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AF~z{~w b=1 deg_b=4 ham=0 paths=1152 comps=4 comps[size:pred:front]: 288:200:3d 288:100:3d 288:80:3d 288:40:3d
+FAIL I?AF~z{~w b=2 deg_b=4 ham=0 paths=1152 comps=4 comps[size:pred:front]: 288:200:3b 288:100:3b 288:80:3b 288:40:3b
+FAIL I?AF~z{~w b=3 deg_b=4 ham=0 paths=1152 comps=4 comps[size:pred:front]: 288:200:37 288:100:37 288:80:37 288:40:37
+FAIL I?AF~z{~w b=4 deg_b=4 ham=0 paths=1152 comps=4 comps[size:pred:front]: 288:200:2f 288:100:2f 288:80:2f 288:40:2f
+FAIL I?AF~z{~w b=5 deg_b=5 ham=0 paths=576 comps=4 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AF~z}~O b=0 deg_b=5 ham=0 paths=576 comps=4 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AF~z}~O b=1 deg_b=4 ham=0 paths=1152 comps=4 comps[size:pred:front]: 288:200:3d 288:100:3d 288:80:3d 288:40:3d
+FAIL I?AF~z}~O b=2 deg_b=4 ham=0 paths=1152 comps=4 comps[size:pred:front]: 288:200:3b 288:100:3b 288:80:3b 288:40:3b
+FAIL I?AF~z}~O b=3 deg_b=4 ham=0 paths=1152 comps=4 comps[size:pred:front]: 288:200:37 288:100:37 288:80:37 288:40:37
+FAIL I?AF~z}~O b=4 deg_b=4 ham=0 paths=1152 comps=4 comps[size:pred:front]: 288:200:2f 288:100:2f 288:80:2f 288:40:2f
+FAIL I?AF~z}~O b=5 deg_b=5 ham=0 paths=576 comps=4 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AF~z}~o b=0 deg_b=5 ham=0 paths=576 comps=4 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AF~z}~o b=1 deg_b=4 ham=0 paths=1152 comps=4 comps[size:pred:front]: 288:200:3d 288:100:3d 288:80:3d 288:40:3d
+FAIL I?AF~z}~o b=2 deg_b=4 ham=0 paths=1152 comps=4 comps[size:pred:front]: 288:200:3b 288:100:3b 288:80:3b 288:40:3b
+FAIL I?AF~z}~o b=3 deg_b=4 ham=0 paths=1152 comps=4 comps[size:pred:front]: 288:200:37 288:100:37 288:80:37 288:40:37
+FAIL I?AF~z}~o b=4 deg_b=4 ham=0 paths=1152 comps=4 comps[size:pred:front]: 288:200:2f 288:100:2f 288:80:2f 288:40:2f
+FAIL I?AF~z}~o b=5 deg_b=5 ham=0 paths=576 comps=4 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AF~z}~g b=0 deg_b=5 ham=0 paths=576 comps=4 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AF~z}~g b=1 deg_b=4 ham=0 paths=1152 comps=4 comps[size:pred:front]: 288:200:3d 288:100:3d 288:80:3d 288:40:3d
+FAIL I?AF~z}~g b=2 deg_b=4 ham=0 paths=1152 comps=4 comps[size:pred:front]: 288:200:3b 288:100:3b 288:80:3b 288:40:3b
+FAIL I?AF~z}~g b=3 deg_b=4 ham=0 paths=1152 comps=4 comps[size:pred:front]: 288:200:37 288:100:37 288:80:37 288:40:37
+FAIL I?AF~z}~g b=4 deg_b=4 ham=0 paths=1152 comps=4 comps[size:pred:front]: 288:200:2f 288:100:2f 288:80:2f 288:40:2f
+FAIL I?AF~z}~g b=5 deg_b=5 ham=0 paths=576 comps=4 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AF~z}~w b=0 deg_b=5 ham=0 paths=576 comps=4 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AF~z}~w b=1 deg_b=4 ham=0 paths=1152 comps=4 comps[size:pred:front]: 288:200:3d 288:100:3d 288:80:3d 288:40:3d
+FAIL I?AF~z}~w b=2 deg_b=4 ham=0 paths=1152 comps=4 comps[size:pred:front]: 288:200:3b 288:100:3b 288:80:3b 288:40:3b
+FAIL I?AF~z}~w b=3 deg_b=4 ham=0 paths=1152 comps=4 comps[size:pred:front]: 288:200:37 288:100:37 288:80:37 288:40:37
+FAIL I?AF~z}~w b=4 deg_b=4 ham=0 paths=1152 comps=4 comps[size:pred:front]: 288:200:2f 288:100:2f 288:80:2f 288:40:2f
+FAIL I?AF~z}~w b=5 deg_b=5 ham=0 paths=576 comps=4 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AF~z~~o b=0 deg_b=5 ham=0 paths=576 comps=4 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AF~z~~o b=1 deg_b=4 ham=0 paths=1152 comps=4 comps[size:pred:front]: 288:200:3d 288:100:3d 288:80:3d 288:40:3d
+FAIL I?AF~z~~o b=2 deg_b=4 ham=0 paths=1152 comps=4 comps[size:pred:front]: 288:200:3b 288:100:3b 288:80:3b 288:40:3b
+FAIL I?AF~z~~o b=3 deg_b=4 ham=0 paths=1152 comps=4 comps[size:pred:front]: 288:200:37 288:100:37 288:80:37 288:40:37
+FAIL I?AF~z~~o b=4 deg_b=4 ham=0 paths=1152 comps=4 comps[size:pred:front]: 288:200:2f 288:100:2f 288:80:2f 288:40:2f
+FAIL I?AF~z~~o b=5 deg_b=5 ham=0 paths=576 comps=4 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AF~z~~w b=0 deg_b=5 ham=0 paths=576 comps=4 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AF~z~~w b=1 deg_b=4 ham=0 paths=1152 comps=4 comps[size:pred:front]: 288:200:3d 288:100:3d 288:80:3d 288:40:3d
+FAIL I?AF~z~~w b=2 deg_b=4 ham=0 paths=1152 comps=4 comps[size:pred:front]: 288:200:3b 288:100:3b 288:80:3b 288:40:3b
+FAIL I?AF~z~~w b=3 deg_b=4 ham=0 paths=1152 comps=4 comps[size:pred:front]: 288:200:37 288:100:37 288:80:37 288:40:37
+FAIL I?AF~z~~w b=4 deg_b=4 ham=0 paths=1152 comps=4 comps[size:pred:front]: 288:200:2f 288:100:2f 288:80:2f 288:40:2f
+FAIL I?AF~z~~w b=5 deg_b=5 ham=0 paths=576 comps=4 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e 144:1:1e
+FAIL I?AF~~~~w b=0 deg_b=5 ham=0 paths=576 comps=4 comps[size:pred:front]: 144:20:1e 144:20:1e 144:20:1e 144:20:1e
+FAIL I?AF~~~~w b=1 deg_b=4 ham=0 paths=1152 comps=4 comps[size:pred:front]: 288:200:3d 288:100:3d 288:80:3d 288:40:3d
+FAIL I?AF~~~~w b=2 deg_b=4 ham=0 paths=1152 comps=4 comps[size:pred:front]: 288:200:3b 288:100:3b 288:80:3b 288:40:3b
+FAIL I?AF~~~~w b=3 deg_b=4 ham=0 paths=1152 comps=4 comps[size:pred:front]: 288:200:37 288:100:37 288:80:37 288:40:37
+FAIL I?AF~~~~w b=4 deg_b=4 ham=0 paths=1152 comps=4 comps[size:pred:front]: 288:200:2f 288:100:2f 288:80:2f 288:40:2f
+FAIL I?AF~~~~w b=5 deg_b=5 ham=0 paths=576 comps=4 comps[size:pred:front]: 144:1:1e 144:1:1e 144:1:1e 144:1:1e
+FAIL ICOcbZ}~_ b=7 deg_b=4 ham=1 paths=192 comps=2 comps[size:pred:front]: 96:36:7f 96:36:7f
+FAIL ICOcbZ}~o b=7 deg_b=5 ham=1 paths=192 comps=2 comps[size:pred:front]: 96:36:7f 96:36:7f
+FAIL ICOcbZ}~g b=7 deg_b=4 ham=1 paths=192 comps=2 comps[size:pred:front]: 96:36:7f 96:36:7f
+FAIL ICOcbZ}~w b=7 deg_b=5 ham=1 paths=192 comps=2 comps[size:pred:front]: 96:36:7f 96:36:7f
+FAIL ICOcbZ~~o b=7 deg_b=6 ham=1 paths=192 comps=2 comps[size:pred:front]: 96:36:7f 96:36:7f
+FAIL ICOcbZ~~w b=7 deg_b=6 ham=1 paths=192 comps=2 comps[size:pred:front]: 96:36:7f 96:36:7f
+FAIL ICdbCpe~o b=0 deg_b=4 ham=0 paths=240 comps=6 comps[size:pred:front]: 40:80:166 40:10:166 40:80:166 40:8:166 40:10:166 40:8:166
+FAIL ICdbCpe~o b=1 deg_b=4 ham=0 paths=192 comps=8 comps[size:pred:front]: 24:40:99 24:20:99 24:100:99 24:40:99 24:40:99 24:100:99 24:20:99 24:20:99
+FAIL ICdbCpe~o b=2 deg_b=4 ham=0 paths=192 comps=8 comps[size:pred:front]: 24:40:99 24:20:99 24:100:99 24:40:99 24:40:99 24:100:99 24:20:99 24:20:99
+FAIL ICdbCpe~o b=3 deg_b=4 ham=0 paths=240 comps=6 comps[size:pred:front]: 40:80:166 40:10:166 40:80:166 40:1:166 40:10:166 40:1:166
+FAIL ICdbCpe~o b=4 deg_b=4 ham=0 paths=240 comps=6 comps[size:pred:front]: 40:80:166 40:8:166 40:80:166 40:1:166 40:8:166 40:1:166
+FAIL ICdbCpe~o b=5 deg_b=4 ham=0 paths=192 comps=8 comps[size:pred:front]: 24:100:99 24:4:99 24:4:99 24:100:99 24:2:99 24:2:99 24:4:99 24:2:99
+FAIL ICdbCpe~o b=6 deg_b=4 ham=0 paths=192 comps=8 comps[size:pred:front]: 24:100:99 24:4:99 24:4:99 24:100:99 24:2:99 24:2:99 24:4:99 24:2:99
+FAIL ICdbCpe~o b=7 deg_b=4 ham=0 paths=240 comps=6 comps[size:pred:front]: 40:10:166 40:8:166 40:10:166 40:1:166 40:8:166 40:1:166
+FAIL ICdbCpe~o b=8 deg_b=4 ham=0 paths=192 comps=8 comps[size:pred:front]: 24:40:99 24:20:99 24:40:99 24:20:99 24:4:99 24:2:99 24:4:99 24:2:99
+FAIL ICdbCpe~w b=0 deg_b=4 ham=0 paths=288 comps=6 comps[size:pred:front]: 48:80:166 48:10:166 48:80:166 48:8:166 48:10:166 48:8:166
+FAIL ICdbCpe~w b=1 deg_b=4 ham=0 paths=240 comps=10 comps[size:pred:front]: 24:40:99 24:20:99 24:100:99 24:40:99 24:40:99 24:100:99 24:20:99 24:20:99 24:40:99 24:20:99
+FAIL ICdbCpe~w b=2 deg_b=4 ham=0 paths=240 comps=10 comps[size:pred:front]: 24:40:99 24:20:99 24:100:99 24:40:99 24:40:99 24:100:99 24:20:99 24:20:99 24:40:99 24:20:99
+FAIL ICdbCpe~w b=3 deg_b=4 ham=0 paths=288 comps=6 comps[size:pred:front]: 48:80:166 48:10:166 48:80:166 48:1:166 48:10:166 48:1:166
+FAIL ICdbCpe~w b=4 deg_b=4 ham=0 paths=288 comps=6 comps[size:pred:front]: 48:80:166 48:8:166 48:80:166 48:1:166 48:8:166 48:1:166
+FAIL ICdbCpe~w b=5 deg_b=4 ham=0 paths=240 comps=10 comps[size:pred:front]: 24:100:99 24:4:99 24:4:99 24:100:99 24:2:99 24:2:99 24:4:99 24:2:99 24:4:99 24:2:99
+FAIL ICdbCpe~w b=6 deg_b=4 ham=0 paths=240 comps=10 comps[size:pred:front]: 24:100:99 24:4:99 24:4:99 24:100:99 24:2:99 24:2:99 24:4:99 24:2:99 24:4:99 24:2:99
+FAIL ICdbCpe~w b=7 deg_b=4 ham=0 paths=288 comps=6 comps[size:pred:front]: 48:10:166 48:8:166 48:10:166 48:1:166 48:8:166 48:1:166
+FAIL ICdbCpe~w b=8 deg_b=5 ham=0 paths=192 comps=8 comps[size:pred:front]: 24:40:99 24:20:99 24:40:99 24:20:99 24:4:99 24:2:99 24:4:99 24:2:99
+FAIL ICdcrHd}_ b=0 deg_b=4 ham=0 paths=216 comps=6 comps[size:pred:front]: 36:40:1a6 36:10:1a6 36:40:1a6 36:8:1a6 36:10:1a6 36:8:1a6
+FAIL ICdcrHd}_ b=1 deg_b=4 ham=0 paths=144 comps=6 comps[size:pred:front]: 24:100:59 24:80:59 24:100:59 24:20:59 24:80:59 24:20:59
+FAIL ICdcrHd}_ b=2 deg_b=4 ham=0 paths=144 comps=6 comps[size:pred:front]: 24:100:59 24:80:59 24:100:59 24:20:59 24:80:59 24:20:59
+FAIL ICdcrHd}_ b=3 deg_b=4 ham=0 paths=216 comps=6 comps[size:pred:front]: 36:40:1a6 36:10:1a6 36:40:1a6 36:1:1a6 36:10:1a6 36:1:1a6
+FAIL ICdcrHd}_ b=4 deg_b=4 ham=0 paths=216 comps=6 comps[size:pred:front]: 36:40:1a6 36:8:1a6 36:40:1a6 36:1:1a6 36:8:1a6 36:1:1a6
+FAIL ICdcrHd}_ b=5 deg_b=4 ham=0 paths=192 comps=8 comps[size:pred:front]: 24:100:59 24:4:59 24:80:59 24:4:59 24:100:59 24:2:59 24:80:59 24:2:59
+FAIL ICdcrHd}_ b=6 deg_b=4 ham=0 paths=216 comps=6 comps[size:pred:front]: 36:10:1a6 36:8:1a6 36:10:1a6 36:1:1a6 36:8:1a6 36:1:1a6
+FAIL ICdcrHd}_ b=7 deg_b=4 ham=0 paths=192 comps=8 comps[size:pred:front]: 24:100:59 24:4:59 24:20:59 24:4:59 24:100:59 24:2:59 24:20:59 24:2:59
+FAIL ICdcrHd}_ b=8 deg_b=4 ham=0 paths=192 comps=8 comps[size:pred:front]: 24:80:59 24:4:59 24:20:59 24:4:59 24:80:59 24:2:59 24:20:59 24:2:59
+FAIL ICdcrHd~_ b=0 deg_b=4 ham=0 paths=288 comps=6 comps[size:pred:front]: 48:40:1a6 48:10:1a6 48:40:1a6 48:8:1a6 48:10:1a6 48:8:1a6
+FAIL ICdcrHd~_ b=1 deg_b=4 ham=0 paths=240 comps=10 comps[size:pred:front]: 24:100:59 24:80:59 24:100:59 24:20:59 24:80:59 24:20:59 24:100:59 24:80:59 24:100:59 24:80:59
+FAIL ICdcrHd~_ b=2 deg_b=4 ham=0 paths=240 comps=10 comps[size:pred:front]: 24:100:59 24:80:59 24:100:59 24:20:59 24:80:59 24:20:59 24:100:59 24:80:59 24:100:59 24:80:59
+FAIL ICdcrHd~_ b=3 deg_b=4 ham=0 paths=288 comps=6 comps[size:pred:front]: 48:40:1a6 48:10:1a6 48:40:1a6 48:1:1a6 48:10:1a6 48:1:1a6
+FAIL ICdcrHd~_ b=4 deg_b=4 ham=0 paths=288 comps=6 comps[size:pred:front]: 48:40:1a6 48:8:1a6 48:40:1a6 48:1:1a6 48:8:1a6 48:1:1a6
+FAIL ICdcrHd~_ b=5 deg_b=5 ham=0 paths=192 comps=8 comps[size:pred:front]: 24:100:59 24:4:59 24:80:59 24:4:59 24:100:59 24:2:59 24:80:59 24:2:59
+FAIL ICdcrHd~_ b=6 deg_b=4 ham=0 paths=288 comps=6 comps[size:pred:front]: 48:10:1a6 48:8:1a6 48:10:1a6 48:1:1a6 48:8:1a6 48:1:1a6
+FAIL ICdcrHd~_ b=7 deg_b=4 ham=0 paths=240 comps=10 comps[size:pred:front]: 24:100:59 24:4:59 24:20:59 24:4:59 24:100:59 24:2:59 24:20:59 24:2:59 24:4:59 24:2:59
+FAIL ICdcrHd~_ b=8 deg_b=4 ham=0 paths=240 comps=10 comps[size:pred:front]: 24:80:59 24:4:59 24:20:59 24:4:59 24:80:59 24:2:59 24:20:59 24:2:59 24:4:59 24:2:59
+FAIL ICdcrHd~o b=0 deg_b=4 ham=0 paths=360 comps=6 comps[size:pred:front]: 60:40:1a6 60:10:1a6 60:40:1a6 60:8:1a6 60:10:1a6 60:8:1a6
+FAIL ICdcrHd~o b=1 deg_b=4 ham=0 paths=336 comps=14 comps[size:pred:front]: 24:100:59 24:80:59 24:100:59 24:20:59 24:80:59 24:20:59 24:100:59 24:80:59 24:100:59 24:80:59 24:100:59 24:20:59 24:100:59 24:20:59
+FAIL ICdcrHd~o b=2 deg_b=4 ham=0 paths=336 comps=14 comps[size:pred:front]: 24:100:59 24:80:59 24:100:59 24:20:59 24:80:59 24:20:59 24:100:59 24:80:59 24:100:59 24:80:59 24:100:59 24:20:59 24:100:59 24:20:59
+FAIL ICdcrHd~o b=3 deg_b=4 ham=0 paths=360 comps=6 comps[size:pred:front]: 60:40:1a6 60:10:1a6 60:40:1a6 60:1:1a6 60:10:1a6 60:1:1a6
+FAIL ICdcrHd~o b=4 deg_b=4 ham=0 paths=360 comps=6 comps[size:pred:front]: 60:40:1a6 60:8:1a6 60:40:1a6 60:1:1a6 60:8:1a6 60:1:1a6
+FAIL ICdcrHd~o b=5 deg_b=5 ham=0 paths=240 comps=10 comps[size:pred:front]: 24:100:59 24:4:59 24:80:59 24:4:59 24:100:59 24:2:59 24:80:59 24:2:59 24:4:59 24:2:59
+FAIL ICdcrHd~o b=6 deg_b=4 ham=0 paths=360 comps=6 comps[size:pred:front]: 60:10:1a6 60:8:1a6 60:10:1a6 60:1:1a6 60:8:1a6 60:1:1a6
+FAIL ICdcrHd~o b=7 deg_b=5 ham=0 paths=240 comps=10 comps[size:pred:front]: 24:100:59 24:4:59 24:20:59 24:4:59 24:100:59 24:2:59 24:20:59 24:2:59 24:4:59 24:2:59
+FAIL ICdcrHd~o b=8 deg_b=4 ham=0 paths=288 comps=12 comps[size:pred:front]: 24:80:59 24:4:59 24:20:59 24:4:59 24:80:59 24:2:59 24:20:59 24:2:59 24:4:59 24:2:59 24:4:59 24:2:59
+FAIL ICdcrHd~w b=0 deg_b=4 ham=0 paths=432 comps=6 comps[size:pred:front]: 72:40:1a6 72:10:1a6 72:40:1a6 72:8:1a6 72:10:1a6 72:8:1a6
+FAIL ICdcrHd~w b=1 deg_b=4 ham=0 paths=432 comps=18 comps[size:pred:front]: 24:100:59 24:80:59 24:100:59 24:20:59 24:80:59 24:20:59 24:100:59 24:80:59 24:100:59 24:80:59 24:100:59 24:20:59 24:100:59 24:20:59 24:80:59 24:20:59 24:80:59 24:20:59
+FAIL ICdcrHd~w b=2 deg_b=4 ham=0 paths=432 comps=18 comps[size:pred:front]: 24:100:59 24:80:59 24:100:59 24:20:59 24:80:59 24:20:59 24:100:59 24:80:59 24:100:59 24:80:59 24:100:59 24:20:59 24:100:59 24:20:59 24:80:59 24:20:59 24:80:59 24:20:59
+FAIL ICdcrHd~w b=3 deg_b=4 ham=0 paths=432 comps=6 comps[size:pred:front]: 72:40:1a6 72:10:1a6 72:40:1a6 72:1:1a6 72:10:1a6 72:1:1a6
+FAIL ICdcrHd~w b=4 deg_b=4 ham=0 paths=432 comps=6 comps[size:pred:front]: 72:40:1a6 72:8:1a6 72:40:1a6 72:1:1a6 72:8:1a6 72:1:1a6
+FAIL ICdcrHd~w b=5 deg_b=5 ham=0 paths=288 comps=12 comps[size:pred:front]: 24:100:59 24:4:59 24:80:59 24:4:59 24:100:59 24:2:59 24:80:59 24:2:59 24:4:59 24:2:59 24:4:59 24:2:59
+FAIL ICdcrHd~w b=6 deg_b=4 ham=0 paths=432 comps=6 comps[size:pred:front]: 72:10:1a6 72:8:1a6 72:10:1a6 72:1:1a6 72:8:1a6 72:1:1a6
+FAIL ICdcrHd~w b=7 deg_b=5 ham=0 paths=288 comps=12 comps[size:pred:front]: 24:100:59 24:4:59 24:20:59 24:4:59 24:100:59 24:2:59 24:20:59 24:2:59 24:4:59 24:2:59 24:4:59 24:2:59
+FAIL ICdcrHd~w b=8 deg_b=5 ham=0 paths=288 comps=12 comps[size:pred:front]: 24:80:59 24:4:59 24:20:59 24:4:59 24:80:59 24:2:59 24:20:59 24:2:59 24:4:59 24:2:59 24:4:59 24:2:59
+FAIL IQhTQiitO b=1 deg_b=4 ham=0 paths=144 comps=6 comps[size:pred:front]: 24:80:154 24:20:154 24:80:154 24:8:154 24:20:154 24:8:154
+FAIL IQhTQiitO b=2 deg_b=4 ham=0 paths=144 comps=6 comps[size:pred:front]: 24:100:aa 24:40:aa 24:100:aa 24:10:aa 24:40:aa 24:10:aa
+FAIL IQhTQiitO b=3 deg_b=4 ham=0 paths=144 comps=6 comps[size:pred:front]: 24:80:154 24:20:154 24:80:154 24:2:154 24:20:154 24:2:154
+FAIL IQhTQiitO b=4 deg_b=4 ham=0 paths=144 comps=6 comps[size:pred:front]: 24:100:aa 24:40:aa 24:100:aa 24:4:aa 24:40:aa 24:4:aa
+FAIL IQhTQiitO b=5 deg_b=4 ham=0 paths=144 comps=6 comps[size:pred:front]: 24:80:154 24:8:154 24:80:154 24:2:154 24:8:154 24:2:154
+FAIL IQhTQiitO b=6 deg_b=4 ham=0 paths=144 comps=6 comps[size:pred:front]: 24:100:aa 24:10:aa 24:100:aa 24:4:aa 24:10:aa 24:4:aa
+FAIL IQhTQiitO b=7 deg_b=4 ham=0 paths=144 comps=6 comps[size:pred:front]: 24:20:154 24:8:154 24:20:154 24:2:154 24:8:154 24:2:154
+FAIL IQhTQiitO b=8 deg_b=4 ham=0 paths=144 comps=6 comps[size:pred:front]: 24:40:aa 24:10:aa 24:40:aa 24:4:aa 24:10:aa 24:4:aa
+FAIL IQhTQii|O b=0 deg_b=5 ham=0 paths=144 comps=6 comps[size:pred:front]: 24:100:aa 24:40:aa 24:100:aa 24:10:aa 24:40:aa 24:10:aa
+FAIL IQhTQii|O b=1 deg_b=4 ham=0 paths=288 comps=6 comps[size:pred:front]: 48:80:155 48:20:155 48:80:155 48:8:155 48:20:155 48:8:155
+FAIL IQhTQii|O b=2 deg_b=5 ham=0 paths=144 comps=6 comps[size:pred:front]: 24:100:aa 24:40:aa 24:100:aa 24:10:aa 24:40:aa 24:10:aa
+FAIL IQhTQii|O b=3 deg_b=4 ham=0 paths=288 comps=6 comps[size:pred:front]: 48:80:155 48:20:155 48:80:155 48:2:155 48:20:155 48:2:155
+FAIL IQhTQii|O b=4 deg_b=4 ham=0 paths=288 comps=12 comps[size:pred:front]: 24:100:aa 24:40:aa 24:100:aa 24:4:aa 24:40:aa 24:4:aa 24:100:aa 24:40:aa 24:100:aa 24:1:aa 24:40:aa 24:1:aa
+FAIL IQhTQii|O b=5 deg_b=4 ham=0 paths=288 comps=6 comps[size:pred:front]: 48:80:155 48:8:155 48:80:155 48:2:155 48:8:155 48:2:155
+FAIL IQhTQii|O b=6 deg_b=4 ham=0 paths=288 comps=12 comps[size:pred:front]: 24:100:aa 24:10:aa 24:100:aa 24:4:aa 24:10:aa 24:4:aa 24:100:aa 24:10:aa 24:100:aa 24:1:aa 24:10:aa 24:1:aa
+FAIL IQhTQii|O b=7 deg_b=4 ham=0 paths=288 comps=6 comps[size:pred:front]: 48:20:155 48:8:155 48:20:155 48:2:155 48:8:155 48:2:155
+FAIL IQhTQii|O b=8 deg_b=4 ham=0 paths=288 comps=12 comps[size:pred:front]: 24:40:aa 24:10:aa 24:40:aa 24:4:aa 24:10:aa 24:4:aa 24:40:aa 24:10:aa 24:40:aa 24:1:aa 24:10:aa 24:1:aa
+FAIL IQhTQii~O b=0 deg_b=5 ham=0 paths=288 comps=12 comps[size:pred:front]: 24:100:aa 24:40:aa 24:100:aa 24:10:aa 24:40:aa 24:10:aa 24:100:aa 24:40:aa 24:100:aa 24:4:aa 24:40:aa 24:4:aa
+FAIL IQhTQii~O b=1 deg_b=4 ham=0 paths=432 comps=6 comps[size:pred:front]: 72:80:155 72:20:155 72:80:155 72:8:155 72:20:155 72:8:155
+FAIL IQhTQii~O b=2 deg_b=5 ham=0 paths=288 comps=12 comps[size:pred:front]: 24:100:aa 24:40:aa 24:100:aa 24:10:aa 24:40:aa 24:10:aa 24:100:aa 24:40:aa 24:100:aa 24:1:aa 24:40:aa 24:1:aa
+FAIL IQhTQii~O b=3 deg_b=4 ham=0 paths=432 comps=6 comps[size:pred:front]: 72:80:155 72:20:155 72:80:155 72:2:155 72:20:155 72:2:155
+FAIL IQhTQii~O b=4 deg_b=5 ham=0 paths=288 comps=12 comps[size:pred:front]: 24:100:aa 24:40:aa 24:100:aa 24:4:aa 24:40:aa 24:4:aa 24:100:aa 24:40:aa 24:100:aa 24:1:aa 24:40:aa 24:1:aa
+FAIL IQhTQii~O b=5 deg_b=4 ham=0 paths=432 comps=6 comps[size:pred:front]: 72:80:155 72:8:155 72:80:155 72:2:155 72:8:155 72:2:155
+FAIL IQhTQii~O b=6 deg_b=4 ham=0 paths=432 comps=18 comps[size:pred:front]: 24:100:aa 24:10:aa 24:100:aa 24:4:aa 24:10:aa 24:4:aa 24:100:aa 24:10:aa 24:100:aa 24:1:aa 24:10:aa 24:1:aa 24:100:aa 24:4:aa 24:100:aa 24:1:aa 24:4:aa 24:1:aa
+FAIL IQhTQii~O b=7 deg_b=4 ham=0 paths=432 comps=6 comps[size:pred:front]: 72:20:155 72:8:155 72:20:155 72:2:155 72:8:155 72:2:155
+FAIL IQhTQii~O b=8 deg_b=4 ham=0 paths=432 comps=18 comps[size:pred:front]: 24:40:aa 24:10:aa 24:40:aa 24:4:aa 24:10:aa 24:4:aa 24:40:aa 24:10:aa 24:40:aa 24:1:aa 24:10:aa 24:1:aa 24:40:aa 24:4:aa 24:40:aa 24:1:aa 24:4:aa 24:1:aa
+FAIL IQhTQii~o b=0 deg_b=5 ham=0 paths=432 comps=18 comps[size:pred:front]: 24:100:aa 24:40:aa 24:100:aa 24:10:aa 24:40:aa 24:10:aa 24:100:aa 24:40:aa 24:100:aa 24:4:aa 24:40:aa 24:4:aa 24:100:aa 24:10:aa 24:100:aa 24:4:aa 24:10:aa 24:4:aa
+FAIL IQhTQii~o b=1 deg_b=4 ham=0 paths=576 comps=6 comps[size:pred:front]: 96:80:155 96:20:155 96:80:155 96:8:155 96:20:155 96:8:155
+FAIL IQhTQii~o b=2 deg_b=5 ham=0 paths=432 comps=18 comps[size:pred:front]: 24:100:aa 24:40:aa 24:100:aa 24:10:aa 24:40:aa 24:10:aa 24:100:aa 24:40:aa 24:100:aa 24:1:aa 24:40:aa 24:1:aa 24:100:aa 24:10:aa 24:100:aa 24:1:aa 24:10:aa 24:1:aa
+FAIL IQhTQii~o b=3 deg_b=4 ham=0 paths=576 comps=6 comps[size:pred:front]: 96:80:155 96:20:155 96:80:155 96:2:155 96:20:155 96:2:155
+FAIL IQhTQii~o b=4 deg_b=5 ham=0 paths=432 comps=18 comps[size:pred:front]: 24:100:aa 24:40:aa 24:100:aa 24:4:aa 24:40:aa 24:4:aa 24:100:aa 24:40:aa 24:100:aa 24:1:aa 24:40:aa 24:1:aa 24:100:aa 24:4:aa 24:100:aa 24:1:aa 24:4:aa 24:1:aa
+FAIL IQhTQii~o b=5 deg_b=4 ham=0 paths=576 comps=6 comps[size:pred:front]: 96:80:155 96:8:155 96:80:155 96:2:155 96:8:155 96:2:155
+FAIL IQhTQii~o b=6 deg_b=5 ham=0 paths=432 comps=18 comps[size:pred:front]: 24:100:aa 24:10:aa 24:100:aa 24:4:aa 24:10:aa 24:4:aa 24:100:aa 24:10:aa 24:100:aa 24:1:aa 24:10:aa 24:1:aa 24:100:aa 24:4:aa 24:100:aa 24:1:aa 24:4:aa 24:1:aa
+FAIL IQhTQii~o b=7 deg_b=4 ham=0 paths=576 comps=6 comps[size:pred:front]: 96:20:155 96:8:155 96:20:155 96:2:155 96:8:155 96:2:155
+FAIL IQhTQii~o b=8 deg_b=4 ham=0 paths=576 comps=24 comps[size:pred:front]: 24:40:aa 24:10:aa 24:40:aa 24:4:aa 24:10:aa 24:4:aa 24:40:aa 24:10:aa 24:40:aa 24:1:aa 24:10:aa 24:1:aa 24:40:aa 24:4:aa 24:40:aa 24:1:aa 24:4:aa 24:1:aa 24:10:aa 24:4:aa 24:10:aa 24:1:aa 24:4:aa 24:1:aa
+FAIL IQhTQii~w b=0 deg_b=5 ham=0 paths=576 comps=24 comps[size:pred:front]: 24:100:aa 24:40:aa 24:100:aa 24:10:aa 24:40:aa 24:10:aa 24:100:aa 24:40:aa 24:100:aa 24:4:aa 24:40:aa 24:4:aa 24:100:aa 24:10:aa 24:100:aa 24:4:aa 24:10:aa 24:4:aa 24:40:aa 24:10:aa 24:40:aa 24:4:aa 24:10:aa 24:4:aa
+FAIL IQhTQii~w b=1 deg_b=4 ham=0 paths=720 comps=6 comps[size:pred:front]: 120:80:155 120:20:155 120:80:155 120:8:155 120:20:155 120:8:155
+FAIL IQhTQii~w b=2 deg_b=5 ham=0 paths=576 comps=24 comps[size:pred:front]: 24:100:aa 24:40:aa 24:100:aa 24:10:aa 24:40:aa 24:10:aa 24:100:aa 24:40:aa 24:100:aa 24:1:aa 24:40:aa 24:1:aa 24:100:aa 24:10:aa 24:100:aa 24:1:aa 24:10:aa 24:1:aa 24:40:aa 24:10:aa 24:40:aa 24:1:aa 24:10:aa 24:1:aa
+FAIL IQhTQii~w b=3 deg_b=4 ham=0 paths=720 comps=6 comps[size:pred:front]: 120:80:155 120:20:155 120:80:155 120:2:155 120:20:155 120:2:155
+FAIL IQhTQii~w b=4 deg_b=5 ham=0 paths=576 comps=24 comps[size:pred:front]: 24:100:aa 24:40:aa 24:100:aa 24:4:aa 24:40:aa 24:4:aa 24:100:aa 24:40:aa 24:100:aa 24:1:aa 24:40:aa 24:1:aa 24:100:aa 24:4:aa 24:100:aa 24:1:aa 24:4:aa 24:1:aa 24:40:aa 24:4:aa 24:40:aa 24:1:aa 24:4:aa 24:1:aa
+FAIL IQhTQii~w b=5 deg_b=4 ham=0 paths=720 comps=6 comps[size:pred:front]: 120:80:155 120:8:155 120:80:155 120:2:155 120:8:155 120:2:155
+FAIL IQhTQii~w b=6 deg_b=5 ham=0 paths=576 comps=24 comps[size:pred:front]: 24:100:aa 24:10:aa 24:100:aa 24:4:aa 24:10:aa 24:4:aa 24:100:aa 24:10:aa 24:100:aa 24:1:aa 24:10:aa 24:1:aa 24:100:aa 24:4:aa 24:100:aa 24:1:aa 24:4:aa 24:1:aa 24:10:aa 24:4:aa 24:10:aa 24:1:aa 24:4:aa 24:1:aa
+FAIL IQhTQii~w b=7 deg_b=4 ham=0 paths=720 comps=6 comps[size:pred:front]: 120:20:155 120:8:155 120:20:155 120:2:155 120:8:155 120:2:155
+FAIL IQhTQii~w b=8 deg_b=5 ham=0 paths=576 comps=24 comps[size:pred:front]: 24:40:aa 24:10:aa 24:40:aa 24:4:aa 24:10:aa 24:4:aa 24:40:aa 24:10:aa 24:40:aa 24:1:aa 24:10:aa 24:1:aa 24:40:aa 24:4:aa 24:40:aa 24:1:aa 24:4:aa 24:1:aa 24:10:aa 24:4:aa 24:10:aa 24:1:aa 24:4:aa 24:1:aa
+SUMMARY graphs=1249973 pairs=12499730 skip_sq=8823745 skip_c13=54043 direct=3621942 no_hampath=448 max_paths=22176 failing_graphs=96
+DONE

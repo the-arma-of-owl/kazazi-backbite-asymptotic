@@ -1,0 +1,94 @@
+== sq n=11 (b-arg -1)
+b=0 reached=3628800/3628800 GOOD
+b=1 reached=3628800/3628800 GOOD
+b=2 reached=3628800/3628800 GOOD
+b=3 reached=3624944/3628800 BAD unreached: 0 1 5 4 6 7 8 9 10 2 3
+b=4 reached=3626824/3628800 BAD unreached: 0 1 2 6 5 7 8 9 10 3 4
+b=5 reached=3625596/3628800 BAD unreached: 0 1 2 3 7 6 8 9 10 4 5
+b=6 reached=3626824/3628800 BAD unreached: 0 1 2 3 4 8 7 9 10 5 6
+b=7 reached=3624944/3628800 BAD unreached: 0 1 2 3 4 5 9 8 10 6 7
+b=8 reached=3628800/3628800 GOOD
+b=9 reached=3628800/3628800 GOOD
+b=10 reached=3628800/3628800 GOOD
+SUMMARY JzKWWKB?W@_ good=6/11
+time 8s
+== sqc n=11 (b-arg 0)
+b=0 reached=3628800/3628800 GOOD
+SUMMARY JzKWWKB_]@_ good=1/11
+time 1s
+== c13 n=11 (b-arg 0)
+b=0 reached=3628800/3628800 GOOD
+SUMMARY JlSggUDOlA_ good=1/11
+time 1s
+== d13 n=11 (b-arg -1)
+b=0 reached=3615832/3628800 BAD unreached: 1 2 3 4 5 6 9 8 7 10 0
+b=1: no J-Ham path ending at b
+b=2 reached=3615312/3628800 BAD unreached: 0 1 3 4 5 6 9 8 7 10 2
+b=3: no J-Ham path ending at b
+b=4 reached=3613318/3628800 BAD unreached: 0 1 2 3 5 6 9 8 7 10 4
+b=5: no J-Ham path ending at b
+b=6 reached=3615444/3628800 BAD unreached: 0 1 2 3 4 5 8 7 10 9 6
+b=7: no J-Ham path ending at b
+b=8 reached=3616391/3628800 BAD unreached: 0 1 2 3 4 5 6 7 10 9 8
+b=9: no J-Ham path ending at b
+b=10 reached=3616822/3628800 BAD unreached: 0 1 2 3 4 5 6 7 8 9 10
+SUMMARY JlSggSD?gA_ good=0/11
+time 4s
+== sq n=12 (b-arg -1)
+b=0 reached=39916800/39916800 GOOD
+b=1 reached=39916800/39916800 GOOD
+b=2 reached=39916800/39916800 GOOD
+b=3 reached=39895461/39916800 BAD unreached: 0 1 5 4 6 7 8 9 10 11 2 3
+b=4 reached=39905445/39916800 BAD unreached: 0 1 2 6 5 7 8 9 10 11 3 4
+b=5 reached=39904174/39916800 BAD unreached: 0 1 2 3 7 6 8 9 10 11 4 5
+b=6 reached=39904174/39916800 BAD unreached: 0 1 2 3 4 8 7 9 10 11 5 6
+b=7 reached=39905445/39916800 BAD unreached: 0 1 2 3 4 5 9 8 10 11 6 7
+b=8 reached=39895461/39916800 BAD unreached: 0 1 2 3 4 5 6 10 9 11 7 8
+b=9 reached=39916800/39916800 GOOD
+b=10 reached=39916800/39916800 GOOD
+b=11 reached=39916800/39916800 GOOD
+SUMMARY KzKWWKB?W@_B good=6/12
+time 111s
+== sqc n=12 (b-arg 0)
+b=0 reached=39916800/39916800 GOOD
+SUMMARY KzKWWKB?[@wB good=1/12
+time 9s
+== c13 n=12 (b-arg 0)
+b=0 reached=39916800/39916800 GOOD
+SUMMARY KlSggSD_iAsD good=1/12
+time 10s
+== d13 n=12 (b-arg -1)
+b=0 reached=39908322/39916800 BAD unreached: 1 2 3 4 5 6 7 10 11 8 9 0
+b=1 reached=39916652/39916800 BAD unreached: 0 3 4 5 2 10 7 6 9 8 11 1
+b=2 reached=39910022/39916800 BAD unreached: 0 1 3 4 5 6 7 10 11 8 9 2
+b=3 reached=39914871/39916800 BAD unreached: 0 1 2 7 4 5 6 8 9 10 11 3
+b=4 reached=39905375/39916800 BAD unreached: 0 1 2 3 5 6 7 10 11 8 9 4
+b=5 reached=39892878/39916800 BAD unreached: 0 1 2 3 4 9 6 7 8 10 11 5
+b=6 reached=39892878/39916800 BAD unreached: 0 1 2 3 4 5 7 10 11 8 9 6
+b=7 reached=39904947/39916800 BAD unreached: 0 1 2 3 4 5 6 8 9 10 11 7
+b=8 reached=39914871/39916800 BAD unreached: 0 1 2 3 4 5 11 10 7 6 9 8
+b=9 reached=39909758/39916800 BAD unreached: 0 1 2 3 4 5 6 7 8 10 11 9
+b=10 reached=39916652/39916800 BAD unreached: 0 1 2 3 11 8 5 4 7 6 9 10
+b=11 reached=39909839/39916800 BAD unreached: 0 1 2 3 4 5 6 7 8 9 10 11
+SUMMARY KlSggSD?gA_D good=0/12
+time 118s
+== prism n=12 (b-arg 0)
+b=0 reached=39912722/39916800 BAD unreached: 1 3 2 4 5 8 6 7 9 11 10 0
+SUMMARY KrGWOKA?[@GB good=0/12
+time 9s
+== ladder n=12 (b-arg -1)
+b=0 reached=39808677/39916800 BAD unreached: 1 2 3 4 6 7 5 10 11 9 8 0
+b=1 reached=39808677/39916800 BAD unreached: 0 2 3 4 6 7 5 10 8 9 11 1
+b=2 reached=39720442/39916800 BAD unreached: 0 1 3 4 6 7 5 10 8 9 11 2
+b=3 reached=39720442/39916800 BAD unreached: 0 1 2 4 5 7 6 11 9 8 10 3
+b=4 reached=39620930/39916800 BAD unreached: 0 1 2 3 5 7 6 11 9 8 10 4
+b=5 reached=39620930/39916800 BAD unreached: 0 1 2 3 4 6 7 10 8 9 11 5
+b=6 reached=39620930/39916800 BAD unreached: 0 1 2 3 4 5 7 10 8 9 11 6
+b=7 reached=39620930/39916800 BAD unreached: 0 1 2 3 4 5 6 11 9 8 10 7
+b=8 reached=39720442/39916800 BAD unreached: 0 1 2 3 4 5 6 10 9 11 7 8
+b=9 reached=39720442/39916800 BAD unreached: 0 1 2 3 4 5 6 7 11 10 8 9
+b=10 reached=39808677/39916800 BAD unreached: 0 1 2 3 4 5 6 11 7 9 8 10
+b=11 reached=39808677/39916800 BAD unreached: 0 1 2 3 4 5 6 7 10 8 9 11
+SUMMARY KrGWOKA?W@?B good=0/12
+time 107s
+DONE

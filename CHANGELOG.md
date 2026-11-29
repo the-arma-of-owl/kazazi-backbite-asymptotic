@@ -1,5 +1,18 @@
 # Changelog
 
+## v1.3 (30 Nov 2026)
+
+- **New §7: partial results on the anchored backbite conjecture.**
+  - Proposition 1: exhaustive verification for $n\le 12$ (5,944,428,480 graph–anchor pairs at $n=12$).
+  - Lemma 5: decomposition lemma, also formalized in Lean in [`lean-anchored/`](lean-anchored/).
+  - Lemma 8: characterization of the pairs without a Hamiltonian path when $|G|=2h$ and $\delta\ge h$. It is essentially known; see [LL], [SSK], [To]. We give a self-contained proof.
+  - Theorem 2: Hamiltonian-path connectivity of large vertex sets.
+  - Theorem 3: the odd step FE(2h) ⇒ FE(2h+1), hence $n=13$.
+  - Proposition 2: FE implies Conjecture 7.8 at $\delta\ge(n-1)/2$; in particular Kazazi's conjecture holds for $n=11$, $\delta\ge5$.
+  - Remark: the even step contains Conjecture 7.8 below the Dirac threshold.
+- **New [`verification/anchored/`](verification/anchored/):** code, summaries and logs for §7.
+- **New [`lean-anchored/`](lean-anchored/):** a separate Lake project with the anchored definitions, the pendant-vertex isomorphism $R_b(G)\cong R(G^b)$, FE ⇒ Kazazi for Hamiltonian graphs, and the decomposition lemma. It uses only the standard axioms.
+
 ## v1.2 (29 Nov 2026)
 
 None of these changes affects the mathematics.

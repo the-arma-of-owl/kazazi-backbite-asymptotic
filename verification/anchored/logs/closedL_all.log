@@ -1,0 +1,9 @@
+m=5
+SUMMARY graphs=11 closure_incomplete_ham=5 nonham=3 C2_fail=1 C1_fail=0
+m=7
+SUMMARY graphs=150 closure_incomplete_ham=41 nonham=5 C2_fail=1 C1_fail=0
+m=9
+SUMMARY graphs=15471 closure_incomplete_ham=348 nonham=12 C2_fail=0 C1_fail=0
+m=11
+SUMMARY graphs=22849510 closure_incomplete_ham=19663 nonham=35 C2_fail=0 C1_fail=0
+DONE

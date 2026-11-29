@@ -1,0 +1,1 @@
+n=11 delta>=6 all b: pairs=9551421 graphs=868311 no_hampath=0 skip_c13=1818 failing_graphs=0 direct=2725 max_paths=1177344 skip_sq=9546878 

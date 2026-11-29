@@ -1,0 +1,4 @@
+m=7
+SUMMARY pairs=1050 ham_pairs=1015 connected_but_some_block_disconnected=171 (ham: 171)
+m=9
+SUMMARY pairs=139239 ham_pairs=139131 connected_but_some_block_disconnected=1230 (ham: 1230)

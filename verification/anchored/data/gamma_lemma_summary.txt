@@ -1,0 +1,14 @@
+m=4
+SUMMARY graphs=3 closure_complete=1 dp=2 with_bad_pairs=2 gamma_fail=0
+m=6
+SUMMARY graphs=19 closure_complete=11 dp=8 with_bad_pairs=6 gamma_fail=0
+m=8
+SUMMARY graphs=424 closure_complete=404 dp=20 with_bad_pairs=13 gamma_fail=0
+m=10
+SUMMARY graphs=108376 closure_complete=108236 dp=140 with_bad_pairs=36 gamma_fail=0
+gamma_fail 0
+graphs 495369040
+with_bad_pairs 158
+dp 8157
+closure_complete 495360883
+faillines 0

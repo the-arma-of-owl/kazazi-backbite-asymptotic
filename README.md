@@ -12,7 +12,7 @@ A. Kazazi ([arXiv:2610.05068](https://arxiv.org/abs/2610.05068), Oct 2026) prove
 
 So the minimum-degree threshold is $n/2+o(n)$. This improves the proven ratio from $2/3$ to the conjectured $1/2$, asymptotically. When this repository went public, the exact conjecture ($\delta\ge n/2$ for every $n$) was open. A computer-assisted proof of the exact case was posted about 36 hours later by another group; see [*Priority and related work*](#priority-and-related-work).
 
-> **New: the anchored backbite conjecture.** If $\delta(G)\ge n/2$, then for every vertex $b$ the Hamiltonian paths ending at $b$ are connected by backbites at the other end alone (Pósa rotations, with $b$ fixed). It is stronger than Conjecture 7.8 and implies it. It holds for all $n\le 10$ and fails just below $n/2$. It was first stated here, on 26 November 2026. Equivalently, Kazazi's conjecture survives attaching one pendant vertex.
+> **New: the anchored backbite conjecture.** If $\delta(G)\ge n/2$, then for every vertex $b$ the Hamiltonian paths ending at $b$ are connected by backbites at the other end alone (Pósa rotations, with $b$ fixed). It is stronger than Conjecture 7.8 and implies it. It holds for all $n\le 13$: exhaustively for $n\le12$, and for $n=13$ by an induction step. It fails just below $n/2$. It suffices to prove it for even $n$ (paper §7, added 30 November 2026). It implies Kazazi's conjecture even at $\delta\ge(n-1)/2$ for odd $n$. It was first stated here, on 26 November 2026. Equivalently, Kazazi's conjecture survives attaching one pendant vertex.
 
 **Key new tool: the vertex-extension lemma.** If $\delta(H)\ge |H|/2+2$ and $R(H)$ is connected, then adding a vertex with at least $|H|/2+2$ neighbours in $H$ keeps $R$ connected. **The whole proof is machine-checked.** Theorem 1 and every lemma it uses are fully proved in Lean 4 with Mathlib ([`lean/`](lean/)), using only the standard axioms. These are Lemmas 1–4, the Erdős box theorem, Hoeffding's inequality for sampling without replacement and Dirac's theorem. Facts A and B and the Hamiltonicity example below are formalized too.
 
@@ -27,7 +27,8 @@ The proof has three further ingredients:
 - Conjecture 7.8 holds for every $n\le 12$, checked exhaustively ($n=12$: all 495,369,040 graphs with $\delta\ge 6$).
 - Every graph with $n=10,\ \delta\ge4$ (1,249,973 graphs) and every graph with $n=9,\ \delta\ge3$ has connected $R(G)$, so the conjecture is far from tight at small $n$.
 - **Hamiltonicity alone is not enough.** A Hamiltonian graph on 10 vertices has disconnected $R(G)$. All of Kazazi's examples are non-Hamiltonian.
-- **The anchored backbite conjecture** (above) was verified for all $n\le 10$, and it fails just below $n/2$.
+- **The anchored backbite conjecture** (above) was verified for all $n\le 12$; at $n=12$ that is 5.9 billion graph–anchor pairs. Via the new odd step FE(2h) ⇒ FE(2h+1), it also holds for $n=13$. It fails just below $n/2$.
+- **Kazazi's conjecture below the Dirac threshold, $n=11$.** Every graph on 11 vertices with $\delta\ge5$ has connected $R(G)$ (paper, Proposition 2).
 - A Bondy–Chvátal-style closure lemma fails ($n=9$).
 - The exact diameter of $R(P_n^2)$ is computed for $n\le 18$. It agrees with Yonezu's exact formula ([Zenodo, 22 Oct 2026](https://doi.org/10.5281/zenodo.23548698)).
 
@@ -43,6 +44,7 @@ Times are GitHub server timestamps (UTC) unless marked as commit dates.
 | 27 Nov 2026, 04:00 | A. Garib posts a proof of the same asymptotic statement, with a partly different method, and the exact case for graphs containing a spanning $K_{\lfloor n/2\rfloor,\lceil n/2\rceil}$ ([`Repla09/solved-conjectures`](https://github.com/Repla09/solved-conjectures/tree/dd680f435556c50fff5f8797b1d3ab5552adb676/results/backbite-dirac), commit `dd680f4`). It does not cite this repository. |
 | 27 Nov 2026, 16:31 (commit date) | Estereg posts a computer-assisted proof of the exact case $\delta\ge n/2$ and of the Ore form ([`Estereg/math-results`](https://github.com/Estereg/math-results/tree/main/kazazi-backbite-conjecture)). The Lean formalization follows on 28 Nov. It credits this repository for the asymptotic theorem and for the anchored ("fixed-end") conjecture. We have not verified it independently. |
 | 29 Nov 2026 | Theorem 1 is fully formalized in Lean here, and an independent audit is added (v1.2). |
+| **30 Nov 2026** | **Partial results on the anchored backbite conjecture (paper §7, v1.3).** It is checked exhaustively for $n\le12$. The odd step FE(2h) ⇒ FE(2h+1) is proved via a characterization of the pairs without a Hamiltonian path in graphs with $\delta\ge n/2$, which gives $n=13$. FE implies Conjecture 7.8 at $\delta\ge(n-1)/2$, so Kazazi's conjecture holds for $n=11$, $\delta\ge5$. |
 
 As far as we know, this repository contains the first public proof of the asymptotic form of Conjecture 7.8 and the first statement of the anchored backbite conjecture. Neither later work proves the anchored backbite conjecture.
 
@@ -58,7 +60,7 @@ Ayrıca bilgisayarla şunları gösterdik:
 
 - Sanı $n\le 12$ için doğrudur ($n=12$'de 495 milyon graf tarandı).
 - Hamilton döngüsü olması tek başına yetmez; $n=10$'da bir örnek var.
-- **Yeni sanımız: Çapalı Backbite Sanısı.** Bu, Kazazi sanısından daha güçlü, sabit uçlu bir sürüm. $n\le 10$'da doğrudur ve $n/2$'nin hemen altında bozulur. İlk kez burada, 26 Kasım 2026'da ortaya atıldı.
+- **Yeni sanımız: Çapalı Backbite Sanısı.** Bu, Kazazi sanısından daha güçlü, sabit uçlu bir sürüm. $n\le 13$'te doğrudur: $n\le12$'de bütün graflarda hesapla, $n=13$'te yeni bir tümevarım adımıyla. $n/2$'nin hemen altında bozulur. Sanıyı yalnız çift $n$'ler için kanıtlamak yetiyor (makale §7). İlk kez burada, 26 Kasım 2026'da ortaya atıldı.
 
 Sonlu hesapları GPT-6.2 Astra da kendi koduyla ve kısmen farklı yöntemlerle yeniden doğruladı (`verification/astra/`). Teorem 1'in ispatı, kullandığı bütün lemmalarla birlikte Lean 4'te eksiksiz kanıtlandı ve yalnız standart aksiyomları kullanıyor. Bu lemmalar Lemma 1–4, Erdős kutu teoremi, örneklemede Hoeffding eşitsizliği ve Dirac teoremi. Olgu A, Olgu B ve "Hamilton yetmez" örneği de Lean'de doğrulandı (`lean/`).
 
@@ -115,7 +117,7 @@ Some output labels are in Turkish:
   year         = {2026},
   month        = nov,
   howpublished = {\url{https://github.com/the-arma-of-owl/kazazi-backbite-asymptotic}},
-  note         = {Version 1.2}
+  note         = {Version 1.3}
 }
 ```
 

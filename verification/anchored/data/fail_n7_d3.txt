@@ -1,0 +1,26 @@
+FAIL F?~v_ b=0 paths=36 comps=3 sizes: 12 12 12
+FAIL F?~v_ b=1 paths=36 comps=3 sizes: 12 12 12
+FAIL F?~v_ b=2 paths=36 comps=3 sizes: 12 12 12
+FAIL F?~v_ b=3 paths=36 comps=3 sizes: 12 12 12
+FAIL F?~vo b=0 paths=36 comps=3 sizes: 12 12 12
+FAIL F?~vo b=1 paths=36 comps=3 sizes: 12 12 12
+FAIL F?~vo b=2 paths=36 comps=3 sizes: 12 12 12
+FAIL F?~vo b=3 paths=36 comps=3 sizes: 12 12 12
+FAIL F?~vw b=0 paths=36 comps=3 sizes: 12 12 12
+FAIL F?~vw b=1 paths=36 comps=3 sizes: 12 12 12
+FAIL F?~vw b=2 paths=36 comps=3 sizes: 12 12 12
+FAIL F?~vw b=3 paths=36 comps=3 sizes: 12 12 12
+FAIL F?~~w b=0 paths=36 comps=3 sizes: 12 12 12
+FAIL F?~~w b=1 paths=36 comps=3 sizes: 12 12 12
+FAIL F?~~w b=2 paths=36 comps=3 sizes: 12 12 12
+FAIL F?~~w b=3 paths=36 comps=3 sizes: 12 12 12
+FAIL FCZvo b=4 paths=16 comps=2 sizes: 8 8
+FAIL FCZvw b=4 paths=16 comps=2 sizes: 8 8
+FAIL FCZ~o b=4 paths=16 comps=2 sizes: 8 8
+FAIL FCZ~w b=4 paths=16 comps=2 sizes: 8 8
+FAIL FQhVw b=0 paths=12 comps=2 sizes: 6 6
+FAIL FQhVw b=1 paths=12 comps=2 sizes: 6 6
+FAIL FQhVw b=2 paths=12 comps=2 sizes: 6 6
+FAIL FQhVw b=3 paths=12 comps=2 sizes: 6 6
+FAIL FQhVw b=4 paths=12 comps=2 sizes: 6 6
+FAIL FQhVw b=5 paths=12 comps=2 sizes: 6 6

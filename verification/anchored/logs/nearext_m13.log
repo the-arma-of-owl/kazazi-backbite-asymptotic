@@ -1,0 +1,3 @@
+SUMMARY graphs=9 pairs=117 skip_sq=0 skip_c13=0 direct=117 no_hampath=0 max_paths=1555200 failing_graphs=0
+SUMMARY graphs=20 pairs=20 skip_sq=0 skip_c13=0 direct=20 no_hampath=0 max_paths=141854 failing_graphs=0
+DONE

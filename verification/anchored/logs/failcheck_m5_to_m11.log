@@ -1,0 +1,8 @@
+== m=5 (unpruned)
+distinct failing graphs by (type,ham): {('E1', 0): 2}  clean-anchor failures outside E1: 0
+== m=7 (unpruned)
+distinct failing graphs by (type,ham): {('E1', 0): 4, ('OTHER', 1): 4, ('E2', 0): 1}  clean-anchor failures outside E1: 0
+== m=9 (unpruned)
+distinct failing graphs by (type,ham): {('E1', 0): 11, ('E2', 0): 1}  clean-anchor failures outside E1: 0
+== m=11 (pruned, logs/rb11_d5_*.log)
+distinct failing graphs by (type,ham): {('E1', 0): 34, ('E2', 0): 1}  clean-anchor failures outside E1: 0
