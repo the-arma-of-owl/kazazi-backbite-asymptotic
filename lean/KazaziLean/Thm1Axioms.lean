@@ -19,3 +19,6 @@ import KazaziLean.Thm1
 #print axioms Kazazi.good_order
 #print axioms Kazazi.theorem1
 #print axioms Kazazi.theorem1_fin
+#print axioms Kazazi.theorem1_connected
+#print axioms Kazazi.theorem1_fin_connected
+#print axioms Kazazi.nonempty_rvert_of_dirac

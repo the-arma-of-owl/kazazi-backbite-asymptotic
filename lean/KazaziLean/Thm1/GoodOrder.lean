@@ -302,7 +302,7 @@ theorem bound_U (α : ℝ) (hα : 0 < α) (S U : Finset V) (h4 : 3 ≤ 4 * α * 
           apply sum_congr rfl; intro τ _
           by_cases hz : z ∈ univ.image τ
           · simp [hz]
-          · simp only [hz, if_false, h, erase_insert hz, not_false_eq_true, true_and]
+          · simp only [hz, ite_false, h, erase_insert hz, not_false_eq_true, true_and]
         simp_rw [step2]
         have step3 : ∀ z : U, ((univ.filter fun τ : Fin j ↪ U => z ∉ univ.image τ ∧
             C z (univ.image τ)).card : ℝ) ≤ e * Fintype.card (Fin j ↪ {w : U // w ≠ z}) :=

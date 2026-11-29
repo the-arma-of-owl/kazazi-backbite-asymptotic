@@ -79,15 +79,15 @@ theorem badCount_bbFront (l : List V) {j : ℕ} (h1 : 1 ≤ j) (hj : j < l.lengt
       badCount J l := by
   have hD : l.drop j = l[j] :: l.drop (j + 1) := drop_eq_getElem_cons hj
   have e1 : ((l.take j).reverse).getLast? = some (l[0]'(by omega)) := by
-    rw [getLast?_reverse, head?_take, if_neg (by omega), head?_eq_getElem?,
+    rw [getLast?_reverse, head?_take, ite_eq_right (by omega), head?_eq_getElem?,
       getElem?_eq_getElem (by omega)]
   have e3 : (l.take j).getLast? = some (l[j - 1]'(by omega)) := by
     rw [getLast?_eq_getElem?, getElem?_take]
     simp only [length_take, Nat.min_eq_left hj.le]
-    rw [if_pos (by omega), getElem?_eq_getElem (by omega)]
+    rw [ite_eq_left (by omega), getElem?_eq_getElem (by omega)]
   conv_rhs => rw [← take_append_drop j l]
   rw [bbFront, hD, badCount_append_cons, badCount_append_cons, badCount_reverse]
-  simp only [junc, e1, e3, Option.elim_some, if_pos hadj]
+  simp only [junc, e1, e3, Option.elim_some, ite_eq_left hadj]
   omega
 
 end Bad
@@ -181,14 +181,14 @@ theorem exists_pred_not_mem {l : List V} (hl : IsOrdering l) (T B : Finset V)
     intro y hy
     have hlt := idxOf_lt_length_of_mem (hmem y)
     have := H (l.idxOf y) hlt (hidx y hy) (by rw [getElem_idxOf]; exact hy)
-    simp only [pred, dif_pos (show l.idxOf y - 1 < l.length by omega)]
+    simp only [pred, dite_eq_left (show l.idxOf y - 1 < l.length by omega)]
     exact this
   have hinj : Set.InjOn pred T := by
     intro y hy y' hy' e
     have hlt := idxOf_lt_length_of_mem (hmem y)
     have hlt' := idxOf_lt_length_of_mem (hmem y')
-    simp only [pred, dif_pos (show l.idxOf y - 1 < l.length by omega),
-      dif_pos (show l.idxOf y' - 1 < l.length by omega)] at e
+    simp only [pred, dite_eq_left (show l.idxOf y - 1 < l.length by omega),
+      dite_eq_left (show l.idxOf y' - 1 < l.length by omega)] at e
     have := (hl.1.getElem_inj_iff).1 e
     have h1 := hidx y hy
     have h2 := hidx y' hy'
@@ -266,7 +266,7 @@ theorem phaseA (hlt : ∀ i, i + 3 ≤ k → csize f i < csize f (i + 1)) (m : �
     have hord := isOrdering_bbFront hl j
     have hlen : (bbFront l j).length = l.length := (bbFront_perm l j).length_eq
     by_cases hb : (blowup f).Adj (l[j - 1]'(by omega)) l[j]
-    · rw [if_pos hb] at hkey
+    · rw [ite_eq_left hb] at hkey
       have hcls := (blowup_adj f).1 hb
       have hnew : (bbFront l j)[0]'(by omega) = l[j - 1]'(by omega) :=
         bbFront_getElem_zero l hj1 hj.le
@@ -277,7 +277,7 @@ theorem phaseA (hlt : ∀ i, i + 3 ≤ k → csize f i < csize f (i + 1)) (m : �
       rcases hor with h | ⟨h1, h2⟩
       · exact Or.inl (by omega)
       · exact Or.inr ⟨h1, by rw [h2, getLast?_bbFront l hj]⟩
-    · rw [if_neg hb] at hkey
+    · rw [ite_eq_right hb] at hkey
       exact ⟨bbFront l j, hord, Relation.ReflTransGen.single hstep, by omega, Or.inl (by omega)⟩
 
 /-- *Closing.* Both endpoints in `W_{k-2} ∪ W_{k-1}` (0-based): either `β` drops or we reach
@@ -329,7 +329,7 @@ theorem phaseC (hk : 4 ≤ k) (hlt : ∀ i, i + 3 ≤ k → csize f i < csize f 
   have hkey := badCount_bbFront (blowup f) l hj1 hj hadj
   have hord := isOrdering_bbFront hl j
   by_cases hb : (blowup f).Adj (l[j - 1]'(by omega)) l[j]
-  · rw [if_pos hb] at hkey
+  · rw [ite_eq_left hb] at hkey
     refine ⟨bbFront l j, hord, .single hstep, by omega, Or.inr ?_⟩
     have hcls := (blowup_adj f).1 hb
     have hzl := (f (l[j - 1]'(by omega))).isLt
@@ -339,7 +339,7 @@ theorem phaseC (hk : 4 ≤ k) (hlt : ∀ i, i + 3 ≤ k → csize f i < csize f 
     rw [head?_bbFront l hj1 hj, Option.mem_def, Option.some.injEq] at hy
     subst hz hy
     rw [blowup_adj]; omega
-  · rw [if_neg hb] at hkey
+  · rw [ite_eq_right hb] at hkey
     exact ⟨bbFront l j, hord, .single hstep, by omega, Or.inl (by omega)⟩
 
 end Phases
@@ -378,7 +378,7 @@ theorem exists_first_bad : ∀ l : List V, 0 < badCount J l →
   | a :: b :: t => by
     intro h
     by_cases hab : J.Adj a b
-    · rw [badCount_cons_cons, if_pos hab] at h
+    · rw [badCount_cons_cons, ite_eq_left hab] at h
       obtain ⟨P, x, y, R, e, hc, hxy⟩ := exists_first_bad (b :: t) (by omega)
       refine ⟨a :: P, x, y, R, by rw [e]; rfl, ?_, hxy⟩
       have hb : (P ++ [x]).head? = some b := by
@@ -408,7 +408,7 @@ theorem desc_aux (P : List V) : ∀ (x y : V) (R : List V), (P ++ [x]).IsChain J
       · rw [getLast?_cons_of_ne_nil (by simp)]; exact hz
       · simp
     rw [show x :: (y :: R).reverse = ((y :: R) ++ [x]).reverse by simp, badCount_reverse,
-      badCount_snoc_of_adj hz hadj, badCount_cons_cons, if_neg hxy]
+      badCount_snoc_of_adj hz hadj, badCount_cons_cons, ite_eq_right hxy]
     omega
   | cons p P ih =>
     intro x y R hc hxy hcyc

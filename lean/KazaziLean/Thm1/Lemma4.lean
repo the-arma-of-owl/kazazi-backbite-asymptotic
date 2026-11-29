@@ -177,9 +177,9 @@ theorem sum_transversal_adj (G : SimpleGraph V) [DecidableRel G.Adj] {k : ℕ}
   rw [Finset.prod_eq_mul_prod_sdiff_singleton_of_mem (mem_univ m),
     Finset.prod_eq_mul_prod_sdiff_singleton_of_mem (mem_univ m) (fun m' => ((Sm m').card : ℝ))]
   rw [Finset.prod_congr rfl (fun m' hm' => by
-    rw [if_neg (by simpa using hm')] : ∀ m' ∈ univ \ {m}, (if m' = m then
+    rw [ite_eq_right (by simpa using hm')] : ∀ m' ∈ univ \ {m}, (if m' = m then
       (((Sm m).filter (G.Adj x)).card : ℝ) else (Sm m').card) = (Sm m').card)]
-  simp only [if_true]
+  simp only [ite_true]
   ring
 
 /-- Paper: "**Most outside vertices are typical.** … Every transversal is good, so
@@ -360,7 +360,7 @@ theorem core_of_box (G : SimpleGraph V) [DecidableRel G.Adj] (α : ℝ) (hα : 0
   have hcm : ∀ m x, x ∈ Sm m → cm x = m := by
     intro m x hx
     have h : ∃ m, x ∈ Sm m := ⟨m, hx⟩
-    simp only [cm, dif_pos h]
+    simp only [cm, dite_eq_left h]
     by_contra hne
     exact disjoint_left.1 (hSdisj hne) h.choose_spec hx
   have hxS : ∀ x ∈ S, x ∈ Sm (cm x) := by

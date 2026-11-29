@@ -33,11 +33,11 @@ theorem card_le_sum_lastFib {k : ℕ} (F : Finset (Fin (k + 1) → α)) :
   refine Finset.sum_le_sum fun t _ => ?_
   refine Finset.card_le_card_of_injOn (fun g => g (Fin.last k)) ?_ ?_
   · intro g hg
-    simp only [coe_filter, Set.mem_setOf_eq] at hg
-    simp only [lastFib, coe_filter, mem_univ, true_and, Set.mem_setOf_eq]
+    simp only [coe_filter, Set.mem_ofPred_eq] at hg
+    simp only [lastFib, coe_filter, mem_univ, true_and, Set.mem_ofPred_eq]
     rw [← hg.2, Fin.snoc_init_self]; exact hg.1
   · intro g hg g' hg' e
-    simp only [coe_filter, Set.mem_setOf_eq] at hg hg'
+    simp only [coe_filter, Set.mem_ofPred_eq] at hg hg'
     rw [← Fin.snoc_init_self g, ← Fin.snoc_init_self g', hg.2, hg'.2]
     simp only at e; rw [e]
 

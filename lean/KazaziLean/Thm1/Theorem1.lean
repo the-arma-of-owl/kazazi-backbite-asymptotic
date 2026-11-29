@@ -44,7 +44,7 @@ theorem exists_sstar (c : ℝ) (hc : 0 < c) : ∃ s₀ : ℕ, ∀ s : ℕ, s₀ 
       have hm : (0 : ℝ) ≤ m := Nat.cast_nonneg m
       nlinarith
     have h2 : r ^ m = Real.exp (-c * m / 2) := by
-      rw [hr, ← Real.exp_nat_mul]; ring_nf
+      rw [hr, ← Real.exp_natCast_mul]; ring_nf
     have h3 : Real.exp (c * m / 2) * Real.exp (-c * m) = Real.exp (-c * m / 2) := by
       rw [← Real.exp_add]; ring_nf
     calc ((m : ℝ) + 1) * Real.exp (-c * m) ≤ K * Real.exp (c * m / 2) * Real.exp (-c * m) :=
@@ -233,6 +233,42 @@ theorem theorem1_fin (γ : ℝ) (hγ : 0 < γ) :
     ∃ n₀ : ℕ, ∀ n, n₀ ≤ n → ∀ G : SimpleGraph (Fin n), ∀ [DecidableRel G.Adj],
       (∀ x, (1 / 2 + γ) * (n : ℝ) ≤ G.degree x) → RConnected G := by
   obtain ⟨n₀, h⟩ := theorem1.{0} γ hγ
+  exact ⟨n₀, fun n hn G _ hδ => h G (by simpa using hn) (by simpa using hδ)⟩
+
+end Kazazi
+
+namespace Kazazi
+
+universe v
+
+/-- Under `δ(G) ≥ n/2` and `n ≥ 3`, `R(G)` has a vertex (Dirac gives a Hamiltonian path). -/
+theorem nonempty_rvert_of_dirac {V : Type v} [Fintype V] [DecidableEq V] (G : SimpleGraph V)
+    [DecidableRel G.Adj] (h3 : 3 ≤ Fintype.card V)
+    (hδ : ∀ x, (Fintype.card V : ℝ) ≤ 2 * G.degree x) : Nonempty (RVert G) := by
+  obtain ⟨c, hc, _⟩ := dirac G h3 (fun x => by exact_mod_cast hδ x)
+  exact ⟨cls c hc⟩
+
+/-- **Theorem 1**, with the conclusion "`R(G)` is connected" in the strict sense
+(nonempty and preconnected). -/
+theorem theorem1_connected (γ : ℝ) (hγ : 0 < γ) :
+    ∃ n₀ : ℕ, ∀ {V : Type v} [Fintype V] [DecidableEq V] (G : SimpleGraph V)
+      [DecidableRel G.Adj], n₀ ≤ Fintype.card V →
+      (∀ x, (1 / 2 + γ) * (Fintype.card V : ℝ) ≤ G.degree x) → (RGraph G).Connected := by
+  obtain ⟨n₀, h⟩ := theorem1.{v} γ hγ
+  refine ⟨max n₀ 3, ?_⟩
+  intro V _ _ G _ hn hδ
+  have hpre := h G (le_of_max_le_left hn) hδ
+  have hne := nonempty_rvert_of_dirac G (le_of_max_le_right hn) (fun x => by
+    have := hδ x
+    have : (0 : ℝ) ≤ γ * Fintype.card V := by positivity
+    linarith)
+  exact SimpleGraph.connected_iff _ |>.2 ⟨hpre, hne⟩
+
+/-- **Theorem 1**, connected form, on the vertex set `Fin n`. -/
+theorem theorem1_fin_connected (γ : ℝ) (hγ : 0 < γ) :
+    ∃ n₀ : ℕ, ∀ n, n₀ ≤ n → ∀ G : SimpleGraph (Fin n), ∀ [DecidableRel G.Adj],
+      (∀ x, (1 / 2 + γ) * (n : ℝ) ≤ G.degree x) → (RGraph G).Connected := by
+  obtain ⟨n₀, h⟩ := theorem1_connected.{0} γ hγ
   exact ⟨n₀, fun n hn G _ hδ => h G (by simpa using hn) (by simpa using hδ)⟩
 
 end Kazazi

@@ -43,7 +43,7 @@ unchanged and still builds. About 4,200 lines in `Thm1/`.
 | §5 iterated Lemma 3 | `extend_chain`, `extend_one`, `rConnected_induce_univ` | `Thm1/Extend.lean` | proved |
 | §5 claim (1), good order | `good_order` | `Thm1/GoodOrder.lean` | proved |
 | §5 choice of `s*` | `exists_sstar` | `Thm1/Theorem1.lean` | proved |
-| **Theorem 1** | `theorem1`, `theorem1_fin` | `Thm1/Theorem1.lean` | **proved** |
+| **Theorem 1** | `theorem1`, `theorem1_fin`; `theorem1_connected`, `theorem1_fin_connected` (`Connected`, via `dirac`) | `Thm1/Theorem1.lean` | **proved** |
 | Lemma 1, Lemma 3, Facts A/B | `lemma1`, `lemma3`, `factA`, `factB` | (main branch files) | reused unchanged |
 
 ---
@@ -380,5 +380,5 @@ Nothing is missing for Theorem 1. Possible follow-ups:
 * update `README.md`/`STATEMENTS.md` on the main branch when this branch is merged (the
   default target could then import `KazaziLean.Thm1`);
 * an independent review of the new statements (`Thm1Axioms.lean` lists them) against the paper;
-* optional strengthening: conclude `(RGraph G).Connected` using `dirac`;
+* (done) `theorem1_connected`: `(RGraph G).Connected`, nonemptiness from `dirac`;
 * clean up deprecation warnings (`if_pos`, `push_neg`, `Real.exp_nat_mul`, …) — cosmetic.
