@@ -1,0 +1,1 @@
+replay outcomes {'ok': 443, 'NOROOT': 1} {'nodes': 510, 'splits': 67, 'leaves': 441, 'finite': 2, 'moves': 828, 'si_steps': 128}

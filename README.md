@@ -2,6 +2,8 @@
 
 **Paper:** [`paper/asymptotic_threshold.md`](paper/asymptotic_threshold.md) · **Independent verification:** [`VERIFICATION.md`](VERIFICATION.md), [`REVIEW_GPT-6.2-Sol.md`](REVIEW_GPT-6.2-Sol.md), [`verification/astra/`](verification/astra/) · **Lean:** [`lean/`](lean/) · **Code:** [`code/`](code/) · **Data:** [`data/`](data/)
 
+> **New, 30 Nov 2026: Kazazi's conjecture one below the Dirac threshold.** For odd $n$, every graph with $\delta\ge(n-1)/2$ has connected $R(G)$. This is a computer-assisted proof in [`kd/`](kd/): 4486 certified finite cases, an independent checker, and an audit in progress. Together with Estereg's theorem for $\delta\ge n/2$, minimum degree $\lfloor n/2\rfloor$ suffices for every $n$. Kazazi's examples have $\delta=\lfloor n/2\rfloor-3$. Paper §8.
+
 ## Result
 
 A *backbite* on a Hamiltonian path picks an endpoint $u$, adds an edge $uv$ of the graph, and deletes the path edge at $v$ that keeps the result a Hamiltonian path. This is the "rotation" from Pósa's rotation–extension method and the move behind backbite Monte Carlo sampling of polymers. $R(G)$ is the graph whose vertices are the Hamiltonian paths of $G$, two paths being adjacent when one backbite turns one into the other.
@@ -44,6 +46,7 @@ Times are GitHub server timestamps (UTC) unless marked as commit dates.
 | 27 Nov 2026, 04:00 | A. Garib posts a proof of the same asymptotic statement, with a partly different method, and the exact case for graphs containing a spanning $K_{\lfloor n/2\rfloor,\lceil n/2\rceil}$ ([`Repla09/solved-conjectures`](https://github.com/Repla09/solved-conjectures/tree/dd680f435556c50fff5f8797b1d3ab5552adb676/results/backbite-dirac), commit `dd680f4`). It does not cite this repository. |
 | 27 Nov 2026, 16:31 (commit date) | Estereg posts a computer-assisted proof of the exact case $\delta\ge n/2$ and of the Ore form ([`Estereg/math-results`](https://github.com/Estereg/math-results/tree/main/kazazi-backbite-conjecture)). The Lean formalization follows on 28 Nov. It credits this repository for the asymptotic theorem and for the anchored ("fixed-end") conjecture. We have not verified it independently. |
 | 29 Nov 2026 | Theorem 1 is fully formalized in Lean here, and an independent audit is added (v1.2). |
+| **30 Nov 2026, later** | **Theorem KD (paper §8, v1.4, [`kd/`](kd/)):** Conjecture 7.8 holds at $\delta\ge(n-1)/2$ for odd $n$, by a computer-assisted proof. This case is listed as open by Estereg, whose method stops at degree sum $n$. |
 | **30 Nov 2026** | **Partial results on the anchored backbite conjecture (paper §7, v1.3).** It is checked exhaustively for $n\le12$. The odd step FE(2h) ⇒ FE(2h+1) is proved via a characterization of the pairs without a Hamiltonian path in graphs with $\delta\ge n/2$, which gives $n=13$. FE implies Conjecture 7.8 at $\delta\ge(n-1)/2$, so Kazazi's conjecture holds for $n=11$, $\delta\ge5$. |
 
 As far as we know, this repository contains the first public proof of the asymptotic form of Conjecture 7.8 and the first statement of the anchored backbite conjecture. Neither later work proves the anchored backbite conjecture.
@@ -51,6 +54,8 @@ As far as we know, this repository contains the first public proof of the asympt
 ## Özet (Türkçe)
 
 Kazazi (Ekim 2026) Hamilton yollarının "backbite" hamleleriyle yeniden yapılandırma grafiği $R(G)$ için şu sanıyı ortaya attı: $\delta(G)\ge n/2$ ise $R(G)$ bağlantılıdır. Kendisi bunu yalnızca $\delta\ge(2n-1)/3$ için kanıtlamıştı.
+
+**Yeni (30 Kasım 2026):** Kazazi sanısı tek $n$ için $\delta\ge(n-1)/2$'de de doğru, yani Dirac eşiğinin bir altında. Kanıt bilgisayar destekli ve `kd/` klasöründe. Estereg'in $\delta\ge n/2$ sonucuyla birlikte her $n$ için minimum derece $\lfloor n/2\rfloor$ yeter.
 
 **Öncelik:** Bu depo 26 Kasım 2026'da, 04:23 UTC'de yayımlandı. Sanının asimptotik hâlinin bilinen ilk kamusal kanıtı ve Çapalı Backbite Sanısı'nın ilk ifadesi buradadır.
 
@@ -117,7 +122,7 @@ Some output labels are in Turkish:
   year         = {2026},
   month        = nov,
   howpublished = {\url{https://github.com/the-arma-of-owl/kazazi-backbite-asymptotic}},
-  note         = {Version 1.3}
+  note         = {Version 1.4}
 }
 ```
 

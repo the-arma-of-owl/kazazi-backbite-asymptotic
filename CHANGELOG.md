@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.4 (30 Nov 2026)
+
+- **New §8 and [`kd/`](kd/): Theorem KD.** For odd $n$, $\delta\ge(n-1)/2$ implies $R(G)$ connected.
+  - Computer-assisted: edge-deletion induction with a universal anchor; 4486 finite worlds (at most 10 named vertices and 9 segments, $n\le19$); derivations checked by an independent checker (1,040,047 steps).
+  - Together with Estereg's $\delta\ge n/2$ theorem, minimum degree $\lfloor n/2\rfloor$ suffices for every $n$.
+  - The framework follows Estereg's, re-implemented from their text. The anchored setting, the universal-anchor rotation rule, the worlds and the certificates are new.
+  - Not refereed; an independent audit is in progress.
+
 ## v1.3 (30 Nov 2026)
 
 - **New §7: partial results on the anchored backbite conjecture.**

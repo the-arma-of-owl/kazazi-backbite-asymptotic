@@ -1,6 +1,6 @@
 # Backbite reconfiguration of Hamiltonian paths: the minimum-degree threshold is asymptotically $n/2$
 
-*Efe Çam — with AI assistance (see "How this was produced" at the end). Version 1.3, 30 November 2026. v1.2 added precision fixes from an independent audit and a complete Lean formalization. v1.3 adds §7, partial results on the anchored backbite conjecture; see `CHANGELOG.md`.*
+*Efe Çam — with AI assistance (see "How this was produced" at the end). Version 1.4, 30 November 2026. v1.2 added precision fixes from an independent audit and a complete Lean formalization. v1.3 added §7, partial results on the anchored backbite conjecture. v1.4 adds §8, Conjecture 7.8 at $\delta\ge(n-1)/2$ for odd $n$ (computer-assisted); see `CHANGELOG.md`.*
 
 ## Abstract
 
@@ -21,6 +21,8 @@ We also propose a stronger conjecture, in which one endpoint is held fixed:
 > **Anchored backbite conjecture.** If $\delta(G)\ge n/2$, then for every vertex $b$ the Hamiltonian paths of $G$ ending at $b$ are connected by backbites at the other end alone (Pósa rotations).
 
 It implies Conjecture 7.8. For odd $n$ it even implies Conjecture 7.8 for graphs with $\delta\ge(n-1)/2$ (Proposition 2). It holds for all $n\le 13$ and fails just below the Dirac threshold. It suffices to prove it for even $n$ (§7).
+
+**One below the Dirac threshold (§8, added 30 November 2026).** For odd $n$, minimum degree $(n-1)/2$ already suffices for Conjecture 7.8. The proof is computer-assisted: 4486 finite cases are certified and checked independently. Together with the theorem of [Es] for $\delta\ge n/2$, minimum degree $\lfloor n/2\rfloor$ suffices for every $n$.
 
 **Priority and later work (note added 29 November 2026).** Version 1.1 of this note became public on 26 November 2026 at 04:23 UTC (GitHub server time; commit `6e5e894`). It contained Theorem 1 and the anchored backbite conjecture. Two later works overlap with it:
 
@@ -425,7 +427,30 @@ Consequently, $\mathrm{FE}(n+1)$ implies Conjecture 7.8 for every graph on $n$ v
 - So the components of $R_c(G)$ are closed under reversal, and they correspond one-to-one to the components of $R(H)$.
 - For the consequence, apply this to $G=K_1\vee H$. $\square$
 
-**Remark (what remains).** The even step $\mathrm{FE}(2h+1)\Rightarrow\mathrm{FE}(2h+2)$ is open. At a universal anchor it contains Conjecture 7.8 for graphs of odd order $2h+1$ with $\delta\ge h$, which is also open: the crossing lemma of [Es] needs degree sum at least $n$. So a proof of the anchored backbite conjecture for all $n$ must go below the Dirac threshold in Kazazi's conjecture.
+**Remark (what remains).** The even step $\mathrm{FE}(2h+1)\Rightarrow\mathrm{FE}(2h+2)$ is open. At a universal anchor it contains Conjecture 7.8 for graphs of odd order $2h+1$ with $\delta\ge h$, which is also open: the crossing lemma of [Es] needs degree sum at least $n$. So a proof of the anchored backbite conjecture for all $n$ must go below the Dirac threshold in Kazazi's conjecture. Section 8 does this.
+
+## 8. One below the Dirac threshold for odd n
+
+*Section added 30 November 2026.*
+
+**Theorem KD.** Let $m$ be odd and let $H$ be a graph on $m$ vertices with $\delta(H)\ge(m-1)/2$. Then $R(H)$ is connected.
+
+[Es] proved, with computer assistance, that $\delta\ge n/2$ suffices, and lists the case $\delta\ge(n-1)/2$ as open. Combining the two results, minimum degree $\lfloor n/2\rfloor$ suffices for Conjecture 7.8 for every $n$. Kazazi's examples have $\delta=\lfloor n/2\rfloor-3$.
+
+The proof is computer-assisted. The full text is in `kd/KD_PROOF.md`, with code and certificates in `kd/`. Outline:
+
+1. By Proposition 2, $R(H)$ is connected if and only if $R_b(H+b)$ is connected, where $b$ is a new vertex adjacent to all of $H$. Note that $\delta(H+b)\ge (m+1)/2$.
+2. *Edge-deletion induction.* Delete the non-edges of $H+b$ from $K_{m+1}$ one at a time, never touching $b$. Each step needs an anchored version of the "exit" argument of [Es]. Exits exist because only the degree sum $d(u)+d(v)\ge m+1$ is needed, and it holds in $H+b$. Each step also needs an anchored Key Lemma.
+3. *Finite reduction.* The anchored Key Lemma reduces to 4486 finite "worlds". A world has at most 10 named vertices and 9 segments of unnamed vertices, so all worlds already occur for $m+1\le 19$.
+4. *Derivations.* Each world has a derivation in a sound calculus with three rules:
+   - the split rule of [Es], built on their Lemma 1 (after Flandrin, Li and Shu);
+   - single anchored backbites;
+   - a rotation rule. It is valid because the anchor is universal: then all edge-deletions of a Hamiltonian cycle of $H$, continued to $b$, lie in one component of $R_b$. This is a two-move argument.
+5. *Certificates.* The 4486 derivations, with 1,040,047 steps and split depth at most 4, were found by computer. A checker independent of the prover verified them, and the list of worlds is regenerated from scratch.
+
+*Status.* The proof is computer-assisted and not refereed. An independent audit is in progress, and there is no Lean formalization yet. The skeleton (edge-deletion induction, exits, finite worlds, split rule) follows [Es], re-implemented from their text. The anchored setting, the universal-anchor rotation rule, the world list and the certificates are new; see `kd/KD_PROOF.md` §7.
+
+In the language of §7, Theorem KD settles the universal-anchor case of the even step. What remains for the anchored backbite conjecture is the anchored Key Lemma for edges at the anchor, which needs a cycle lemma for a non-universal anchor.
 
 ## References
 
@@ -458,6 +483,7 @@ This note was produced with AI assistance and then checked.
   - wrote this text.
 - **Independent checks.** A separate Claude instance, with no access to the reasoning above, refereed v1 adversarially and re-ran the computations with its own code; see `VERIFICATION.md`. GPT-6.2 Sol refereed v1 independently; see `REVIEW_GPT-6.2-Sol.md`. Both found the proof of Theorem 1 correct.
 - **Audit of v1.1 (29 Nov 2026).** A further Claude (Opus) instance re-derived the proof of Theorem 1 step by step and recomputed every figure of §6 with its own code, including the full $n=12$ containment test. It found no mathematical error, only the precision fixes listed for v1.2 in `CHANGELOG.md`; see `verification/audit_2026-11-29/`.
+- **Section 8 (30 Nov 2026).** A Claude (Opus 5.5) agent found the universal-anchor route and wrote the generator, prover, checker and certificates. It re-implemented the framework of [Es] from their text. The coordinating Claude session checked the written parts (`kd/KD_PROOF.md` §2–§5) and re-ran the checker, the coverage check and the world generation. An independent audit by another agent is in progress.
 - **Section 7 (30 Nov 2026).** Claude (Opus 5.5) agents ran the exhaustive computations and found and proved Lemmas 6–8, Theorem 2 and Theorem 3. The coordinating Claude session checked the proofs line by line.
 - **Lean formalization.** Claude (Opus 5.5) agents formalized Theorem 1 and every lemma it uses in Lean 4 with Mathlib (`lean/`). The Lean kernel checks the whole proof, using only the standard axioms. The coordinating Claude session checked that the Lean statement of Theorem 1 and the underlying definitions match this paper.Their minor fixes, and the corrections they found in §6 and the remarks, are incorporated in v1.1 (`CHANGELOG.md`).
 
