@@ -4,7 +4,7 @@
 
 None of these changes affects the mathematics.
 
-- **Lean: Theorem 1 is fully formalized.** [`lean/KazaziLean/Thm1/`](lean/KazaziLean/Thm1/) proves Theorem 1 (`theorem1`) and everything it uses that was not formalized before: Lemma 2, the Erdős box theorem, Hoeffding's inequality for sampling without replacement, Dirac's theorem, Lemma 4 and the §5 assembly. It uses only the standard axioms. The formalization found no error in the proof; [`lean/THM1_PLAN.md`](lean/THM1_PLAN.md) §1 lists minor remarks.
+- **Lean: Theorem 1 is fully formalized.** [`lean/KazaziLean/Thm1/`](lean/KazaziLean/Thm1/) proves Theorem 1 (`theorem1`, and `theorem1_connected`, which also asserts that $R(G)$ is nonempty) and everything it uses that was not formalized before: Lemma 2, the Erdős box theorem, Hoeffding's inequality for sampling without replacement, Dirac's theorem, Lemma 4 and the §5 assembly. It uses only the standard axioms. The formalization found no error in the proof; [`lean/THM1_PLAN.md`](lean/THM1_PLAN.md) §1 lists minor remarks.
 - **Independent audit.** [`verification/audit_2026-11-29/`](verification/audit_2026-11-29/) re-derived the proof of Theorem 1 and recomputed every figure of §6 with its own code, including the containment test on all 495,369,040 graphs at $n=12$. It found no mathematical error. The text fixes below come from it.
 
 - **§6.1.** The 400-graph brute-force cross-check of the containment test was at $n=8$; the text now says so. The audit's full $n=12$ rerun is reported: $P_{12}^2$ and the ladder already cover every graph, so $d_{13}$ is not needed.

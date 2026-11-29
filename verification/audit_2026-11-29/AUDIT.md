@@ -1,6 +1,6 @@
 # Bağımsız denetim: Kazazi backbite makalesi (v1.1)
 
-Denetlenen: `~/matematik/kazazi/yayin`, commit `61cc337` (denetim başında; 29 Kas 2026, 21:06).
+Denetlenen: bu depo, commit `61cc337` (denetim başında; 29 Kas 2026, 21:06).
 Makale: `paper/asymptotic_threshold.md` (md5 `4b7957fa…`; denetim boyunca değişmedi).
 Tüm kod ve loglar bu klasörde (`code/`, `data/`, `logs/`). Repoda hiçbir şeyi değiştirmedim.
 
