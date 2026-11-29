@@ -1,0 +1,16 @@
+== ladder_12 21:11:27
+n=12 edges=16 targets(directed Ham paths of J)=64
+n!=479001600 reached=479001600 unreachable=0 (mod reversal 0) levels=12
+FORCING(ii) HOLDS
+== end ladder_12 21:11:38
+== d13_12 21:11:38
+n=12 edges=20 targets(directed Ham paths of J)=642
+n!=479001600 reached=479001600 unreachable=0 (mod reversal 0) levels=12
+FORCING(ii) HOLDS
+== end d13_12 21:11:50
+== sqpath_12 21:11:50
+n=12 edges=21 targets(directed Ham paths of J)=470
+n!=479001600 reached=479001600 unreachable=0 (mod reversal 0) levels=12
+FORCING(ii) HOLDS
+== end sqpath_12 21:12:02
+FORCE12DONE

@@ -1,0 +1,12 @@
+1 H?B~vrw FAIL b0:144/576 b1:144/576 b2:144/576 b3:144/576 b4:144/576 b5:empty b6:empty b7:empty b8:empty
+2 H?B~vr{ FAIL b0:144/576 b1:144/576 b2:144/576 b3:144/576 b4:144/576 b5:empty b6:empty b7:empty b8:empty
+3 H?B~vr} FAIL b0:144/576 b1:144/576 b2:144/576 b3:144/576 b4:144/576 b5:empty b6:empty b7:empty b8:empty
+4 H?B~vr~ FAIL b0:144/576 b1:144/576 b2:144/576 b3:144/576 b4:144/576 b5:empty b6:empty b7:empty b8:empty
+5 H?B~vzy FAIL b0:144/576 b1:144/576 b2:144/576 b3:144/576 b4:144/576 b5:empty b6:empty b7:empty b8:empty
+6 H?B~vz} FAIL b0:144/576 b1:144/576 b2:144/576 b3:144/576 b4:144/576 b5:empty b6:empty b7:empty b8:empty
+7 H?B~vz| FAIL b0:144/576 b1:144/576 b2:144/576 b3:144/576 b4:144/576 b5:empty b6:empty b7:empty b8:empty
+8 H?B~vz~ FAIL b0:144/576 b1:144/576 b2:144/576 b3:144/576 b4:144/576 b5:empty b6:empty b7:empty b8:empty
+9 H?B~v~} FAIL b0:144/576 b1:144/576 b2:144/576 b3:144/576 b4:144/576 b5:empty b6:empty b7:empty b8:empty
+10 H?B~v~~ FAIL b0:144/576 b1:144/576 b2:144/576 b3:144/576 b4:144/576 b5:empty b6:empty b7:empty b8:empty
+11 H?B~~~~ FAIL b0:144/576 b1:144/576 b2:144/576 b3:144/576 b4:144/576 b5:empty b6:empty b7:empty b8:empty
+12969 HQhTQj~ FAIL b0:24/144 b1:24/144 b2:24/144 b3:24/144 b4:24/144 b5:24/144 b6:24/144 b7:24/144 b8:empty

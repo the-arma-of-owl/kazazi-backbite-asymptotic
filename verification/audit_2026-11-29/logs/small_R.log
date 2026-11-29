@@ -1,0 +1,12 @@
+n=1 d>=1: >E geng: impossible mine,maxe,mindeg,maxdeg values
+>E Usage: geng [-cCmtfkbd#D#] [-kTSPF] [-uygsnh] [-lvq] 
+              [-x#X#] n [mine[:maxe]] [res/mod] [file]
+   Use geng -help to see more detailed instructions.
+SUMMARY mode=R graphs=0 bad=0 empty/noHP=0 totpaths=0
+n=2 d>=1: SUMMARY mode=R graphs=1 bad=0 empty/noHP=0 totpaths=1
+n=3 d>=2: SUMMARY mode=R graphs=1 bad=0 empty/noHP=0 totpaths=3
+n=4 d>=2: SUMMARY mode=R graphs=3 bad=0 empty/noHP=0 totpaths=22
+n=5 d>=3: SUMMARY mode=R graphs=3 bad=0 empty/noHP=0 totpaths=120
+n=6 d>=3: SUMMARY mode=R graphs=19 bad=0 empty/noHP=0 totpaths=1857
+n=7 d>=4: SUMMARY mode=R graphs=29 bad=0 empty/noHP=0 totpaths=19372
+n=8 d>=4: SUMMARY mode=R graphs=424 bad=0 empty/noHP=0 totpaths=818130

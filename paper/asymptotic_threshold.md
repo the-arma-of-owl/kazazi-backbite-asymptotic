@@ -1,6 +1,6 @@
 # Backbite reconfiguration of Hamiltonian paths: the minimum-degree threshold is asymptotically $n/2$
 
-*Efe Çam — with AI assistance (see "How this was produced" at the end). Version 1.1, 26 November 2026 (v1 plus the referees' minor fixes; see `CHANGELOG.md`).*
+*Efe Çam — with AI assistance (see "How this was produced" at the end). Version 1.2, 29 November 2026 (v1.1 plus precision fixes from an independent audit; see `CHANGELOG.md`).*
 
 ## Abstract
 
@@ -189,7 +189,7 @@ Fix $0<\alpha\le 1/32$.
 
 We show that a uniformly random such tuple is good with probability at least $1/2$.
 
-- *First condition.* Condition on the vertex $x$ in a fixed position. The other $k-1$ entries form a uniform sample from $V\setminus\{x\}$, in which a proportion of at least $1/2+16\alpha$ are neighbours of $x$. So $\mathbb E\,d_Q(x)\ge(1/2+16\alpha)(k-1)\ge(1/2+12\alpha)k+3\alpha k$ for $k\ge 1/\alpha$. Hoeffding bounds the failure probability by $e^{-18\alpha^2k}$. Taking a union bound over the $k$ positions gives less than $1/4$.
+- *First condition.* Condition on the vertex $x$ in a fixed position. The other $k-1$ entries form a uniform sample from $V\smallsetminus\{x\}$, in which a proportion of at least $1/2+16\alpha$ are neighbours of $x$. So $\mathbb E\,d_Q(x)\ge(1/2+16\alpha)(k-1)\ge(1/2+12\alpha)k+3\alpha k$ for $k\ge 1/\alpha$. Hoeffding bounds the failure probability by $e^{-18\alpha^2k}$. Taking a union bound over the $k$ positions gives less than $1/4$.
 - *Second condition.* For each fixed $x$, $\mathbb E\,d_Q(x)=d(x)k/n\ge(1/2+16\alpha)k$, so $\Pr[d_Q(x)<(1/2+12\alpha)k]\le e^{-32\alpha^2k}$. By Markov's inequality the probability of more than $\alpha^2n$ such $x$ is at most $e^{-32\alpha^2k}/\alpha^2<1/4$.
 
 Hence, for large $n$, at least $n^k/4$ ordered tuples are good.
@@ -222,7 +222,7 @@ Let $S$ be given by Lemma 4, and let $n$ be large enough that $s\le\alpha n/2$.
 Put:
 
 - $B=\{x\notin S: d_S(x)<(1/2+8\alpha)s\}$, so $|B|\le\alpha n/2$;
-- $U=V\setminus(S\cup B)$, with $M=|U|$.
+- $U=V\smallsetminus(S\cup B)$, with $M=|U|$.
 
 For every $x\in V$ we then have $d_U(x)\ge(1/2+16\alpha)n-s-|B|\ge(1/2+14\alpha)n\ge(1/2+14\alpha)M$.
 
@@ -231,7 +231,7 @@ $$d_{S\cup U_j}(x)\ \ge\ \frac{s+j}2+2\qquad\text{for every }x\in S\cup U_{j+1}.
 
 - **$j=0$.** This holds because $d_S(x)\ge(1/2+8\alpha)s\ge s/2+2$ for $x\in S\cup U$ (as $8\alpha s\ge 6$).
 - **$x\in S$, $j\ge1$.** $d_{U_j}(x)$ is a sample count with mean at least $(1/2+14\alpha)j$.
-- **$x=u_r$, $r\le j+1$, $j\ge1$.** Conditioned on this, $U_j\setminus\{x\}$ is a uniform sample of size $j-1$ or $j$ from $U\setminus\{x\}$, a population with neighbour proportion at least $1/2+14\alpha$. So the mean is at least $(1/2+14\alpha)j-1$. If the sample is empty, the count is deterministic and the bound below holds directly.
+- **$x=u_r$, $r\le j+1$, $j\ge1$.** Conditioned on this, $U_j\smallsetminus\{x\}$ is a uniform sample of size $j-1$ or $j$ from $U\smallsetminus\{x\}$, a population with neighbour proportion at least $1/2+14\alpha$. So the mean is at least $(1/2+14\alpha)j-1$. If the sample is empty, the count is deterministic and the bound below holds directly.
 - **The tail bound.** In all cases the mean of $d_{S\cup U_j}(x)$ exceeds the right side of (1) by at least $8\alpha s+14\alpha j-3\ge 4\alpha(s+j)$. Hoeffding bounds the failure probability by $\exp(-32\alpha^2(s+j)^2/j)\le e^{-32\alpha^2(s+j)}$.
 - **Union bound.** Summing over the $s+j+1$ choices of vertex or position and over $j\ge 1$, the total failure probability is less than $1$ by the choice of $s^*$.
 
@@ -239,12 +239,12 @@ Fix such an order.
 
 **Adding $U$.** Let $H_j=G[S\cup U_j]$. We know $R(H_0)$ is connected. By (1), $\delta(H_j)\ge|H_j|/2+2$ and $u_{j+1}$ has at least $|H_j|/2+2$ neighbours in $H_j$. So Lemma 3 gives, inductively, that $R(G[S\cup U])$ is connected.
 
-**Adding $B$.** Add the vertices of $B$ one at a time. If $A$ is the current vertex set, $|V\setminus A|\le\alpha n/2$. Every vertex has at least $(1/2+16\alpha)n-\alpha n\ge|A|/2+2$ neighbours in $A$ for large $n$, so Lemma 3 applies at each step. Hence $R(G)$ is connected. $\square$
+**Adding $B$.** Add the vertices of $B$ one at a time. If $A$ is the current vertex set, $|V\smallsetminus A|\le\alpha n/2$. Every vertex has at least $(1/2+16\alpha)n-\alpha n\ge|A|/2+2$ neighbours in $A$ for large $n$, so Lemma 3 applies at each step. Hence $R(G)$ is connected. $\square$
 
 **Remarks.**
 
 1. Since $s^*$, $k$, $t$ and $L$ depend only on $\alpha$, the bound $n_0(\gamma)$ is a (very large) function of $\gamma$ alone. Through Erdős's theorem it is doubly exponential: $n_0(\gamma)=\exp\exp\big(O(\gamma^{-2}\log^2(1/\gamma))\big)$.
-2. The method cannot reach the exact threshold. Lemma 3 needs every intermediate induced subgraph to have minimum degree above half its order. This fails for bipartite graphs such as $K_{n/2,n/2}$, and for graphs close to them, since induced subgraphs of a bipartite graph are bipartite. For the related switch chain on Hamiltonian cycles, irreducibility is known for $\delta\ge n/2+7$ [KPS].
+2. The method cannot reach the exact threshold. Lemma 3 needs every intermediate induced subgraph to have minimum degree above half its order. This fails for bipartite graphs such as $K_{n/2,n/2}$, and for graphs close to them, since induced subgraphs of a bipartite graph are bipartite. For the related switch chain on Hamiltonian cycles, irreducibility with switches of size at most 10 is known for $\delta\ge n/2+7$ [KPS].
 
 ## 6. Computational results
 
@@ -258,7 +258,7 @@ All code is in `code/` and all raw outputs are in `data/`. Graphs were generated
    | $n=11$, $\delta\ge6$ | 868,311 | 868,030 | 281 | all connected |
    | $n=12$, $\delta\ge6$ | 495,369,040 | all contain a spanning $P_{12}^2$, ladder $P_6\square K_2$, or $d_{13}$ (see item 6) | 0 | all connected |
 
-   For $n=12$ no graph needed a direct check. Every one contains a spanning $P_{12}^2$ (forcing by [K]), a spanning ladder, or a spanning graph $d_{13}$ with edges $v_iv_{i+1},v_iv_{i+3}$. The ladder and $d_{13}$ were verified to be forcing at $n=12$ by exhaustive search over all $239{,}500{,}800$ orderings (item 6). The containment tests were cross-checked against brute force on 400 random graphs (`code/check_skeleton_containment.py`). Together with earlier checks for $n\le 9$, the conjecture holds for all $n\le 12$.
+   For $n=12$ no graph needed a direct check. Every one contains a spanning $P_{12}^2$ (forcing by [K]), a spanning ladder, or a spanning graph $d_{13}$ with edges $v_iv_{i+1},v_iv_{i+3}$. The ladder and $d_{13}$ were verified to be forcing at $n=12$ by exhaustive search over all $239{,}500{,}800$ orderings (item 6). The containment tests were cross-checked against brute force on 400 random graphs with $n=8$ (`code/check_skeleton_containment.py`). An independent audit (`verification/audit_2026-11-29/`) repeated the containment test with its own code on all $495{,}369{,}040$ graphs: $495{,}145{,}864$ contain a spanning $P_{12}^2$ and the remaining $223{,}176$ contain a spanning ladder, so $d_{13}$ is not needed. Together with earlier checks for $n\le 9$, the conjecture holds for all $n\le 12$.
 
 2. **Far below the threshold.** Every graph with $n=10,\ \delta\ge 4$ (1,249,973 graphs) and every graph with $n=9,\ \delta\ge3$ (84,245 graphs) that has a Hamiltonian path has connected $R(G)$. Every graph satisfying Ore's condition with $n\le 9$ has connected $R(G)$.
 
@@ -267,8 +267,8 @@ All code is in `code/` and all raw outputs are in `data/`. Graphs were generated
 4. **A stronger fixed-endpoint property (new conjecture).** For a vertex $b$, let $R_b(G)$ be the graph on Hamiltonian paths with endpoint $b$, with backbites only at the other end (Pósa rotations). Then:
 
    - For every graph with $n\le10$ and $\delta\ge n/2$ (all 108,376 graphs at $n=10$), $R_b(G)$ is connected for every $b$.
-   - A random sample of 18,031 graphs with $n=11$ and $\delta\ge6$ shows no failure either.
-   - The property fails for some graphs with $\delta=(n-1)/2$ ($n=7$: 9 graphs, $n=9$: 12 graphs).
+   - A deterministic sample of 18,031 graphs with $n=11$ and $\delta\ge6$ (the `geng` res/mod slices $0,5,\dots,35$ of 400) shows no failure either.
+   - The property fails for some graphs with $\delta=(n-1)/2$ ($n=5$: 2 graphs, $n=7$: 9 graphs, $n=9$: 12 graphs).
    - Connectivity of all $R_b(G)$ implies connectivity of $R(G)$ for Hamiltonian $G$. Walk around a Hamiltonian cycle: $C-bb^+$ has endpoints $b$ and $b^+$.
 
    We conjecture that $\delta(G)\ge n/2$ implies $R_b(G)$ connected for every $b$. This would imply Conjecture 7.8.
@@ -312,6 +312,7 @@ This note was produced with AI assistance and then checked.
   - checked the proof line by line;
   - filled in details (e.g. the multiplicity and Euler-trail argument and the probability estimates);
   - wrote this text.
-- **Independent checks.** A separate Claude instance, with no access to the reasoning above, refereed v1 adversarially and re-ran the computations with its own code; see `VERIFICATION.md`. GPT-6.2 Sol refereed v1 independently; see `REVIEW_GPT-6.2-Sol.md`. Both found the proof of Theorem 1 correct. Their minor fixes, and the corrections they found in §6 and the remarks, are incorporated in v1.1 (`CHANGELOG.md`).
+- **Independent checks.** A separate Claude instance, with no access to the reasoning above, refereed v1 adversarially and re-ran the computations with its own code; see `VERIFICATION.md`. GPT-6.2 Sol refereed v1 independently; see `REVIEW_GPT-6.2-Sol.md`. Both found the proof of Theorem 1 correct.
+- **Audit of v1.1 (29 Nov 2026).** A further Claude (Opus) instance re-derived the proof of Theorem 1 step by step and recomputed every figure of §6 with its own code, including the full $n=12$ containment test. It found no mathematical error, only the precision fixes listed for v1.2 in `CHANGELOG.md`; see `verification/audit_2026-11-29/`.Their minor fixes, and the corrections they found in §6 and the remarks, are incorporated in v1.1 (`CHANGELOG.md`).
 
 Errors are possible. Corrections are welcome via GitHub issues.

@@ -1,0 +1,9 @@
+1 F?~v_ FAIL b0:12/36 b1:12/36 b2:12/36 b3:12/36 b4:empty b5:empty b6:empty
+2 F?~vo FAIL b0:12/36 b1:12/36 b2:12/36 b3:12/36 b4:empty b5:empty b6:empty
+3 F?~vw FAIL b0:12/36 b1:12/36 b2:12/36 b3:12/36 b4:empty b5:empty b6:empty
+4 F?~~w FAIL b0:12/36 b1:12/36 b2:12/36 b3:12/36 b4:empty b5:empty b6:empty
+5 FCZvo FAIL b4:8/16
+6 FCZvw FAIL b4:8/16
+7 FCZ~o FAIL b4:8/16
+8 FCZ~w FAIL b4:8/16
+78 FQhVw FAIL b0:6/12 b1:6/12 b2:6/12 b3:6/12 b4:6/12 b5:6/12 b6:empty

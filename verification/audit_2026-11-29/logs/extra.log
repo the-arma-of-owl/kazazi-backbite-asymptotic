@@ -1,0 +1,10 @@
+start 21:42:03
+1249973 data/n10_d4.g6
+SUMMARY total=1249973 first_hit[data/skel/sqpath_10.txt]=961693 none=288280
+SUMMARY mode=R graphs=48047 bad=0 empty/noHP=11 totpaths=343392680
+SUMMARY mode=R graphs=48047 bad=0 empty/noHP=0 totpaths=357201476
+SUMMARY mode=R graphs=48047 bad=0 empty/noHP=0 totpaths=383662855
+SUMMARY mode=R graphs=48046 bad=0 empty/noHP=0 totpaths=372479795
+SUMMARY mode=R graphs=48047 bad=0 empty/noHP=0 totpaths=307758818
+SUMMARY mode=R graphs=48046 bad=0 empty/noHP=1 totpaths=408234191
+EXTRADONE 21:43:59

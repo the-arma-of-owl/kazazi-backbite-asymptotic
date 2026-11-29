@@ -1,0 +1,7 @@
+ore n=3: SUMMARY mode=R graphs=1 bad=0 empty/noHP=0 totpaths=3
+ore n=4: SUMMARY mode=R graphs=3 bad=0 empty/noHP=0 totpaths=22
+ore n=5: SUMMARY mode=R graphs=5 bad=0 empty/noHP=0 totpaths=152
+ore n=6: SUMMARY mode=R graphs=21 bad=0 empty/noHP=0 totpaths=1989
+ore n=7: SUMMARY mode=R graphs=68 bad=0 empty/noHP=0 totpaths=30716
+ore n=8: SUMMARY mode=R graphs=503 bad=0 empty/noHP=0 totpaths=943908
+ore n=9: SUMMARY mode=R graphs=4942 bad=0 empty/noHP=0 totpaths=49309686

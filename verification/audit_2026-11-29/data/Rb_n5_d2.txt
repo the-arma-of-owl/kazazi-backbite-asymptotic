@@ -1,0 +1,3 @@
+1 DFw FAIL b0:2/4 b1:2/4 b2:2/4 b3:empty b4:empty
+2 DF{ FAIL b0:2/4 b1:2/4 b2:2/4 b3:empty b4:empty
+3 DQ{ EMPTYONLY b4:empty

@@ -48,7 +48,7 @@ Sonlu hesapları GPT-6.2 Astra da kendi koduyla ve kısmen farklı yöntemlerle 
 - **Direction.** Efe Çam directed the work.
 - **Proof.** The proof idea and first draft of the proof came from **GPT-6.2 Astra** (OpenAI, via Codex), prompted with the problem and our computational findings.
 - **Computations, checking and write-up.** **Claude** (Anthropic, via Claude Code) wrote and ran all computations, checked the proof line by line, filled in the details and wrote the paper.
-- **Independent verification.** A separate Claude instance with no access to the above reasoning refereed the write-up adversarially; see [`VERIFICATION.md`](VERIFICATION.md). A second review came from GPT-6.2 Sol ([`REVIEW_GPT-6.2-Sol.md`](REVIEW_GPT-6.2-Sol.md)). Both reviews were of v1; their minor fixes are in v1.1 (see [`CHANGELOG.md`](CHANGELOG.md)).
+- **Independent verification.** A separate Claude instance with no access to the above reasoning refereed the write-up adversarially; see [`VERIFICATION.md`](VERIFICATION.md). A second review came from GPT-6.2 Sol ([`REVIEW_GPT-6.2-Sol.md`](REVIEW_GPT-6.2-Sol.md)). Both reviews were of v1; their minor fixes are in v1.1 (see [`CHANGELOG.md`](CHANGELOG.md)). An independent audit of v1.1 re-derived the proof and recomputed every figure; it found no mathematical error, and its precision fixes are in v1.2 ([`verification/audit_2026-11-29/`](verification/audit_2026-11-29/)).
 - **Third check (GPT-6.2 Astra).** Working from this repository at commit `9178b05`, GPT-6.2 Astra re-derived the finite results with its own code and partly different methods:
   - Burnside counts of the graphs;
   - a structural proof that every graph with $n=12$ and $\delta\ge6$ contains one of the three skeletons, via edge-minimal spanning subgraphs;
@@ -96,7 +96,7 @@ Some output labels are in Turkish:
   year         = {2026},
   month        = nov,
   howpublished = {\url{https://github.com/the-arma-of-owl/kazazi-backbite-asymptotic}},
-  note         = {Version 1.1}
+  note         = {Version 1.2}
 }
 ```
 
