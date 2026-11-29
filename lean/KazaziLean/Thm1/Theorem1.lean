@@ -1,5 +1,5 @@
 import KazaziLean.Thm1.Lemma4
-import KazaziLean.Lemma3
+import KazaziLean.Thm1.Extend
 
 /-!
 # §5: proof of Theorem 1
@@ -19,18 +19,6 @@ open Finset
 universe u
 
 variable {V : Type*} [Fintype V] [DecidableEq V]
-
-/-- Iterated Lemma 3 (§5, "Adding U" and "Adding B"). Start from `A₀` with `R(G[A₀])`
-connected and add the vertices of the list `u` one at a time. If at each step `j` the new
-vertex `u[j]` and every vertex of the current set `A_j = A₀ ∪ {u₀,…,u_{j-1}}` have at least
-`|A_j|/2 + 2` neighbours in `A_j`, then `R(G[A₀ ∪ u])` is connected. -/
-theorem extend_chain (G : SimpleGraph V) [DecidableRel G.Adj] (A₀ : Finset V) (u : List V)
-    (hu : u.Nodup) (hdisj : ∀ x ∈ u, x ∉ A₀) (h0 : RConnected (G.induce (A₀ : Set V)))
-    (hstep : ∀ j (hj : j < u.length), ∀ x ∈ insert u[j] (A₀ ∪ (u.take j).toFinset),
-      (A₀ ∪ (u.take j).toFinset).card + 4 ≤
-        2 * ((A₀ ∪ (u.take j).toFinset).filter (G.Adj x)).card) :
-    RConnected (G.induce ((A₀ ∪ u.toFinset : Finset V) : Set V)) := by
-  sorry
 
 /-- §5, "A good order": claim (1).  Paper: "Order `U` uniformly at random as `u₁,…,u_M` and
 let `U_j = {u₁,…,u_j}`. We claim that with positive probability, for all `0 ≤ j < M`,

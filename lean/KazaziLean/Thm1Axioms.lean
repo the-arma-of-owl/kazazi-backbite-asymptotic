@@ -3,6 +3,8 @@ import KazaziLean.Thm1
 /-! `#print axioms` for the Theorem 1 development (work in progress). -/
 
 #print axioms Kazazi.lemma2
+#print axioms Kazazi.forcing_ii
+#print axioms Kazazi.ham_reaches_cycle
 #print axioms Kazazi.erdos_box
 #print axioms Kazazi.box_disjoint
 #print axioms Kazazi.hoeffding_wor
@@ -10,6 +12,8 @@ import KazaziLean.Thm1
 #print axioms Kazazi.rConnected_of_iso
 #print axioms Kazazi.lemma4
 #print axioms Kazazi.extend_chain
+#print axioms Kazazi.extend_one
+#print axioms Kazazi.rConnected_induce_univ
 #print axioms Kazazi.good_order
 #print axioms Kazazi.theorem1
 #print axioms Kazazi.theorem1_fin
