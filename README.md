@@ -10,7 +10,9 @@ A. Kazazi ([arXiv:2610.05068](https://arxiv.org/abs/2610.05068), Oct 2026) prove
 
 > **Theorem.** For every $\gamma>0$ there is $n_0(\gamma)$ such that every graph $G$ on $n\ge n_0(\gamma)$ vertices with $\delta(G)\ge(1/2+\gamma)n$ has connected $R(G)$.
 
-So the minimum-degree threshold is $n/2+o(n)$. This improves the proven ratio from $2/3$ to the conjectured $1/2$, asymptotically. The exact conjecture ($\delta\ge n/2$ for every $n$) remains open.
+So the minimum-degree threshold is $n/2+o(n)$. This improves the proven ratio from $2/3$ to the conjectured $1/2$, asymptotically. When this repository went public, the exact conjecture ($\delta\ge n/2$ for every $n$) was open. A computer-assisted proof of the exact case was posted about 36 hours later by another group; see [*Priority and related work*](#priority-and-related-work).
+
+> **New: the anchored backbite conjecture.** If $\delta(G)\ge n/2$, then for every vertex $b$ the Hamiltonian paths ending at $b$ are connected by backbites at the other end alone (Pósa rotations, with $b$ fixed). It is stronger than Conjecture 7.8 and implies it. It holds for all $n\le 10$ and fails just below $n/2$. It was first stated here, on 26 November 2026. Equivalently, Kazazi's conjecture survives attaching one pendant vertex.
 
 **Key new tool: the vertex-extension lemma.** If $\delta(H)\ge |H|/2+2$ and $R(H)$ is connected, then adding a vertex with at least $|H|/2+2$ neighbours in $H$ keeps $R$ connected. **The whole proof is machine-checked.** Theorem 1 and every lemma it uses are fully proved in Lean 4 with Mathlib ([`lean/`](lean/)), using only the standard axioms. These are Lemmas 1–4, the Erdős box theorem, Hoeffding's inequality for sampling without replacement and Dirac's theorem. Facts A and B and the Hamiltonicity example below are formalized too.
 
@@ -25,21 +27,38 @@ The proof has three further ingredients:
 - Conjecture 7.8 holds for every $n\le 12$, checked exhaustively ($n=12$: all 495,369,040 graphs with $\delta\ge 6$).
 - Every graph with $n=10,\ \delta\ge4$ (1,249,973 graphs) and every graph with $n=9,\ \delta\ge3$ has connected $R(G)$, so the conjecture is far from tight at small $n$.
 - **Hamiltonicity alone is not enough.** A Hamiltonian graph on 10 vertices has disconnected $R(G)$. All of Kazazi's examples are non-Hamiltonian.
-- **New, stronger conjecture (fixed endpoint, Pósa rotations).** For $\delta\ge n/2$ and every vertex $b$, Hamiltonian paths ending at $b$ are connected using moves at the other end only. This was verified for all $n\le 10$, and it fails just below $n/2$. Equivalently, Kazazi's conjecture survives attaching one pendant vertex.
+- **The anchored backbite conjecture** (above) was verified for all $n\le 10$, and it fails just below $n/2$.
 - A Bondy–Chvátal-style closure lemma fails ($n=9$).
-- The exact diameter of $R(P_n^2)$ is computed for $n\le 18$.
+- The exact diameter of $R(P_n^2)$ is computed for $n\le 18$. It agrees with Yonezu's exact formula ([Zenodo, 22 Oct 2026](https://doi.org/10.5281/zenodo.23548698)).
+
+## Priority and related work
+
+Times are GitHub server timestamps (UTC) unless marked as commit dates.
+
+| Date | Event |
+|---|---|
+| 4 Oct 2026 | Kazazi posts [arXiv:2610.05068](https://arxiv.org/abs/2610.05068) with Conjecture 7.8. |
+| 22 Oct 2026 | R. Yonezu posts the exact diameter of $R(P_n^2)$ on Zenodo ([doi:10.5281/zenodo.23548698](https://doi.org/10.5281/zenodo.23548698)). Our §6 item 7 values agree with it. |
+| **26 Nov 2026, 04:23** | **This repository goes public** (commit `6e5e894`). It contains Theorem 1 (the asymptotic Conjecture 7.8), the computations for $n\le 12$, and the anchored backbite conjecture. |
+| 27 Nov 2026, 04:00 | A. Garib posts a proof of the same asymptotic statement, with a partly different method, and the exact case for graphs containing a spanning $K_{\lfloor n/2\rfloor,\lceil n/2\rceil}$ ([`Repla09/solved-conjectures`](https://github.com/Repla09/solved-conjectures/tree/dd680f435556c50fff5f8797b1d3ab5552adb676/results/backbite-dirac), commit `dd680f4`). It does not cite this repository. |
+| 27 Nov 2026, 16:31 (commit date) | Estereg posts a computer-assisted proof of the exact case $\delta\ge n/2$ and of the Ore form ([`Estereg/math-results`](https://github.com/Estereg/math-results/tree/main/kazazi-backbite-conjecture)). The Lean formalization follows on 28 Nov. It credits this repository for the asymptotic theorem and for the anchored ("fixed-end") conjecture. We have not verified it independently. |
+| 29 Nov 2026 | Theorem 1 is fully formalized in Lean here, and an independent audit is added (v1.2). |
+
+As far as we know, this repository contains the first public proof of the asymptotic form of Conjecture 7.8 and the first statement of the anchored backbite conjecture. Neither later work proves the anchored backbite conjecture.
 
 ## Özet (Türkçe)
 
 Kazazi (Ekim 2026) Hamilton yollarının "backbite" hamleleriyle yeniden yapılandırma grafiği $R(G)$ için şu sanıyı ortaya attı: $\delta(G)\ge n/2$ ise $R(G)$ bağlantılıdır. Kendisi bunu yalnızca $\delta\ge(2n-1)/3$ için kanıtlamıştı.
 
-Bu depoda sanının **asimptotik** halini kanıtlıyoruz: her $\gamma>0$ için, yeterince büyük $n$'de $\delta\ge(1/2+\gamma)n$ yeterlidir. Kazazi'nin $\lfloor n/2\rfloor-3$'teki karşı örnekleriyle birlikte bu, eşiğin $n/2+o(n)$ olduğunu gösterir. Tam sanı ($\delta\ge n/2$, her $n$ için) hâlâ açıktır.
+**Öncelik:** Bu depo 26 Kasım 2026'da, 04:23 UTC'de yayımlandı. Sanının asimptotik hâlinin bilinen ilk kamusal kanıtı ve Çapalı Backbite Sanısı'nın ilk ifadesi buradadır.
+
+Bu depoda sanının **asimptotik** halini kanıtlıyoruz: her $\gamma>0$ için, yeterince büyük $n$'de $\delta\ge(1/2+\gamma)n$ yeterlidir. Kazazi'nin $\lfloor n/2\rfloor-3$'teki karşı örnekleriyle birlikte bu, eşiğin $n/2+o(n)$ olduğunu gösterir. Bu depo yayımlandığında tam sanı ($\delta\ge n/2$, her $n$ için) açıktı. Yaklaşık 36 saat sonra başka bir grup bilgisayar destekli bir tam kanıt yayımladı (ayrıntılar: *Priority and related work*).
 
 Ayrıca bilgisayarla şunları gösterdik:
 
 - Sanı $n\le 12$ için doğrudur ($n=12$'de 495 milyon graf tarandı).
 - Hamilton döngüsü olması tek başına yetmez; $n=10$'da bir örnek var.
-- Daha güçlü bir "sabit uçlu" sürüm $n\le 10$'da doğrudur ve $n/2$'nin hemen altında bozulur. Bunu yeni bir sanı olarak öneriyoruz.
+- **Yeni sanımız: Çapalı Backbite Sanısı.** Bu, Kazazi sanısından daha güçlü, sabit uçlu bir sürüm. $n\le 10$'da doğrudur ve $n/2$'nin hemen altında bozulur. İlk kez burada, 26 Kasım 2026'da ortaya atıldı.
 
 Sonlu hesapları GPT-6.2 Astra da kendi koduyla ve kısmen farklı yöntemlerle yeniden doğruladı (`verification/astra/`). Teorem 1'in ispatı, kullandığı bütün lemmalarla birlikte Lean 4'te eksiksiz kanıtlandı ve yalnız standart aksiyomları kullanıyor. Bu lemmalar Lemma 1–4, Erdős kutu teoremi, örneklemede Hoeffding eşitsizliği ve Dirac teoremi. Olgu A, Olgu B ve "Hamilton yetmez" örneği de Lean'de doğrulandı (`lean/`).
 

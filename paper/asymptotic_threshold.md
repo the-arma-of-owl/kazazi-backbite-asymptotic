@@ -13,9 +13,21 @@ We prove the conjecture asymptotically:
 Together with Kazazi's construction, the minimum-degree threshold for connectivity of $R(G)$ is therefore $n/2+o(n)$. The whole proof of Theorem 1 has been formalized in Lean 4 and is checked by the Lean kernel, using only the standard axioms (`lean/` in the repository). The main new tool is a *vertex-extension lemma* (Lemma 3). It says that connectivity of $R$ survives adding one vertex of large degree to a graph of minimum degree a little above half its order. We also report computations:
 
 - Conjecture 7.8 holds for all $n\le 12$.
-- A stronger "fixed-endpoint" (Pósa-rotation) version holds for all $n\le 10$ and fails just below the Dirac threshold.
 - Hamiltonicity alone does not imply connectivity of $R(G)$.
 - A natural Bondy–Chvátal-type closure approach fails.
+
+We also propose a stronger conjecture, in which one endpoint is held fixed:
+
+> **Anchored backbite conjecture.** If $\delta(G)\ge n/2$, then for every vertex $b$ the Hamiltonian paths of $G$ ending at $b$ are connected by backbites at the other end alone (Pósa rotations).
+
+It implies Conjecture 7.8. It holds for all $n\le 10$ and fails just below the Dirac threshold (§6, item 4).
+
+**Priority and later work (note added 29 November 2026).** Version 1.1 of this note became public on 26 November 2026 at 04:23 UTC (GitHub server time; commit `6e5e894`). It contained Theorem 1 and the anchored backbite conjecture. Two later works overlap with it:
+
+- On 27 November 2026 at 04:00 UTC, A. Garib posted a proof of the same asymptotic statement [Ga]. It also proves the exact case for graphs that contain a spanning $K_{\lfloor n/2\rfloor,\lceil n/2\rceil}$.
+- On 27–28 November 2026, Estereg posted a computer-assisted proof of the exact case $\delta\ge n/2$, formalized in Lean 4 [Es]. It credits this note for the asymptotic theorem and for the anchored backbite conjecture. We have not verified [Es] independently.
+
+Neither work proves the anchored backbite conjecture. The diameters in §6, item 7 agree with the exact formula of Yonezu [Y], which predates this note.
 
 ## 1. Definitions and elementary facts
 
@@ -264,14 +276,14 @@ All code is in `code/` and all raw outputs are in `data/`. Graphs were generated
 
 3. **Hamiltonicity is not sufficient.** All disconnected examples in [K] are non-Hamiltonian. Take $C_{10}$ on $0,\dots,9$ together with the edges of the path $0,1,7,8,9,4,3,2,6,5$. This graph is Hamiltonian with $\delta=2$, and $R(G)$ has two components, with 18 and 4 paths. All 20 orderings in item 6 give isomorphic graphs, so up to isomorphism this family contains a single graph. Five labelled copies (graph6) are listed in `data/hamiltonian_disconnected.txt`.
 
-4. **A stronger fixed-endpoint property (new conjecture).** For a vertex $b$, let $R_b(G)$ be the graph on Hamiltonian paths with endpoint $b$, with backbites only at the other end (Pósa rotations). Then:
+4. **A stronger fixed-endpoint property: the anchored backbite conjecture.** For a vertex $b$, let $R_b(G)$ be the graph on Hamiltonian paths with endpoint $b$, with backbites only at the other end (Pósa rotations). Then:
 
    - For every graph with $n\le10$ and $\delta\ge n/2$ (all 108,376 graphs at $n=10$), $R_b(G)$ is connected for every $b$.
    - A deterministic sample of 18,031 graphs with $n=11$ and $\delta\ge6$ (the `geng` res/mod slices $0,5,\dots,35$ of 400) shows no failure either.
    - The property fails for some graphs with $\delta=(n-1)/2$ ($n=5$: 2 graphs, $n=7$: 9 graphs, $n=9$: 12 graphs).
    - Connectivity of all $R_b(G)$ implies connectivity of $R(G)$ for Hamiltonian $G$. Walk around a Hamiltonian cycle: $C-bb^+$ has endpoints $b$ and $b^+$.
 
-   We conjecture that $\delta(G)\ge n/2$ implies $R_b(G)$ connected for every $b$. This would imply Conjecture 7.8.
+   We conjecture that $\delta(G)\ge n/2$ implies $R_b(G)$ connected for every $b$. This is the anchored backbite conjecture of the abstract. It would imply Conjecture 7.8.
 
    *Equivalent form.* Let $G^b$ be $G$ with a new pendant vertex $z$ attached to $b$. Every Hamiltonian path of $G^b$ ends with $b,z$, and no backbite is possible at $z$, so $R(G^b)\cong R_b(G)$. The fixed-endpoint conjecture therefore says that Kazazi's conjecture survives the addition of one pendant vertex. Two pendant vertices can destroy everything: in Kazazi's graphs $H_t$ the graph $R$ has no edges. We checked $R_b(G)\cong R(G^b)$ on 150 random graphs.
 
@@ -291,6 +303,8 @@ All code is in `code/` and all raw outputs are in `data/`. Graphs were generated
 
    $$3,3,5,6,7,8,10,11,12,14,15,16,18,19,21.$$
 
+   These values agree with the exact formula of Yonezu [Y], posted before this note. For $n\ge10$ the diameter is $\max\{2n+2-2\lceil2\sqrt n\rceil,\ 2n+1-2\lceil2\sqrt{n-2}\rceil,\ 2n-2\lceil2\sqrt{n-4}\rceil\}$.
+
 ## References
 
 - [K] A. Kazazi, *Connectivity of the reconfiguration graph of Hamiltonian paths*, arXiv:2610.05068 (2026).
@@ -300,6 +314,9 @@ All code is in `code/` and all raw outputs are in `data/`. Graphs were generated
 - [O] O. Ore, Note on Hamilton circuits, *Amer. Math. Monthly* 67 (1960), 55.
 - [FK] G. Fan, H. A. Kierstead, Hamiltonian square-paths, *J. Combin. Theory Ser. B* 67 (1996), 167–182.
 - [KPS] P. Kleer, V. Patel, F. Stroh, Switch-based Markov chains for sampling Hamiltonian cycles in dense graphs, *Electron. J. Combin.* 27(4) (2020), #P4.29.
+- [Y] R. Yonezu, *Exact Backbite Diameter of Squared Paths*, v0.4, Zenodo, 22 October 2026, doi:10.5281/zenodo.23548698.
+- [Ga] A. Garib, *Backbite connectivity above the Dirac threshold*, GitHub repository `Repla09/solved-conjectures`, folder `results/backbite-dirac`, commit `dd680f4`, 27 November 2026.
+- [Es] Estereg, *Kazazi's Conjecture 7.8: backbite connectivity at minimum degree n/2*, GitHub repository `Estereg/math-results`, folder `kazazi-backbite-conjecture`, 27–28 November 2026.
 
 ## How this was produced
 

@@ -12,6 +12,14 @@ None of these changes affects the mathematics.
 - **Remark 2.** [KPS] proves irreducibility with switches of size at most 10.
 - **§4.** Dirac's theorem, used in Lemma 4, is now named next to the two standard tools.
 - **Abstract, How this was produced.** Added the Lean formalization and the audit.
+- **Priority and later work.** The abstract and the README now give the public timestamps:
+  - this note: 26 Nov 2026, 04:23 UTC;
+  - A. Garib's asymptotic proof: 27 Nov;
+  - Estereg's computer-assisted proof of the exact case: 27–28 Nov.
+
+  New references [Ga] and [Es].
+- **The anchored backbite conjecture.** The fixed-endpoint conjecture of §6.4 now has a name and is stated in the abstract.
+- **§6.7.** Our diameters agree with Yonezu's exact formula (Zenodo, 22 Oct 2026), now cited as [Y].
 
 ## After v1.1 (26 Nov 2026)
 
