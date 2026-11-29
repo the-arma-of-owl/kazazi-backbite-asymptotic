@@ -1,6 +1,6 @@
 import KazaziLean.Thm1.Lemma2
 import KazaziLean.Thm1.Box
-import KazaziLean.Thm1.Hoeffding
+import KazaziLean.Thm1.Lemma4Good
 import KazaziLean.Thm1.Dirac
 import KazaziLean.Thm1.Iso
 

@@ -10,7 +10,9 @@ import KazaziLean.Thm1
 #print axioms Kazazi.hoeffding_wor
 #print axioms Kazazi.dirac
 #print axioms Kazazi.rConnected_of_iso
+#print axioms Kazazi.many_good_tuples
 #print axioms Kazazi.lemma4
+#print axioms Kazazi.exists_sstar
 #print axioms Kazazi.extend_chain
 #print axioms Kazazi.extend_one
 #print axioms Kazazi.rConnected_induce_univ
