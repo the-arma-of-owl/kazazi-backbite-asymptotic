@@ -44,3 +44,11 @@ lake env lean KazaziLean/Axioms.lean   # prints the axioms of every main theorem
   - read the definitions and every main statement and compared them with the paper;
   - checked the files for `sorry`, `axiom`, `native_decide`, `implemented_by` and kernel-skipping options;
   - rebuilt everything from a clean state in this standalone project and confirmed the axioms.
+
+## Theorem 1 (branch `thm1-lean`)
+
+The full proof of Theorem 1 (Lemmas 2 and 4, Erdős's box theorem, Hoeffding without
+replacement, Dirac, §5) is in `KazaziLean/Thm1/`. Build it with
+`lake build KazaziLean.Thm1Axioms`, which prints the axioms of every component (all
+`[propext, Classical.choice, Quot.sound]`). See [`THM1_PLAN.md`](THM1_PLAN.md) for the
+statement-by-statement comparison with the paper.

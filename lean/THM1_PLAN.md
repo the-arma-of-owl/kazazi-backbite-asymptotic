@@ -21,50 +21,62 @@ Mathlib v4.37.0-rc1). This file is the hand-over document between sessions: read
 
 ## 0. Status at a glance
 
-<!-- STATUS-TABLE -->
+**Theorem 1 is fully formalized.** Every component below is proved: no `sorry`, `admit`,
+`axiom`, `native_decide`, `implemented_by` or heartbeat/kernel options in `Thm1/`, and
+`lake build KazaziLean.Thm1Axioms` prints `[propext, Classical.choice, Quot.sound]` for every
+listed theorem, including `theorem1` and `theorem1_fin`. The default target (`lake build`) is
+unchanged and still builds. About 4,200 lines in `Thm1/`.
+
 | Component | Lean name | File | Status |
 |---|---|---|---|
 | `T_k`, blow-up `J`, class sizes | `tk`, `blowup`, `csize` | `Thm1/Blowup.lean` | definitions |
-| **Lemma 2** | `lemma2` | `Thm1/Lemma2.lean` | statement; proof in progress (see §3) |
-| Erdős box theorem | `erdos_box`, `box_disjoint` | `Thm1/Box.lean` | `sorry` (statement final) |
-| Hoeffding w/o replacement | `hoeffding_wor` | `Thm1/Hoeffding.lean` | `sorry` (statement final) |
-| Dirac's theorem | `dirac` | `Thm1/Dirac.lean` | `sorry` (statement final) |
-| Iso-invariance of `RConnected` | `rConnected_of_iso` | `Thm1/Iso.lean` | `sorry` (statement final) |
-| **Lemma 4** | `lemma4` | `Thm1/Lemma4.lean` | `sorry` (statement final) |
-| §5 iterated Lemma 3 | `extend_chain` | `Thm1/Theorem1.lean` | `sorry` |
-| §5 claim (1), good order | `good_order` | `Thm1/Theorem1.lean` | `sorry` |
-| **Theorem 1** | `theorem1`, `theorem1_fin` | `Thm1/Theorem1.lean` | `sorry` (`theorem1_fin` is proved from `theorem1`) |
-| Lemma 1, Lemma 3, Facts A/B | `lemma1`, `lemma3`, `factA`, `factB` | (main branch files) | proved, reused unchanged |
+| Lemma 2 (ii) | `forcing_ii`, `ham_reaches_cycle` | `Thm1/Lemma2Force.lean` | proved |
+| Lemma 2 (i), trail claim | `Trail.trail_claim`, `Trail.sum_edges_count` | `Thm1/Trail.lean` | proved |
+| Lemma 2 (i), realisation, multiplicities | `ceq_twin_rev`, `ceq_of_revRTG`, `ceq_of_map_eq`, `edges_eq` | `Thm1/Lemma2Cycles.lean` | proved |
+| **Lemma 2** | `lemma2`, `forcing_i` | `Thm1/Lemma2.lean` | **proved** |
+| Erdős box theorem | `erdos_box`, `box_disjoint` | `Thm1/Box.lean` | proved (see §1, item 6) |
+| Hoeffding w/o replacement | `hoeffding_wor` | `Thm1/Hoeffding.lean` | proved, paper's constant 2 |
+| Dirac's theorem | `dirac` | `Thm1/Dirac.lean` | proved |
+| Iso-invariance of `RConnected` | `rConnected_of_iso` | `Thm1/Iso.lean` | proved |
+| Good tuples | `IsGoodTuple`, `many_good_tuples` | `Thm1/Lemma4Good.lean` | proved |
+| **Lemma 4** | `lemma4` (+ `exists_tk_relabel`, `typical_count`, `core_of_box`) | `Thm1/Lemma4.lean` | **proved** |
+| §5 iterated Lemma 3 | `extend_chain`, `extend_one`, `rConnected_induce_univ` | `Thm1/Extend.lean` | proved |
+| §5 claim (1), good order | `good_order` | `Thm1/GoodOrder.lean` | proved |
+| §5 choice of `s*` | `exists_sstar` | `Thm1/Theorem1.lean` | proved |
+| **Theorem 1** | `theorem1`, `theorem1_fin` | `Thm1/Theorem1.lean` | **proved** |
+| Lemma 1, Lemma 3, Facts A/B | `lemma1`, `lemma3`, `factA`, `factB` | (main branch files) | reused unchanged |
 
 ---
 
 ## 1. Issues found in the paper's proof
 
-**None so far that affect correctness.** Every step of Lemma 2, Lemma 4 and §5 was re-derived
-by hand while writing the Lean statements (details in §3–§6 below). Points worth recording:
+**No gap or error affecting correctness was found.** Every step of Lemma 2, Lemma 4 and §5 was
+formalized essentially as written. Points worth recording (none needs a change to the paper;
+items 1, 2, 6 could be mentioned as precision remarks):
 
-1. *Lemma 2, Advancing.* The paper says the new class index `m` "exceeds `i`". In fact `m ≥ i+2`
-   (because `m ≠ i+1`: classes are independent, so `zy` would be bad). Harmless.
-2. *Lemma 4 uses Dirac's theorem* ("By Dirac's theorem it has a Hamiltonian cycle") on
-   `F − {b,c}`, which has `k−2` vertices; this needs `k − 2 ≥ 3`, true for large `k`. Dirac is
-   cited as [D] but is not listed with the "two standard tools"; it must be formalized too
-   (Mathlib has no Dirac theorem).
-3. *Hoeffding constant.* All tail bounds are used only in the form "`≤ C·e^{-c α² m}`" with some
-   absolute `c > 0`; the specific constant `2` matters only for the stated choice of `s*`. If the
-   Lean proof of `hoeffding_wor` ends up with a weaker constant (e.g. `u²/(2q)` instead of
-   `2u²/q`), the condition on `s*` in §5 and the choice of `k` in Lemma 4 change accordingly;
-   nothing else changes. (The statement in `Hoeffding.lean` currently has the paper's constant.)
-4. *`RConnected` is `Preconnected`* (as in the main branch): a graph without Hamiltonian paths
-   counts as connected. Under `δ ≥ (1/2+γ)n` Hamiltonian paths exist (Dirac), so this is no
-   weakening of Theorem 1 in substance; `dirac` would also upgrade the conclusion to
-   `(RGraph G).Connected` if wanted.
-5. *Lemma 2, property (i), the "Claim" on Euler trails.* Checked; the labels are not needed —
-   it suffices that the two trails have the same *multiset* of (unordered) class pairs. This is
-   how it is being formalized (§3.3).
+1. *Lemma 2, Advancing.* The paper says the new class index `m` "exceeds `i`". In fact
+   `m ≥ i+2`. Harmless.
+2. *Lemma 4, first condition* needs `α(k−1) ≥ 1`, i.e. `k ≥ 1/α + 1`, where the paper writes
+   `k ≥ 1/α` (the bound `(1/2+16α)(k−1) ≥ (1/2+15α)k` uses `αk ≥ 1/2 + 16α`). Irrelevant since
+   `k` is large.
+3. *Lemma 4 uses Dirac's theorem* on `F − {b,c}` (`k − 2 ≥ 3` vertices); Dirac had to be
+   formalized (not in Mathlib). The Lean proof starts the cycle at `a` and prepends `b, c`
+   instead of deleting a cycle edge — the same `T_k`.
+4. *`RConnected` is `Preconnected`* (as in the main branch). Under `δ ≥ (1/2+γ)n` Hamiltonian
+   paths exist (`dirac`), so this is no weakening in substance.
+5. *Lemma 2 (i), the Euler-trail Claim.* Labels are not needed; "same multiset of unordered class
+   pairs" suffices and is what is formalized.
+6. *Erdős box, disjointness* (a Lean-statement point, not a paper error): "if all tuples have
+   distinct coordinates, the `D_i` are pairwise disjoint" needs the sides to be nonempty
+   (otherwise the box has no transversals). `box_disjoint` therefore has the extra hypothesis
+   `hne : ∀ i, (D i).Nonempty`; in Lemma 4, `L = t + k ≥ 1`.
+7. *§5, a vertex in position `r ≤ j+1`.* The Lean proof conditions on `y ∈ U_{j+1}` and uses the
+   sample `U_{j+1} ∖ {y}` of size exactly `j` with `d_{U_j}(y) ≥ d_{U_{j+1}∖{y}}(y) − 1`, instead
+   of the paper's sample of size `j−1` or `j`. Same constants (`4αs ≥ 3`).
+8. *§5, `hsum`* uses partial sums of the paper's series (implied by the paper's condition).
 
-If a real gap is found later, it goes at the top of this section in **bold**.
-
----
+The paper on `main` is now v1.2 (precision fixes from an audit, no mathematical change); the
+statements here match v1.2 as well (checked: the diff v1.1 → v1.2 touches no statement).
 
 ## 2. Statements and their correspondence with the paper
 
@@ -126,6 +138,7 @@ theorem erdos_box (k L : ℕ) (c : ℝ) (hc : 0 < c) :
           ∀ g : Fin k → α, (∀ i, g i ∈ D i) → g ∈ F
 theorem box_disjoint {k : ℕ} {α : Type u} [DecidableEq α] {F : Finset (Fin k → α)}
     (hinj : ∀ g ∈ F, Function.Injective g) {D : Fin k → Finset α}
+    (hne : ∀ i, (D i).Nonempty)
     (hD : ∀ g : Fin k → α, (∀ i, g i ∈ D i) → g ∈ F) :
     Pairwise fun i j => Disjoint (D i) (D j)
 ```
@@ -137,7 +150,7 @@ theorem box_disjoint {k : ℕ} {α : Type u} [DecidableEq α] {F : Finset (Fin k
   monotonicity/`extremalNumber` comparisons) and `ErdosStoneSimonovits.lean` (graph case), but
   no Kővári–Sós–Turán upper bound and no hypergraph box theorem. It does have the power-mean
   inequality `pow_sum_div_card_le_sum_pow` (`Mathlib/Algebra/Order/Chebyshev.lean`), which is the
-  only analytic input of the planned proof (§5.1).
+  only analytic input of the proof (§5.1).
 
 ### 2.4 Hoeffding (`Thm1/Hoeffding.lean`)
 
@@ -251,7 +264,7 @@ theorem good_order (α : ℝ) (hα : 0 < α) (G : SimpleGraph V) [DecidableRel G
 
 ## 3. Lemma 2: proof plan and status
 
-### 3.1 Property (ii) (`Thm1/Lemma2Force.lean`, planned)
+### 3.1 Property (ii) (`Thm1/Lemma2Force.lean`)
 
 Bad-edge count `badCount J l` = number of consecutive pairs of `l` not adjacent in `J`.
 Key identity: for `2 ≤ j < |l|` with `J.Adj l[0] l[j]`,
@@ -269,7 +282,7 @@ transitive because `BBStep` commutes with reversal (front ↔ back).
 * Strong induction on `badCount` gives (ii). With `badCount = 0` phases A–C give the
   "last sentence of (ii)": every Hamiltonian path of `J` reaches a cyclic one in `R(J)`.
 
-### 3.2 Property (i), realisation of reversals (`Thm1/Lemma2Cycles.lean`, planned)
+### 3.2 Property (i), realisation of reversals (`Thm1/Lemma2Cycles.lean`)
 
 `CEq c c'` = reachability in `R(J)` of two cyclic Hamiltonian paths. Rotation
 (`reachable_rotate`) and Fact B (`factB`) give: reversing the interval strictly between two
@@ -277,7 +290,7 @@ transitive because `BBStep` commutes with reversal (front ↔ back).
 `CEq`. Swap of two twins = the two reversals (paper "Finally, two vertices x,y of the same class
 can be swapped").
 
-### 3.3 Property (i), the trail claim (`Thm1/Trail.lean`, planned)
+### 3.3 Property (i), the trail claim (`Thm1/Trail.lean`)
 
 Generic lists `L : List β` with a class map `g : β → α`; `RevStep`: reverse the part strictly
 between two positions with equal `g`-value. Edge multiset `E(w)` of a word = multiset of
@@ -286,17 +299,17 @@ between two positions with equal `g`-value. Edge multiset `E(w)` of a word = mul
 (cases 1–3 and "recurse on the suffix"), with "same labelled edges" replaced by "same edge
 multiset".
 
-### 3.4 Property (i), multiplicities (`Thm1/Trail.lean` or `Lemma2Cycles.lean`, planned)
+### 3.4 Property (i), multiplicities (`Thm1/Trail.lean` and `Lemma2Cycles.lean`)
 
 Degree identity for closed words of cyclic orderings, and solving the `T_k` incidence system
 (path from leaf `0`, then the triangle), giving `E` equal for all Hamiltonian cycles of `J`.
 
 ### 3.5 Status
-(updated at the end of the session; see §0)
+All proved (see §0).
 
 ---
 
-## 4. Lemma 4: proof plan
+## 4. Lemma 4: proof outline (as implemented)
 
 Probability replaced by counting over `Fin k ↪ V` (tuples of distinct vertices).
 
@@ -316,7 +329,7 @@ Probability replaced by counting over `Fin k ↪ V` (tuples of distinct vertices
 5. **Degrees inside `S`** and **most outside vertices are typical**: averaging over the product
    `S₁ × ⋯ × S_k` (`Fintype.piFinset`), all arithmetic in `ℝ`.
 
-## 5. Tools: proof plans
+## 5. Tools: proof outlines (as implemented)
 
 ### 5.1 `erdos_box`
 Induction on `k` (`Fin.snoc`). Step: `deg(t) = #{x : snoc t x ∈ F}` for `t : Fin k → α`;
@@ -361,5 +374,11 @@ lemma2 ── (ii): badCount, phases A–D            [Lemmas.lean, FactA.lean]
 dirac ── (longest path + crossing; can reuse the counting in FactA.lean)
 ```
 
-## 7. Effort estimate (remaining)
-(updated at the end of the session)
+## 7. Remaining work
+
+Nothing is missing for Theorem 1. Possible follow-ups:
+* update `README.md`/`STATEMENTS.md` on the main branch when this branch is merged (the
+  default target could then import `KazaziLean.Thm1`);
+* an independent review of the new statements (`Thm1Axioms.lean` lists them) against the paper;
+* optional strengthening: conclude `(RGraph G).Connected` using `dirac`;
+* clean up deprecation warnings (`if_pos`, `push_neg`, `Real.exp_nat_mul`, …) — cosmetic.

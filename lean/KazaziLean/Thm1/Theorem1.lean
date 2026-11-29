@@ -1,5 +1,6 @@
 import KazaziLean.Thm1.Lemma4
 import KazaziLean.Thm1.Extend
+import KazaziLean.Thm1.GoodOrder
 
 /-!
 # §5: proof of Theorem 1
@@ -19,23 +20,6 @@ open Finset
 universe u
 
 variable {V : Type*} [Fintype V] [DecidableEq V]
-
-/-- §5, "A good order": claim (1).  Paper: "Order `U` uniformly at random as `u₁,…,u_M` and
-let `U_j = {u₁,…,u_j}`. We claim that with positive probability, for all `0 ≤ j < M`,
-`d_{S∪U_j}(x) ≥ (s+j)/2 + 2` for every `x ∈ S ∪ U_{j+1}`."  Here only the existence of such an
-order is stated (that is all that is used).  Hypotheses: `hS` is `d_S(x) ≥ (1/2+8α)s` on
-`S ∪ U`; `hU` is `d_U(x) ≥ (1/2+14α)M`; `h4`, `hsum` are the choice of `s*` (partial sums of
-the paper's series, which is weaker than the paper's condition). -/
-theorem good_order (α : ℝ) (hα : 0 < α) (G : SimpleGraph V) [DecidableRel G.Adj]
-    (S U : Finset V) (hSU : Disjoint S U) (h4 : 3 ≤ 4 * α * S.card)
-    (hsum : ∀ J : ℕ, ∑ j ∈ Icc 1 J,
-      ((S.card : ℝ) + j + 1) * Real.exp (-32 * α ^ 2 * (S.card + j)) < 1)
-    (hS : ∀ x ∈ S ∪ U, (1 / 2 + 8 * α) * (S.card : ℝ) ≤ (S.filter (G.Adj x)).card)
-    (hU : ∀ x ∈ S ∪ U, (1 / 2 + 14 * α) * (U.card : ℝ) ≤ (U.filter (G.Adj x)).card) :
-    ∃ u : List V, u.Nodup ∧ u.toFinset = U ∧
-      ∀ j < U.card, ∀ x ∈ S ∪ (u.take (j + 1)).toFinset,
-        ((S.card : ℝ) + j) / 2 + 2 ≤ ((S ∪ (u.take j).toFinset).filter (G.Adj x)).card := by
-  sorry
 
 /-- The choice of `s*` (§5): the series `Σ_{j≥1} (s+j+1) e^{-c(s+j)}` has partial sums `< 1`
 for all large `s`. -/
