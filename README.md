@@ -4,6 +4,8 @@
 
 > **New, 30 Nov 2026: Kazazi's conjecture one below the Dirac threshold.** For odd $n$, every graph with $\delta\ge(n-1)/2$ has connected $R(G)$. This is a computer-assisted proof in [`kd/`](kd/): 4486 certified finite cases, two independent checkers, and an independent audit that passed (`kd/audit/AUDIT.md`). Together with Estereg's theorem for $\delta\ge n/2$, minimum degree $\lfloor n/2\rfloor$ suffices for every $n$. Kazazi's examples have $\delta=\lfloor n/2\rfloor-3$. Paper §8.
 
+> **Also new (paper §9): switch chains on Hamiltonian cycles.** If $R(G)$ is connected and $G$ satisfies Ore's condition, any two Hamiltonian cycles are joined by switches of size at most 4. With Estereg's theorem this holds for every graph with $\delta\ge n/2$; with our Theorem 1 it holds unconditionally for $\delta\ge(1/2+\gamma)n$, $n$ large. Kleer–Patel–Stroh (2020) had size 10 at $\delta\ge n/2+7$ and asked for the smallest size. Since size 2 is known not to suffice, the answer is 3 or 4.
+
 ## Result
 
 A *backbite* on a Hamiltonian path picks an endpoint $u$, adds an edge $uv$ of the graph, and deletes the path edge at $v$ that keeps the result a Hamiltonian path. This is the "rotation" from Pósa's rotation–extension method and the move behind backbite Monte Carlo sampling of polymers. $R(G)$ is the graph whose vertices are the Hamiltonian paths of $G$, two paths being adjacent when one backbite turns one into the other.
@@ -46,6 +48,7 @@ Times are GitHub server timestamps (UTC) unless marked as commit dates.
 | 27 Nov 2026, 04:00 | A. Garib posts a proof of the same asymptotic statement, with a partly different method, and the exact case for graphs containing a spanning $K_{\lfloor n/2\rfloor,\lceil n/2\rceil}$ ([`Repla09/solved-conjectures`](https://github.com/Repla09/solved-conjectures/tree/dd680f435556c50fff5f8797b1d3ab5552adb676/results/backbite-dirac), commit `dd680f4`). It does not cite this repository. |
 | 27 Nov 2026, 16:31 (commit date) | Estereg posts a computer-assisted proof of the exact case $\delta\ge n/2$ and of the Ore form ([`Estereg/math-results`](https://github.com/Estereg/math-results/tree/main/kazazi-backbite-conjecture)). The Lean formalization follows on 28 Nov. It credits this repository for the asymptotic theorem and for the anchored ("fixed-end") conjecture. We have not verified it independently. |
 | 29 Nov 2026 | Theorem 1 is fully formalized in Lean here, and an independent audit is added (v1.2). |
+| **30 Nov 2026, later still** | **Switches of size 4 suffice for Hamiltonian cycles in Dirac/Ore graphs (paper §9, v1.5).** This answers the question of Kleer–Patel–Stroh up to $k\in\{3,4\}$, granting Estereg's theorem. |
 | **30 Nov 2026, later** | **Theorem KD (paper §8, v1.4, [`kd/`](kd/)):** Conjecture 7.8 holds at $\delta\ge(n-1)/2$ for odd $n$, by a computer-assisted proof. This case is listed as open by Estereg, whose method stops at degree sum $n$. |
 | **30 Nov 2026** | **Partial results on the anchored backbite conjecture (paper §7, v1.3).** It is checked exhaustively for $n\le12$. The odd step FE(2h) ⇒ FE(2h+1) is proved via a characterization of the pairs without a Hamiltonian path in graphs with $\delta\ge n/2$, which gives $n=13$. FE implies Conjecture 7.8 at $\delta\ge(n-1)/2$, so Kazazi's conjecture holds for $n=11$, $\delta\ge5$. |
 
@@ -122,7 +125,7 @@ Some output labels are in Turkish:
   year         = {2026},
   month        = nov,
   howpublished = {\url{https://github.com/the-arma-of-owl/kazazi-backbite-asymptotic}},
-  note         = {Version 1.4}
+  note         = {Version 1.5}
 }
 ```
 

@@ -1,6 +1,6 @@
 # Backbite reconfiguration of Hamiltonian paths: the minimum-degree threshold is asymptotically $n/2$
 
-*Efe Çam — with AI assistance (see "How this was produced" at the end). Version 1.4, 30 November 2026. v1.2 added precision fixes from an independent audit and a complete Lean formalization. v1.3 added §7, partial results on the anchored backbite conjecture. v1.4 adds §8, Conjecture 7.8 at $\delta\ge(n-1)/2$ for odd $n$ (computer-assisted); see `CHANGELOG.md`.*
+*Efe Çam — with AI assistance (see "How this was produced" at the end). Version 1.4, 30 November 2026. v1.2 added precision fixes from an independent audit and a complete Lean formalization. v1.3 added §7, partial results on the anchored backbite conjecture. v1.4 added §8, Conjecture 7.8 at $\delta\ge(n-1)/2$ for odd $n$ (computer-assisted). v1.5 adds §9, switches of size 4 on Hamiltonian cycles; see `CHANGELOG.md`.*
 
 ## Abstract
 
@@ -23,6 +23,8 @@ We also propose a stronger conjecture, in which one endpoint is held fixed:
 It implies Conjecture 7.8. For odd $n$ it even implies Conjecture 7.8 for graphs with $\delta\ge(n-1)/2$ (Proposition 2). It holds for all $n\le 13$ and fails just below the Dirac threshold. It suffices to prove it for even $n$ (§7).
 
 **One below the Dirac threshold (§8, added 30 November 2026).** For odd $n$, minimum degree $(n-1)/2$ already suffices for Conjecture 7.8. The proof is computer-assisted: 4486 finite cases are certified and checked independently. Together with the theorem of [Es] for $\delta\ge n/2$, minimum degree $\lfloor n/2\rfloor$ suffices for every $n$.
+
+**Switch chains on Hamiltonian cycles (§9, added 30 November 2026).** Connectivity of $R(G)$ under Ore's condition implies that any two Hamiltonian cycles are joined by switches of size at most 4. Kleer, Patel and Stroh had size 10 at $\delta\ge n/2+7$ and asked for the smallest size.
 
 **Priority and later work (note added 29 November 2026).** Version 1.1 of this note became public on 26 November 2026 at 04:23 UTC (GitHub server time; commit `6e5e894`). It contained Theorem 1 and the anchored backbite conjecture. Two later works overlap with it:
 
@@ -452,6 +454,39 @@ The proof is computer-assisted. The full text is in `kd/KD_PROOF.md`, with code 
 
 In the language of §7, Theorem KD settles the universal-anchor case of the even step. What remains for the anchored backbite conjecture is the anchored Key Lemma for edges at the anchor, which needs a cycle lemma for a non-universal anchor.
 
+## 9. A consequence for switch chains on Hamiltonian cycles
+
+*Section added 30 November 2026.*
+
+Following Kleer, Patel and Stroh [KPS], a switch of size $k$ replaces $k$ edges of a Hamiltonian cycle by $k$ other edges of $G$. The set $\mathcal H_G$ of Hamiltonian cycles is *$k$-switch irreducible* if any two Hamiltonian cycles are joined by a sequence of Hamiltonian cycles in which consecutive cycles differ by a switch of size at most $k$. That is, $|E(H)\triangle E(H')|\le 2k$.
+
+[KPS] proved three things:
+
+- $\mathcal H_G$ is 10-switch irreducible if $\delta(G)\ge n/2+7$;
+- for some graphs with $\delta(G)\ge 2n/3-1$, switches of size 2 do not suffice;
+- for each $k\ge4$, some graphs with $\delta(G)\ge(n-3k-4)/2$ are not $k$-switch irreducible.
+
+They asked for the smallest $k$ that works for all graphs with $\delta(G)\ge n/2+c$, $c$ a small constant.
+
+**Proposition 3.** Let $G$ be a graph on $n\ge3$ vertices with $d(u)+d(v)\ge n$ for all non-adjacent $u,v$. If $R(G)$ is connected, then $\mathcal H_G$ is 4-switch irreducible.
+
+*Proof.* For a Hamiltonian path $Q=q_1\cdots q_n$, define a Hamiltonian cycle $\kappa(Q)$:
+
+- If $q_1\sim q_n$, put $\kappa(Q)=Q+q_1q_n$.
+- Otherwise, the sets $\{i:q_1\sim q_{i+1}\}$ and $\{i:q_n\sim q_i\}$ lie in $\{1,\dots,n-1\}$ and have sizes adding up to $d(q_1)+d(q_n)\ge n$, so they intersect. For $i$ in the intersection, put $\kappa(Q)=Q-q_iq_{i+1}+q_1q_{i+1}+q_nq_i$.
+
+In both cases $|E(\kappa(Q))\triangle E(Q)|\le 3$, and $\kappa(C-e)=C$ for every Hamiltonian cycle $C$ and edge $e\in C$.
+
+Let $C$ and $C'$ be Hamiltonian cycles, and pick edges $e\in C$, $e'\in C'$. Since $R(G)$ is connected, there are Hamiltonian paths $C-e=Q_0,Q_1,\dots,Q_T=C'-e'$, consecutive ones differing by one backbite, so $|E(Q_t)\triangle E(Q_{t+1})|=2$. The cycles $\kappa(Q_0)=C,\kappa(Q_1),\dots,\kappa(Q_T)=C'$ then satisfy $|E(\kappa(Q_t))\triangle E(\kappa(Q_{t+1}))|\le 3+2+3=8$. $\square$
+
+**Corollary 4.**
+
+- (i) For every $\gamma>0$ there is $n_0$ such that $\mathcal H_G$ is 4-switch irreducible for every $G$ on $n\ge n_0$ vertices with $\delta(G)\ge(1/2+\gamma)n$. This follows from Theorem 1, which is formalized in Lean.
+- (ii) $\mathcal H_G$ is 4-switch irreducible for every graph with $\delta(G)\ge n/2$, and more generally for every graph satisfying Ore's condition. This follows from the computer-assisted theorem of [Es] that $R(G)$ is connected under these conditions.
+- (iii) For $n\le 12$ and $\delta(G)\ge n/2$, it follows from the computations of §6, item 1.
+
+So, granting [Es], the answer to the question of [KPS] for $c=0$ is $k\in\{3,4\}$: the 2-switch examples of [KPS] rule out $k=2$ for every constant $c$. Compared with [KPS], this lowers the switch size from 10 to 4 and the degree condition from $n/2+7$ to $n/2$. It gives irreducibility only, not the stronger notion used for their mixing-time bounds, and it does not decide whether switches of size 3 suffice.
+
 ## References
 
 - [K] A. Kazazi, *Connectivity of the reconfiguration graph of Hamiltonian paths*, arXiv:2610.05068 (2026).
@@ -460,7 +495,7 @@ In the language of §7, Theorem KD settles the universal-anchor case of the even
 - [D] G. A. Dirac, Some theorems on abstract graphs, *Proc. London Math. Soc.* (3) 2 (1952), 69–81.
 - [O] O. Ore, Note on Hamilton circuits, *Amer. Math. Monthly* 67 (1960), 55.
 - [FK] G. Fan, H. A. Kierstead, Hamiltonian square-paths, *J. Combin. Theory Ser. B* 67 (1996), 167–182.
-- [KPS] P. Kleer, V. Patel, F. Stroh, Switch-based Markov chains for sampling Hamiltonian cycles in dense graphs, *Electron. J. Combin.* 27(4) (2020), #P4.29.
+- [KPS] P. Kleer, V. Patel, F. Stroh, Switch-based Markov chains for sampling Hamiltonian cycles in dense graphs, *Electron. J. Combin.* 27(4) (2020), #P4.29; arXiv:2011.09726.
 - [Y] R. Yonezu, *Exact Backbite Diameter of Squared Paths*, v0.4, Zenodo, 22 October 2026, doi:10.5281/zenodo.23548698.
 - [Ga] A. Garib, *Backbite connectivity above the Dirac threshold*, GitHub repository `Repla09/solved-conjectures`, folder `results/backbite-dirac`, commit `dd680f4`, 27 November 2026.
 - [BC] J. A. Bondy, V. Chvátal, A method in graph theory, *Discrete Math.* 15 (1976), 111–135.
@@ -483,6 +518,7 @@ This note was produced with AI assistance and then checked.
   - wrote this text.
 - **Independent checks.** A separate Claude instance, with no access to the reasoning above, refereed v1 adversarially and re-ran the computations with its own code; see `VERIFICATION.md`. GPT-6.2 Sol refereed v1 independently; see `REVIEW_GPT-6.2-Sol.md`. Both found the proof of Theorem 1 correct.
 - **Audit of v1.1 (29 Nov 2026).** A further Claude (Opus) instance re-derived the proof of Theorem 1 step by step and recomputed every figure of §6 with its own code, including the full $n=12$ containment test. It found no mathematical error, only the precision fixes listed for v1.2 in `CHANGELOG.md`; see `verification/audit_2026-11-29/`.
+- **Section 9 (30 Nov 2026).** The coordinating Claude session derived Proposition 3 after a literature scan by a Claude (Sonnet) agent pointed to the open question of [KPS].
 - **Section 8 (30 Nov 2026).** A Claude (Opus 5.5) agent found the universal-anchor route and wrote the generator, prover, checker and certificates. It re-implemented the framework of [Es] from their text. The coordinating Claude session checked the written parts (`kd/KD_PROOF.md` §2–§5) and re-ran the checker, the coverage check and the world generation. A second agent audited the proof independently and found no flaw (`kd/audit/`).
 - **Section 7 (30 Nov 2026).** Claude (Opus 5.5) agents ran the exhaustive computations and found and proved Lemmas 6–8, Theorem 2 and Theorem 3. The coordinating Claude session checked the proofs line by line.
 - **Lean formalization.** Claude (Opus 5.5) agents formalized Theorem 1 and every lemma it uses in Lean 4 with Mathlib (`lean/`). The Lean kernel checks the whole proof, using only the standard axioms. The coordinating Claude session checked that the Lean statement of Theorem 1 and the underlying definitions match this paper.Their minor fixes, and the corrections they found in §6 and the remarks, are incorporated in v1.1 (`CHANGELOG.md`).

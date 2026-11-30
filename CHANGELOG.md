@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.5 (30 Nov 2026)
+
+- **New §9: switch chains on Hamiltonian cycles.**
+  - Proposition 3: under Ore's condition, connectivity of $R(G)$ implies that the Hamiltonian cycles are 4-switch irreducible. The proof uses one crossing per path, so consecutive cycles differ in at most $3+2+3=8$ edges.
+  - Corollary 4: 4-switch irreducibility unconditionally for $\delta\ge(1/2+\gamma)n$ and $n$ large (Theorem 1), and for all $\delta\ge n/2$ granting Estereg's theorem.
+  - This improves Kleer–Patel–Stroh (size 10, $\delta\ge n/2+7$). By their 2-switch examples, the smallest size is 3 or 4.
+- (The commit `093a7f7` carrying this message contained only a rebuilt PDF, because the edit script failed. The content is in the next commit.)
+
 ## v1.4 (30 Nov 2026)
 
 - **New §8 and [`kd/`](kd/): Theorem KD.** For odd $n$, $\delta\ge(n-1)/2$ implies $R(G)$ connected.
