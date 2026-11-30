@@ -34,7 +34,7 @@ The proof has three further ingredients:
 
 - Conjecture 7.8 holds for every $n\le 12$, checked exhaustively ($n=12$: all 495,369,040 graphs with $\delta\ge 6$).
 - Every graph with $n=10,\ \delta\ge4$ (1,249,973 graphs) and every graph with $n=9,\ \delta\ge3$ has connected $R(G)$, so the conjecture is far from tight at small $n$.
-- **Hamiltonicity alone is not enough.** A Hamiltonian graph on 10 vertices has disconnected $R(G)$. All of Kazazi's examples are non-Hamiltonian.
+- **Hamiltonicity alone is not enough.** A Hamiltonian graph on 10 vertices has disconnected $R(G)$, while all of Kazazi's examples are non-Hamiltonian. Paper §11 strengthens this: there are Hamiltonian graphs with $\delta=\lfloor(n-2)/4\rfloor$ and disconnected $R(G)$, namely a $K_6$ core with four clique ears.
 - **The anchored backbite conjecture** (above) was verified for all $n\le 12$; at $n=12$ that is 5.9 billion graph–anchor pairs. Via the new odd step FE(2h) ⇒ FE(2h+1), it also holds for $n=13$. It fails just below $n/2$.
 - **Kazazi's conjecture below the Dirac threshold, $n=11$.** Every graph on 11 vertices with $\delta\ge5$ has connected $R(G)$ (paper, Proposition 2).
 - A Bondy–Chvátal-style closure lemma fails ($n=9$).
@@ -129,7 +129,7 @@ Some output labels are in Turkish:
   year         = {2026},
   month        = nov,
   howpublished = {\url{https://github.com/the-arma-of-owl/kazazi-backbite-asymptotic}},
-  note         = {Version 1.9}
+  note         = {Version 1.10}
 }
 ```
 

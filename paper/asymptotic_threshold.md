@@ -1,6 +1,6 @@
 # Backbite reconfiguration of Hamiltonian paths: the minimum-degree threshold is asymptotically $n/2$
 
-*Efe Çam — with AI assistance (see "How this was produced" at the end). Version 1.4, 30 November 2026. v1.2 added precision fixes from an independent audit and a complete Lean formalization. v1.3 added §7, partial results on the anchored backbite conjecture. v1.4 added §8, Conjecture 7.8 at $\delta\ge(n-1)/2$ for odd $n$ (computer-assisted). v1.5 added §9, switches of size 4 on Hamiltonian cycles. v1.6 added §10, the anchored conjecture above $2n/3$. v1.7 added §11, exact thresholds for small $n$, and computations for §9. v1.8 added $t(14)$ and the $n=11$ switch data. v1.9 adds Proposition 3$'$, switches of size 3 for $\delta\ge(2n-1)/3$; see `CHANGELOG.md`.*
+*Efe Çam — with AI assistance (see "How this was produced" at the end). Version 1.10, 30 November 2026. v1.2 added precision fixes from an independent audit and a complete Lean formalization. v1.3 added §7, partial results on the anchored backbite conjecture. v1.4 added §8, Conjecture 7.8 at $\delta\ge(n-1)/2$ for odd $n$ (computer-assisted). v1.5 added §9, switches of size 4 on Hamiltonian cycles. v1.6 added §10, the anchored conjecture above $2n/3$. v1.7 added §11, exact thresholds for small $n$, and computations for §9. v1.8 added $t(14)$ and the $n=11$ switch data. v1.9 added Proposition 3$'$, switches of size 3 for $\delta\ge(2n-1)/3$. v1.10 adds Hamiltonian graphs with linear minimum degree and disconnected $R$ (§11); see `CHANGELOG.md`.*
 
 ## Abstract
 
@@ -605,6 +605,15 @@ In general this gives graphs with $\delta=\lfloor(n-1)/3\rfloor$ and disconnecte
 - *Non-1-tough case.* If $c(G-S)=|S|+1$, then every Hamiltonian path avoids $S$ at its ends, uses no $S$–$S$ edge, and crosses each component of $G-S$ in one piece. So $S$ may be made a clique without changing $R(G)$. For $|S|=1$, $R(G)$ is the Cartesian product of two anchored graphs $R_b(X_i)$. The finitely many types were enumerated with `geng`, and all have $R(G)$ connected.
 
 The results are $t(12)=4$ (Kazazi's $\delta=3$ example is sharp at $n=12$), $t(13)=5$, and $t(14)=5$. For $n=14$, Kazazi's $\delta=4$ example is sharp.
+
+**Hamiltonian graphs with linear minimum degree and disconnected $R$.** This strengthens §6, item 3. Take $K_6$ on $\{0,\dots,5\}$ and four disjoint cliques ("ears") $E_{01},E_{02},E_{34},E_{35}$ of sizes $r_1,\dots,r_4\ge1$, where every vertex of $E_{xy}$ is joined to $x$ and $y$.
+
+- The graph is Hamiltonian: take the cycle $0\,E_{01}\,1\,4\,E_{34}\,3\,E_{35}\,5\,2\,E_{02}\,0$.
+- Its minimum degree is $\min r_i+1$.
+- Consider the Hamiltonian paths of the form $[E_{01}]\,1\,2\,[E_{02}]\,0\,3\,[E_{34}]\,4\,5\,[E_{35}]$, where the ears may be in any order and each half may be swapped, e.g. $[E_{02}]\,2\,1\,[E_{01}]\,0$. This family is closed under backbites, because an end in $E_{01}$ has all its neighbours $E_{01}\cup\{0,1\}$ in its own half.
+- It contains no edge-deletion of the Hamiltonian cycle above, so $R$ is disconnected.
+
+With balanced ears this gives Hamiltonian graphs with $\delta=\lfloor(n-2)/4\rfloor$ and disconnected $R(G)$. We checked it by computer for $n=10,\dots,18$ and $n=22$. For $10\le n\le14$ this is the maximum over Hamiltonian graphs.
 
 **Conjecture.** For $n\ge6$, $t(n)=\max(\lfloor n/2\rfloor-2,\ \lfloor(n-1)/3\rfloor+1)$. In particular $t(n)=\lfloor n/2\rfloor-2$ for $n\ge14$: Kazazi's construction would be sharp, and Conjecture 7.8 would hold with $n/2$ replaced by $\lfloor n/2\rfloor-2$.
 

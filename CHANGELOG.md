@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.10 (30 Nov 2026)
+
+- **§11: Hamiltonian graphs with $\delta=\lfloor(n-2)/4\rfloor$ and disconnected $R(G)$.** The construction is a $K_6$ core with four clique ears. It is exact (maximum over Hamiltonian graphs) for $10\le n\le14$.
+- `verification/threshold/REDUCTION.md` is updated with independent sampled checks of the type lists and sparse-class checks of the Hamiltonian bound.
+- The commit `b2a0bad` carrying this message contained only the verification files, because the edit script failed. The text is in the next commit.
+
 ## v1.9 (30 Nov 2026)
 
 - **§9, Proposition 3′.** If $\delta\ge(2n-1)/3$, the Hamiltonian cycles are 3-switch irreducible. The proof is unconditional: Kazazi's theorem plus a common Pósa crossing for consecutive paths. Compare Kleer–Patel–Stroh: 10-switches at $\delta\ge n/2+7$, and 2-switches fail at $\delta=2n/3-1$.
