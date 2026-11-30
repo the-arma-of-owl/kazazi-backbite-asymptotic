@@ -1,0 +1,4 @@
+progress 1500 {'ok': 5, 'FAIL': 0, 'nocert': 0, 'mismatch': 0}
+progress 2000 {'ok': 2505, 'FAIL': 0, 'nocert': 0, 'mismatch': 0}
+progress 2500 {'ok': 5005, 'FAIL': 0, 'nocert': 0, 'mismatch': 0}
+per-world replay {'ok': 7500, 'FAIL': 0, 'nocert': 0, 'mismatch': 0} {'nodes': 12813, 'splits': 5313, 'leaves': 7500, 'moves': 56349, 'rot_steps': 4049, 'bb_steps': 34803}

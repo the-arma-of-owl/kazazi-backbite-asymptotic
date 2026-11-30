@@ -2,7 +2,7 @@
 
 **Paper:** [`paper/asymptotic_threshold.md`](paper/asymptotic_threshold.md) · **Independent verification:** [`VERIFICATION.md`](VERIFICATION.md), [`REVIEW_GPT-6.2-Sol.md`](REVIEW_GPT-6.2-Sol.md), [`verification/astra/`](verification/astra/) · **Lean:** [`lean/`](lean/) · **Code:** [`code/`](code/) · **Data:** [`data/`](data/)
 
-> **New, 30 Nov 2026: Kazazi's conjecture one below the Dirac threshold.** For odd $n$, every graph with $\delta\ge(n-1)/2$ has connected $R(G)$. This is a computer-assisted proof in [`kd/`](kd/): 4486 certified finite cases, an independent checker, and an audit in progress. Together with Estereg's theorem for $\delta\ge n/2$, minimum degree $\lfloor n/2\rfloor$ suffices for every $n$. Kazazi's examples have $\delta=\lfloor n/2\rfloor-3$. Paper §8.
+> **New, 30 Nov 2026: Kazazi's conjecture one below the Dirac threshold.** For odd $n$, every graph with $\delta\ge(n-1)/2$ has connected $R(G)$. This is a computer-assisted proof in [`kd/`](kd/): 4486 certified finite cases, two independent checkers, and an independent audit that passed (`kd/audit/AUDIT.md`). Together with Estereg's theorem for $\delta\ge n/2$, minimum degree $\lfloor n/2\rfloor$ suffices for every $n$. Kazazi's examples have $\delta=\lfloor n/2\rfloor-3$. Paper §8.
 
 ## Result
 

@@ -6,7 +6,7 @@
   - Computer-assisted: edge-deletion induction with a universal anchor; 4486 finite worlds (at most 10 named vertices and 9 segments, $n\le19$); derivations checked by an independent checker (1,040,047 steps).
   - Together with Estereg's $\delta\ge n/2$ theorem, minimum degree $\lfloor n/2\rfloor$ suffices for every $n$.
   - The framework follows Estereg's, re-implemented from their text. The anchored setting, the universal-anchor rotation rule, the worlds and the certificates are new.
-  - Not refereed; an independent audit is in progress.
+  - Not refereed. An independent audit passed: a second agent wrote its own generator, checker and semantic replay (41,688 concrete replays) and found no flaw; see [`kd/audit/`](kd/audit/).
 
 ## v1.3 (30 Nov 2026)
 

@@ -1,0 +1,8 @@
+progress 200 {'ok': 200} {'nodes': 394, 'splits': 194, 'leaves': 200, 'moves': 1811, 'rot_steps': 84, 'bb_steps': 963}
+progress 400 {'ok': 400} {'nodes': 801, 'splits': 401, 'leaves': 400, 'moves': 3553, 'rot_steps': 158, 'bb_steps': 2008}
+progress 600 {'ok': 600} {'nodes': 1225, 'splits': 625, 'leaves': 600, 'moves': 5464, 'rot_steps': 246, 'bb_steps': 3052}
+progress 800 {'ok': 800} {'nodes': 1638, 'splits': 838, 'leaves': 800, 'moves': 7201, 'rot_steps': 311, 'bb_steps': 4167}
+progress 1000 {'ok': 1000} {'nodes': 2026, 'splits': 1026, 'leaves': 1000, 'moves': 8923, 'rot_steps': 393, 'bb_steps': 5154}
+progress 1200 {'ok': 1200} {'nodes': 2426, 'splits': 1226, 'leaves': 1200, 'moves': 10714, 'rot_steps': 463, 'bb_steps': 6229}
+progress 1400 {'ok': 1400} {'nodes': 2820, 'splits': 1420, 'leaves': 1400, 'moves': 12509, 'rot_steps': 548, 'bb_steps': 7200}
+replay outcomes {'ok': 1500} {'nodes': 3015, 'splits': 1515, 'leaves': 1500, 'moves': 13364, 'rot_steps': 587, 'bb_steps': 7694}

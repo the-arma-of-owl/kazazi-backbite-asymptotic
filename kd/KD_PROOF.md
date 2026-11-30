@@ -2,7 +2,7 @@
 
 > Türkçe not: Bu belge KD'nin (tek n için δ ≥ (n−1)/2 ⇒ R(H) bağlı) tam, kendi içinde kapalı ispatıdır.
 > İspat bilgisayar destekli: sonlu sayıda "dünya" için türetme sertifikaları üretildi ve bağımsız bir
-> denetleyiciyle kontrol edildi. Henüz insan hakemli değil; bağımsız denetim (agent D) bekleniyor.
+> denetleyiciyle kontrol edildi. Henüz insan hakemli değil; bağımsız denetim (agent D) GEÇTİ (`audit/AUDIT.md`).
 
 **Status (30 Nov 2026, 02:50): all 4486 worlds certified; `verify_cert.py ... univb nofinite` → VERIFIED
 roots=4486; coverage 4486/4486; regeneration identical. Pending: independent audit (agent D).**
@@ -137,6 +137,13 @@ vertices). Since E(X) Δ E(X') ⊆ {f_1, g_1, g_1', h, p_1p_j, f_2, g_2, g_2'} �
 two exits and by the move, h = p_{j−1}p_j — the only vertex this can add is p_{j−1}. So there are at most
 2+2+2+2+1+1 = **10** named vertices.
 
+*Remark (audit).* For j ≥ 3 the vertex p_{j−1} is always named, by one of three routes. Let h = p_{j−1}p_j.
+- If h ∈ X', then h is a new exit edge, and p_{j−1} is named by H3.
+- If h ∈ X ∖ X', then h lies in the symmetric difference.
+- If h is in neither, then h = f_1, and p_{j−1} is named by H2.
+
+So the named set is purely positional: {p_1, p_{j−1}, p_j, u, v, b} together with the vertices of H2 and H3. This was checked on all 49,192 configurations with n ≤ 14.
+
 **Lemma 4.2 (new junctions are named; PROVED).** Every edge of X or of X' that is not an edge of P has both
 end-vertices named.
 *Proof.* The new edges are: of E_{c1}(P), (p_{c1}, p_m) [c1 ≥ 1] and (p_{c1+1}, p_{m+1}) if c1 < m, resp.
@@ -158,8 +165,8 @@ a run of length 1, by either P-neighbour (both are adjacent to w in X and X', or
 
 **4.4 Worlds.** The world W(𝔠) has as items the named vertices (points) and the maximal unnamed runs
 (segments), numbered in the order of X; it records X and X' as item sequences (each segment with the sign of
-its traversal in X' relative to X), the facts E = all named pairs that are adjacent by H0–H3, H_b or are
-consecutive in X or X', and N = {uv}. The anchor b is the last item of X and of X' (a point).
+its traversal in X' relative to X), the facts E = named pairs that are adjacent by H0–H3, H_b or are
+consecutive in X or X', and N = {uv}. The generator records H0 and H_b facts only among the vertices named by H1–H3, u, v and b, not for a vertex named only through the symmetric difference. Recording fewer facts only weakens the world, so this is harmless. The anchor b is the last item of X and of X' (a point).
 
 **Lemma 4.5 (PROVED).** 𝔠 is a model of W(𝔠) (Definition 5.1). ∎ (Assign each item to itself; X, X' are the
 concatenations by Lemma 4.3; the facts hold in F.)
@@ -204,7 +211,7 @@ one of the ports is the anchor b. An arrangement is *valid* if all its junctions
 **Rule L (leaf step).** Z → Z' with jd(Z,Z') ≤ 1. Sound: by port identification and Lemma 2.3, Z' = Z or Z' is
 one front backbite of Z, in every model.
 
-**Rule R (Rot_b).** Let Z = (Z°, b), Z' = (Z'°, b) be valid, let the pair (exit port of the last item of Z°,
+**Rule R (Rot_b).** Let Z = (Z°, b), Z' = (Z'°, b) be valid, with Z° consisting of at least 3 items; let the pair (exit port of the last item of Z°,
 entry port of the first item of Z°) be known, and let Z'° be a cyclic rotation of Z° or of its reflection
 (reverse order, flip segment signs). Then Z ≈_b Z'.
 *Soundness.* In a model, Z° closed by the known pair is a Hamiltonian cycle C of F − b, Z is C cut at one edge
@@ -321,7 +328,7 @@ New here (this attack, B):
 - The trusted base is: Lemmas 2.1–2.3, 3.2, Proposition 3.5, Theorem 3.6, Lemmas 4.2–4.6 (paper proofs above),
   the soundness of Rules L, R, S and K3 (§5), the generator `gen_worlds.py` + `klu.py` + `klgen.py` +
   `worldgen.py` + `anch.py` + `export_worlds.py` (the list of worlds), and `verify_cert.py` + `coverage_ku.py`.
-- Not refereed by a human; an independent audit (agent D) is pending.
+- Not refereed by a human. An independent audit by a second agent, with its own generator, checker and semantic replay, passed with no flaw found; see `audit/AUDIT.md`.
 - No Lean formalisation (Estereg's Lean development covers their unanchored calculus, not this one).
 
 ## 9. Relation to the fixed-endpoint conjecture FE (context; not needed for KD)

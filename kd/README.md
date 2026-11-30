@@ -1,12 +1,12 @@
 # KD release: Kazazi's backbite conjecture at δ ≥ (n−1)/2 for odd n
 
 Status (30 Nov 2026, 02:50): **all checks pass** — `VERIFIED roots=4486`, coverage 4486/4486, world list
-reproduced with n ≤ 19. Audit pending.
+reproduced with n ≤ 19. **Independent audit: PASS** (`audit/AUDIT.md`).
 
 Claim (computer-assisted, not yet refereed): for every odd m and every graph H on m vertices with
 δ(H) ≥ (m−1)/2, Kazazi's backbite reconfiguration graph R(H) is connected. The written proof is
 `KD_PROOF.md` (also in the parent folder); this folder contains everything needed to re-check the finite part.
-Private, unpublished research (Efe Çam's project, attack B, 30 Nov 2026). Do not distribute.
+Published 30 Nov 2026 in github.com/the-arma-of-owl/kazazi-backbite-asymptotic (paper §8). Author: Efe Çam, with AI assistance.
 
 ## Contents
 - `KD_PROOF.md` — the proof (reduction, calculus, soundness, credits, caveats).
