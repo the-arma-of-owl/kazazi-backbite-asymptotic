@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.9 (30 Nov 2026)
+
+- **§9, Proposition 3′.** If $\delta\ge(2n-1)/3$, the Hamiltonian cycles are 3-switch irreducible. The proof is unconditional: Kazazi's theorem plus a common Pósa crossing for consecutive paths. Compare Kleer–Patel–Stroh: 10-switches at $\delta\ge n/2+7$, and 2-switches fail at $\delta=2n/3-1$.
+
 ## v1.8 (30 Nov 2026)
 
 - **§11.**

@@ -5,7 +5,7 @@ authors:
   - family-names: "Çam"
     given-names: "Efe"
     orcid: "https://orcid.org/0009-0003-2488-1287"
-version: "1.8"
+version: "1.9"
 date-released: "2026-11-26"
 url: "https://github.com/the-arma-of-owl/kazazi-backbite-asymptotic"
 repository-code: "https://github.com/the-arma-of-owl/kazazi-backbite-asymptotic"
@@ -37,7 +37,7 @@ preferred-citation:
   year: 2026
   month: 11
   url: "https://github.com/the-arma-of-owl/kazazi-backbite-asymptotic"
-  notes: "Version 1.8"
+  notes: "Version 1.9"
 references:
   - type: article
     title: "Connectivity of the reconfiguration graph of Hamiltonian paths"
