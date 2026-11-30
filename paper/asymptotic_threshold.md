@@ -1,6 +1,6 @@
 # Backbite reconfiguration of Hamiltonian paths: the minimum-degree threshold is asymptotically $n/2$
 
-*Efe Çam — with AI assistance (see "How this was produced" at the end). Version 1.4, 30 November 2026. v1.2 added precision fixes from an independent audit and a complete Lean formalization. v1.3 added §7, partial results on the anchored backbite conjecture. v1.4 added §8, Conjecture 7.8 at $\delta\ge(n-1)/2$ for odd $n$ (computer-assisted). v1.5 added §9, switches of size 4 on Hamiltonian cycles. v1.6 added §10, the anchored conjecture above $2n/3$. v1.7 added §11, exact thresholds for small $n$, and computations for §9. v1.8 added $t(14)$ and the $n=11$ switch data. v1.9 adds Proposition 3′, switches of size 3 for $\delta\ge(2n-1)/3$; see `CHANGELOG.md`.*
+*Efe Çam — with AI assistance (see "How this was produced" at the end). Version 1.4, 30 November 2026. v1.2 added precision fixes from an independent audit and a complete Lean formalization. v1.3 added §7, partial results on the anchored backbite conjecture. v1.4 added §8, Conjecture 7.8 at $\delta\ge(n-1)/2$ for odd $n$ (computer-assisted). v1.5 added §9, switches of size 4 on Hamiltonian cycles. v1.6 added §10, the anchored conjecture above $2n/3$. v1.7 added §11, exact thresholds for small $n$, and computations for §9. v1.8 added $t(14)$ and the $n=11$ switch data. v1.9 adds Proposition 3$'$, switches of size 3 for $\delta\ge(2n-1)/3$; see `CHANGELOG.md`.*
 
 ## Abstract
 
@@ -491,9 +491,9 @@ Let $C$ and $C'$ be Hamiltonian cycles, and pick edges $e\in C$, $e'\in C'$. Sin
 
 So, granting [Es], the answer to the question of [KPS] for $c=0$ is $k\in\{3,4\}$: the 2-switch examples of [KPS] rule out $k=2$ for every constant $c$. Compared with [KPS], this lowers the switch size from 10 to 4 and the degree condition from $n/2+7$ to $n/2$. It gives irreducibility only, not the stronger notion used for their mixing-time bounds, and it does not decide whether switches of size 3 suffice.
 
-**Proposition 3′ (switches of size 3 above $2n/3$).** If $\delta(G)\ge(2n-1)/3$, then $\mathcal H_G$ is 3-switch irreducible. This needs no computer assistance.
+**Proposition 3$'$ (switches of size 3 above $2n/3$).** If $\delta(G)\ge(2n-1)/3$, then $\mathcal H_G$ is 3-switch irreducible. This needs no computer assistance.
 
-*Proof.* By Kazazi's theorem [K], $R(G)$ is connected. Follow the proof of Proposition 3, but choose the cycles more carefully. Let $Q\to Q'$ be one backbite with common end $b$, say $Q=a\cdots c\,d\cdots b$ and $Q'=c\cdots a\,d\cdots b$, and assume first that neither path is closable ($a,c\not\sim b$). Let $s$ and $s'$ be the successor maps towards $b$ on $Q$ and $Q'$. The sets $N(b)$, $s^{-1}(N(a))$ and $s'^{-1}(N(c))$ lie in $V\setminus\{b\}$, which has $n-1$ elements, and their sizes add up to $d(a)+d(b)+d(c)\ge 3\delta\ge 2n-1$. So they have a common element $x$. Then $x$ gives a Pósa crossing for $Q$ and for $Q'$, and both closures contain the edge $bx$. The closures therefore differ in at most $2+2+2=6$ edges. If $Q$ or $Q'$ is closable, close it by its end edge instead; the bound $1+2+3$ is again at most 6. $\square$
+*Proof.* By Kazazi's theorem [K], $R(G)$ is connected. Follow the proof of Proposition 3, but choose the cycles more carefully. Let $Q\to Q'$ be one backbite with common end $b$, say $Q=a\cdots c\,d\cdots b$ and $Q'=c\cdots a\,d\cdots b$, and assume first that neither path is closable ($a,c\not\sim b$). Let $s$ and $s'$ be the successor maps towards $b$ on $Q$ and $Q'$. The sets $N(b)$, $s^{-1}(N(a))$ and $s'^{-1}(N(c))$ lie in $V\smallsetminus\{b\}$, which has $n-1$ elements, and their sizes add up to $d(a)+d(b)+d(c)\ge 3\delta\ge 2n-1$. So they have a common element $x$. Then $x$ gives a Pósa crossing for $Q$ and for $Q'$, and both closures contain the edge $bx$. The closures therefore differ in at most $2+2+2=6$ edges. If $Q$ or $Q'$ is closable, close it by its end edge instead; the bound $1+2+3$ is again at most 6. $\square$
 
 The 2-switch examples of [KPS] have $\delta=2n/3-1$, just below this range.
 
@@ -642,7 +642,7 @@ This note was produced with AI assistance and then checked.
   - wrote this text.
 - **Independent checks.** A separate Claude instance, with no access to the reasoning above, refereed v1 adversarially and re-ran the computations with its own code; see `VERIFICATION.md`. GPT-6.2 Sol refereed v1 independently; see `REVIEW_GPT-6.2-Sol.md`. Both found the proof of Theorem 1 correct.
 - **Audit of v1.1 (29 Nov 2026).** A further Claude (Opus) instance re-derived the proof of Theorem 1 step by step and recomputed every figure of §6 with its own code, including the full $n=12$ containment test. It found no mathematical error, only the precision fixes listed for v1.2 in `CHANGELOG.md`; see `verification/audit_2026-11-29/`.
-- **Proposition 3′ (30 Nov 2026).** A Claude (Opus 5.5) agent found it; the coordinating session checked it.
+- **Proposition 3$'$ (30 Nov 2026).** A Claude (Opus 5.5) agent found it; the coordinating session checked it.
 - **Section 11 and the computations in §9 (30 Nov 2026).** Claude (Opus 5.5) agents wrote the enumeration and search code and ran it. The reduction for $n=12,13$ is pending independent verification.
 - **Section 10 (30 Nov 2026).** A Claude (Opus 5.5) agent found Lemma 9 (with its closure hypothesis), Theorem 5 and the obstruction in the Remark, and checked Lemma 9 on about 56,000 test cases with its own code. The coordinating Claude session checked the proofs line by line.
 - **Section 9 (30 Nov 2026).** The coordinating Claude session derived Proposition 3 after a literature scan by a Claude (Sonnet) agent pointed to the open question of [KPS].
