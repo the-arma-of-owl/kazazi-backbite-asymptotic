@@ -1,6 +1,6 @@
 # Backbite reconfiguration of Hamiltonian paths: the minimum-degree threshold is asymptotically $n/2$
 
-*Efe Çam — with AI assistance (see "How this was produced" at the end). Version 1.4, 30 November 2026. v1.2 added precision fixes from an independent audit and a complete Lean formalization. v1.3 added §7, partial results on the anchored backbite conjecture. v1.4 added §8, Conjecture 7.8 at $\delta\ge(n-1)/2$ for odd $n$ (computer-assisted). v1.5 added §9, switches of size 4 on Hamiltonian cycles. v1.6 added §10, the anchored conjecture above $2n/3$. v1.7 adds §11, exact thresholds for small $n$, and computations for §9; see `CHANGELOG.md`.*
+*Efe Çam — with AI assistance (see "How this was produced" at the end). Version 1.4, 30 November 2026. v1.2 added precision fixes from an independent audit and a complete Lean formalization. v1.3 added §7, partial results on the anchored backbite conjecture. v1.4 added §8, Conjecture 7.8 at $\delta\ge(n-1)/2$ for odd $n$ (computer-assisted). v1.5 added §9, switches of size 4 on Hamiltonian cycles. v1.6 added §10, the anchored conjecture above $2n/3$. v1.7 added §11, exact thresholds for small $n$, and computations for §9. v1.8 adds $t(14)$ and the $n=11$ switch data; see `CHANGELOG.md`.*
 
 ## Abstract
 
@@ -491,13 +491,13 @@ Let $C$ and $C'$ be Hamiltonian cycles, and pick edges $e\in C$, $e'\in C'$. Sin
 
 So, granting [Es], the answer to the question of [KPS] for $c=0$ is $k\in\{3,4\}$: the 2-switch examples of [KPS] rule out $k=2$ for every constant $c$. Compared with [KPS], this lowers the switch size from 10 to 4 and the degree condition from $n/2+7$ to $n/2$. It gives irreducibility only, not the stronger notion used for their mixing-time bounds, and it does not decide whether switches of size 3 suffice.
 
-**Computations.** For every graph with $\delta\ge n/2$ and $n\le10$, $\mathcal H_G$ is 3-switch irreducible. At $n=10$ this covers all 108,376 graphs.
+**Computations.** For every graph with $\delta\ge n/2$ and $n\le11$, $\mathcal H_G$ is 3-switch irreducible. This covers all 868,311 graphs at $n=11$, with 29,334,595,212 Hamiltonian cycles. At $n=12$ it was also checked for all 6-regular graphs and for all 325,575 graphs with $\delta\ge6$ and 37 edges. A SAT search found no graph with $\delta\ge n/2$ and even $n\le30$ having a Hamiltonian cycle with no 3-switch neighbour.
 
 - *Method.* All Hamiltonian cycles were enumerated, with union–find over all 2- and 3-switch neighbours. For $n\le8$ the result was cross-checked against an independent brute force.
 - *Switches of size 2 already fail at the Dirac threshold.* Examples:
   - the prism $C_3\square K_2$, where $n=6$ and none of its three Hamiltonian cycles has a 2-switch neighbour;
   - $K_{3,4}$ plus a matching on the larger side, $n=7$;
-  - 10, 3 and 90 graphs for $n=8,9,10$.
+  - 10, 3, 90 and 21 graphs for $n=8,9,10,11$.
 
   All of them are 3-switch irreducible.
 
@@ -574,9 +574,9 @@ This graph has $\delta=2n/3-1$. No base inside $N[b]$, and no complete tripartit
 
 Let $t(n)$ be the least $d$ such that every graph on $n$ vertices with $\delta\ge d$ and a Hamiltonian path has $R(G)$ connected. By Theorem KD and [Es], $t(n)\le\lfloor n/2\rfloor$. Kazazi's graphs, which have $\delta=\lfloor n/2\rfloor-3$ and disconnected $R$, give $t(n)\ge\lfloor n/2\rfloor-2$ for $n\ge8$.
 
-| $n$ | 7 | 8 | 9 | 10 | 11 | 12 | 13 |
-|---|---|---|---|---|---|---|---|
-| $t(n)$ | 3 | 3 | 3 | 4 | 4 | 4* | 5* |
+| $n$ | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 |
+|---|---|---|---|---|---|---|---|---|
+| $t(n)$ | 3 | 3 | 3 | 4 | 4 | 4* | 5* | 5* |
 
 **$n\le11$: exhaustive.** We used `geng` and computed $R(G)$ connectivity exactly with our own C code, cross-checked against an independent program for $n\le9$.
 
@@ -593,12 +593,12 @@ Let $t(n)$ be the least $d$ such that every graph on $n$ vertices with $\delta\g
 
 In general this gives graphs with $\delta=\lfloor(n-1)/3\rfloor$ and disconnected $R(G)$.
 
-**$n=12,13$ (marked \*).** These values come from a computer-assisted reduction, and an independent check of it is pending. By Jung's theorem [Ju], a 1-tough graph on $n\ge11$ vertices with $\sigma_2\ge n-4$ is Hamiltonian. So a graph with $\delta\ge(n-4)/2$ and disconnected $R(G)$ is either Hamiltonian or not 1-tough.
+**$n=12,13,14$ (marked \*).** These values come from a computer-assisted reduction. The full write-up is in `verification/threshold/REDUCTION.md`. The coordinating session checked its lemmas and the soundness and completeness of the search line by line. The code has internal cross-checks: the bad orderings of $C_{12}$ agree with an independent program, the branch-and-bound has two implementations, and $R(G)$ is computed by two programs. An independent reimplementation is still pending. By Jung's theorem [Ju], a 1-tough graph on $n\ge11$ vertices with $\sigma_2\ge n-4$ is Hamiltonian. So a graph with $\delta\ge(n-4)/2$ and disconnected $R(G)$ is either Hamiltonian or not 1-tough.
 
-- *Hamiltonian case.* With respect to a Hamiltonian cycle, a component of $R(G)$ that avoids its edge-deletions consists of bad orderings of $C_n$. An exact branch-and-bound over sets of bad orderings shows that Hamiltonian graphs with disconnected $R(G)$ have $\delta\le2$ for $n=10,\dots,13$. There are 3240 and 35,061 bad orderings up to reversal for $n=12$ and $13$. At $n=14$ there is a Hamiltonian example with $\delta=3$.
-- *Non-1-tough case.* These graphs were enumerated by type.
+- *Hamiltonian case.* With respect to a Hamiltonian cycle, a component of $R(G)$ that avoids its edge-deletions consists of bad orderings of $C_n$. An exact branch-and-bound over sets of bad orderings shows that Hamiltonian graphs with disconnected $R(G)$ have $\delta\le2$ for $n=10,\dots,13$. There are 3240 and 35,061 bad orderings up to reversal for $n=12$ and $13$. At $n=14$ the maximum is 3, attained for example by `MxCXwCBKxc_@?B{f_`.
+- *Non-1-tough case.* If $c(G-S)=|S|+1$, then every Hamiltonian path avoids $S$ at its ends, uses no $S$–$S$ edge, and crosses each component of $G-S$ in one piece. So $S$ may be made a clique without changing $R(G)$. For $|S|=1$, $R(G)$ is the Cartesian product of two anchored graphs $R_b(X_i)$. The finitely many types were enumerated with `geng`, and all have $R(G)$ connected.
 
-The results are $t(12)=4$, so Kazazi's $\delta=3$ example is sharp at $n=12$, and $t(13)=5$.
+The results are $t(12)=4$ (Kazazi's $\delta=3$ example is sharp at $n=12$), $t(13)=5$, and $t(14)=5$. For $n=14$, Kazazi's $\delta=4$ example is sharp.
 
 **Conjecture.** For $n\ge6$, $t(n)=\max(\lfloor n/2\rfloor-2,\ \lfloor(n-1)/3\rfloor+1)$. In particular $t(n)=\lfloor n/2\rfloor-2$ for $n\ge14$: Kazazi's construction would be sharp, and Conjecture 7.8 would hold with $n/2$ replaced by $\lfloor n/2\rfloor-2$.
 

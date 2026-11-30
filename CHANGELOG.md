@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.8 (30 Nov 2026)
+
+- **§11.**
+  - Added $t(14)=5$; Kazazi's $\delta=4$ example is sharp at $n=14$.
+  - The reduction behind $t(12),t(13),t(14)$ is written up in `verification/threshold/REDUCTION.md` and was reviewed line by line.
+- **§9.** 3-switch irreducibility now covers all Dirac graphs with $n\le11$ (868,311 graphs, $2.9\cdot10^{10}$ Hamiltonian cycles), plus checks at $n=12$ and a SAT search up to $n=30$.
+
 ## v1.7 (30 Nov 2026)
 
 - **New §11: exact thresholds $t(n)$ for small $n$.**
