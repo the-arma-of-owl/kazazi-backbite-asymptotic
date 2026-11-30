@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.11 (30 Nov 2026)
+
+- **§8, Theorem KD-Ore.** $\sigma_2\ge n-1$ implies that $R(G)$ is connected, for every $n$. It contains Theorem KD and the Ore form of [Es].
+  - Computer-assisted: the same 4486 worlds, Lemma 1 only for distinct non-adjacent pairs, and one pure naming split.
+  - The certificates and code are in [`kd/ore/`](kd/ore/). An independent audit passed.
+- **§9, 2-switch threshold.** The KPS parity example extends to every $n\ge6$ with $\delta=\lceil(2n-1)/3\rceil-1$. Every graph with $\delta\ge\lceil(2n-1)/3\rceil$ and $6\le n\le11$ is 2-switch irreducible. Conjecture: $\gamma=2/3$.
+- **§11.** Added $t(6)=2$ and the conjecture $h(n)=\lfloor(n-2)/4\rfloor$. `REDUCTION.md` is updated.
+
 ## v1.10 (30 Nov 2026)
 
 - **§11: Hamiltonian graphs with $\delta=\lfloor(n-2)/4\rfloor$ and disconnected $R(G)$.** The construction is a $K_6$ core with four clique ears. It is exact (maximum over Hamiltonian graphs) for $10\le n\le14$.

@@ -60,6 +60,11 @@ The B_n were checked as follows:
 - n = 12, 13: cbadrot.c+expandrot.py reproduces cbad.c exactly.
 - n = 13, 14: `code/bcheck.py` confirms three necessary conditions. B_n is closed under the dihedral group, closed under C-adding backbites, and contains no path C−e.
 
+Why these checks certify B_n:
+
+- *Every element of B_n is bad.* B_n is closed under C-adding backbites and contains no C-path, so no C-adding sequence starting in B_n can ever reach a C-path.
+- *Every ordering outside B_n is good.* Such an ordering was reached by the reverse BFS, so the predecessor formulas above give an explicit C-adding sequence from it to a C-path. Those formulas are the only part of the BFS that could be wrong, and they are validated by the exact agreement with the independent `audit/code/force.c` at n = 12 and with the published counts at n = 10 and 11.
+
 **Lemma H1.** If C ⊆ G, the n paths C−e lie in one component K_C of R(G).
 
 *Proof.* In c_0c_1…c_{n−1}, the backbite at c_0 with target c_{n−1} (position n ≥ 3) deletes c_{n−2}c_{n−1}. Iterating this walks the missing edge around C. □
@@ -102,7 +107,7 @@ The B_n were checked as follows:
 
 **Corollary.** Let h(n) be the maximum δ over Hamiltonian G on n vertices with R(G) disconnected. Then h(n) = max over valid non-empty T ⊆ B_n of n−1−Δ(F(T)). For the inequality ≤, relabel G so that one of its Hamiltonian cycles is C.
 
-### 1.1 The exact search (`code/hamT.c`; `code/hamT.py` is a second implementation and agrees for n = 10–12)
+### 1.1 The exact search (`code/hamT.c`; `code/hamT.py` is a second implementation, written separately, and agrees for n = 10–14; see `logs/hamT_py_n13.log` and `logs/hamT_py_n14.log`)
 
 For each d we decide whether some valid T has Δ(F(T)) ≤ lim := n−1−d.
 
@@ -290,7 +295,7 @@ The lower bounds come from these examples, each verified by `rgx -m comp`:
 - **n = 11, δ ≥ 4** (exhaustive, `code/rgc`): all 187,095,840 graphs have connected R. In the same class, all 6,609 non-Hamiltonian graphs are not 1-tough (`code/nonham`, `code/tough.py`). This agrees with Theorem J at n = 11.
 - **n = 11, δ = 3** (exhaustive): 453 disconnected graphs, all with a cut vertex. This agrees with t(11) = 4 and with h(11) = 2.
 - **n = 12, δ ≥ 4 with 24–28 edges** (exhaustive): all 81,961,038 graphs are connected.
-- **n = 12, δ ≥ 5** (a partial exhaustive run: 214 of 2000 geng shards, 868,076,032 graphs): all connected. The full run needs about 15 CPU-hours.
+- **n = 12, δ ≥ 5** (a partial exhaustive run, stopped by request at the wrap-up): 940 of the 2000 geng res/mod shards are complete, covering 3,924,479,357 graphs, and all are connected. The stop point is recorded in `logs/n12d5/STOPPED.txt`. `code/run_n12d5.sh` resumes the run, skipping completed shards; the rest needs roughly 6 to 9 CPU-hours.
 - **Hamiltonian bound h(n), checked on sparse classes** (exhaustive over each class; each disconnected graph found is tested for a Hamiltonian cycle by an independent DP, `code/nonham`):
   - n = 12, δ ≥ 3, 18–22 edges: 6,706,593 graphs. 3,017 are disconnected, all non-Hamiltonian.
   - n = 13, δ ≥ 3, 20–22 edges: 1,750,178 graphs. 3,066 are disconnected, all non-Hamiltonian.
@@ -311,8 +316,21 @@ Every reported disconnection is re-verified by a full decomposition. rgc and rgx
 
 For general n the argument is the same. Lemma 0 holds whenever d ≥ (n−4)/2. What fails is finiteness: B_n grows (|B_15| is out of memory reach), and the type lists grow. The data supports a general conjecture:
 
-- h(n) < ⌊n/2⌋ − 2 for all n. Known values: 2, 2, 2, 2, 3 for n = 10–14, and h(16) ≥ 3 (a cubic example).
+- h(n) < ⌊n/2⌋ − 2 for all n. More precisely, we conjecture h(n) = ⌊(n−2)/4⌋ for n ≥ 10. This is exact for n = 10–14, and the V–V ear family (§1) gives the lower bound for every n.
 - Non-1-tough graphs with δ ≥ ⌊n/2⌋ − 2 have connected R once n ≥ 14.
+
+A probe of the odd case below the Jung bound also found only connected graphs. The family has τ = 1: S = K_s, Z = s−1 singletons complete to S, and H a non-traceable graph on 6 vertices that is covered by two paths, with minimal attachments; it has n = 2s+5 and δ = s = (n−5)/2. Results (`data/tau1_*`, `data/tau1_15/`):
+
+- n = 13: 1,325 graphs, all connected;
+- n = 15: 6,550 graphs, all connected;
+- full attachments, s = 3, 4, 5: 18 graphs each, all connected.
+
+Partial evidence at n = 15, δ ≥ 5 (`data/tough15/`):
+
+- The non-1-tough types with s = 2, 3, 4, namely (5,4,4), (3,3,3,3) and (3,2,2,2,2), were enumerated exhaustively: 20, 1 and 9 graphs, all connected.
+- For the eight types with s ≥ 5, 230 random members were sampled with `typesample.py` (about 30 per type). All are connected.
+
+This is evidence only, not a proof for n = 15: B_15 is out of reach, Theorem J does not cover δ = 5 there, and the s = 1 anchored case with |X| = 10 was not enumerated.
 
 If both hold, then t(n) = n/2 − 2 for every even n ≥ 12; for even n, d = n/2 − 2 = (n−4)/2, so Jung's theorem applies exactly. For odd n, Jung's theorem needs δ ≥ (n−3)/2. So the same argument would give t(n) ≤ ⌊n/2⌋ − 1 for odd n. Deciding between ⌊n/2⌋ − 2 and ⌊n/2⌋ − 1 for odd n ≥ 15 would need, in addition, the 1-tough non-Hamiltonian graphs with σ₂ = n−5.
 
@@ -333,3 +351,29 @@ All paths are relative to `~/matematik/kazazi/attack/E_threshold`.
 - **Exact R(G):** `code/rgx.c` (ranking plus bitmap, full components) and `code/rgc.c` (pruned connectivity, used for the bulk runs).
 - **Bulk runs:** `code/run_n11d4*.sh` and `code/run_n11d3.sh`, with logs in `logs/n11d4`, `logs/n11d3`, `logs/n12d4sparse` and `logs/n12d5`.
 - **Examples:** `data/cut_examples.txt`, `data/kazazi_examples.txt`, `data/ham_disc_examples.txt`.
+
+## 7. Lower-bound constructions, with proofs
+
+**(a) Cut-vertex family: D(n) ≥ ⌊(n−1)/3⌋ for n ≥ 7.** Here D(n) = t(n)−1 is the largest δ of a disconnected example.
+
+*Construction.* Let h ≥ 2 and m ≥ h+1. Take K_{h,h+1} with sides A (h vertices) and B (h+1 vertices), choose b ∈ B, and glue a clique K_m to it at b. Then n = 2h+m and δ = h:
+
+- the vertices of B−b have degree h;
+- the vertices of A have degree h+1;
+- the vertices of K_m − b have degree m−1 ≥ h.
+
+*Proof that R is disconnected.*
+
+1. By Lemma N4, R(G) ≅ R_b(K_{h,h+1}) □ R_b(K_m).
+2. A Hamiltonian path of K_{h,h+1} that ends at b has the form b_0 a_1 b_1 … a_h b. Its free end b_0 ∈ B is adjacent only to A. So every move has a target a_j with j ≥ 2.
+3. Such a move reverses the prefix b_0 a_1 … b_{j−1}. The A-sequence a_1…a_h becomes a_{j−1}…a_1 a_j…a_h, a prefix reversal of length at most h−1.
+4. Hence a_h, the A-vertex next to b, never moves, so R_b(K_{h,h+1}) has at least h ≥ 2 components.
+5. With h = ⌊(n−1)/3⌋ and m = n−2h ≥ h+1, this gives D(n) ≥ ⌊(n−1)/3⌋. □
+
+Comparison with Kazazi's D(n) ≥ ⌊n/2⌋−3: the cut-vertex family is strictly better for 7 ≤ n ≤ 11 and n = 13, ties at n = 12 and 14–17, and is worse for n ≥ 18. For every n with 7 ≤ n ≤ 14 it attains the exact value D(n) = t(n)−1 = 2, 2, 2, 3, 3, 3, 4, 4.
+
+**(b) Kazazi's family A_m(H_t): D(n) ≥ ⌊n/2⌋−3 for n ≥ 8.** The proof is in [K, §7]. More generally, R(A_m(H)) has at least as many components as R(H) for every H. The reason is that the edge set of the H-piece changes only by backbites of H at a free end, and S-moves never change it. So the smallest disconnected H (6 vertices; 7 for odd order) gives exactly Kazazi's bound.
+
+**(c) Hamiltonian V–V ears: h(n) ≥ ⌊(n−2)/4⌋ for n ≥ 10.** See §1.
+
+All examples cited in this file are recertified by `code/rgxb -m comp` in one run (`data/cut_examples.txt`, `data/kazazi_examples.txt`, `data/ham_disc_examples.txt`, `data/ears/vv*.txt`).

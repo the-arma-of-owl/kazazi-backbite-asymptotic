@@ -1,0 +1,1 @@
+replay outcomes {'ok': 1920} {'nodes': 2059, 'splits': 139, 'leaves': 1920, 'finite': 0, 'moves': 3326, 'si_steps': 349, 'ore_graphs': 240, 'ore_graphs_lowdeg': 199}

@@ -1,0 +1,4 @@
+new worlds to replay: 954
+progress 0 {'ok': 3, 'FAIL': 0, 'nocert': 0, 'mismatch': 0}
+progress 500 {'ok': 1503, 'FAIL': 0, 'nocert': 0, 'mismatch': 0}
+per-world replay {'ok': 2862, 'FAIL': 0, 'nocert': 0, 'mismatch': 0} {'nodes': 6442, 'splits': 3577, 'leaves': 2862, 'moves': 38152, 'rot_steps': 2665, 'bb_steps': 15781, 'smalldeg': 2745, 'ore_adj': 2286, 'ore_nonadj': 1291, 'name_nodes': 3}

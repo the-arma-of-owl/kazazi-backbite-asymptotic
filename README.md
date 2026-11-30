@@ -2,6 +2,8 @@
 
 **Paper:** [`paper/asymptotic_threshold.md`](paper/asymptotic_threshold.md) · **Independent verification:** [`VERIFICATION.md`](VERIFICATION.md), [`REVIEW_GPT-6.2-Sol.md`](REVIEW_GPT-6.2-Sol.md), [`verification/astra/`](verification/astra/) · **Lean:** [`lean/`](lean/) · **Code:** [`code/`](code/) · **Data:** [`data/`](data/)
 
+> **Newest: Theorem KD-Ore (paper §8, [`kd/ore/`](kd/ore/)).** If $d(u)+d(v)\ge n-1$ for all non-adjacent $u,v$, then $R(G)$ is connected, for every $n$. This contains Theorem KD and Estereg's Ore theorem. It is computer-assisted (4486 certified worlds), and an independent audit passed.
+>
 > **New, 30 Nov 2026: Kazazi's conjecture one below the Dirac threshold.** For odd $n$, every graph with $\delta\ge(n-1)/2$ has connected $R(G)$. This is a computer-assisted proof in [`kd/`](kd/): 4486 certified finite cases, two independent checkers, and an independent audit that passed (`kd/audit/AUDIT.md`). Together with Estereg's theorem for $\delta\ge n/2$, minimum degree $\lfloor n/2\rfloor$ suffices for every $n$. Kazazi's examples have $\delta=\lfloor n/2\rfloor-3$. Paper §8.
 
 > **Also new (paper §11): exact thresholds.** The least minimum degree forcing $R(G)$ connected is $t(n)=3,3,3,4,4$ for $n=7,\dots,11$ (exhaustive), and $t(12)=4$, $t(13)=5$, $t(14)=5$ (computer-assisted reduction via Jung's theorem, reviewed; independent reimplementation pending). Conjecture: $t(n)=\lfloor n/2\rfloor-2$ for $n\ge14$, so Kazazi's construction would be sharp. Also in §9: switches of size 3 suffice for every Dirac graph with $n\le11$, and for every graph with $\delta\ge(2n-1)/3$. The latter is proved, unconditionally.
@@ -129,7 +131,7 @@ Some output labels are in Turkish:
   year         = {2026},
   month        = nov,
   howpublished = {\url{https://github.com/the-arma-of-owl/kazazi-backbite-asymptotic}},
-  note         = {Version 1.10}
+  note         = {Version 1.11}
 }
 ```
 

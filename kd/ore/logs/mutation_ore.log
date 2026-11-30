@@ -1,0 +1,1 @@
+mutation tests: {'unmutated accepted': '20/20', 'dropped child rejected': '20/20', 'adjacency case removed rejected': '5/5', "c' := c rejected": '20/20', "KD certificate with c = c' rejected in ore mode": '10/10', 'same certificate accepted in KD mode': '10/10', 'Ore certificate rejected by the KD rule': '10/10'}

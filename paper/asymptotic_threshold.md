@@ -1,6 +1,6 @@
 # Backbite reconfiguration of Hamiltonian paths: the minimum-degree threshold is asymptotically $n/2$
 
-*Efe Çam — with AI assistance (see "How this was produced" at the end). Version 1.10, 30 November 2026. v1.2 added precision fixes from an independent audit and a complete Lean formalization. v1.3 added §7, partial results on the anchored backbite conjecture. v1.4 added §8, Conjecture 7.8 at $\delta\ge(n-1)/2$ for odd $n$ (computer-assisted). v1.5 added §9, switches of size 4 on Hamiltonian cycles. v1.6 added §10, the anchored conjecture above $2n/3$. v1.7 added §11, exact thresholds for small $n$, and computations for §9. v1.8 added $t(14)$ and the $n=11$ switch data. v1.9 added Proposition 3$'$, switches of size 3 for $\delta\ge(2n-1)/3$. v1.10 adds Hamiltonian graphs with linear minimum degree and disconnected $R$ (§11); see `CHANGELOG.md`.*
+*Efe Çam — with AI assistance (see "How this was produced" at the end). Version 1.11, 30 November 2026. v1.2 added precision fixes from an independent audit and a complete Lean formalization. v1.3 added §7, partial results on the anchored backbite conjecture. v1.4 added §8, Conjecture 7.8 at $\delta\ge(n-1)/2$ for odd $n$ (computer-assisted). v1.5 added §9, switches of size 4 on Hamiltonian cycles. v1.6 added §10, the anchored conjecture above $2n/3$. v1.7 added §11, exact thresholds for small $n$, and computations for §9. v1.8 added $t(14)$ and the $n=11$ switch data. v1.9 added Proposition 3$'$, switches of size 3 for $\delta\ge(2n-1)/3$. v1.10 added Hamiltonian graphs with linear minimum degree and disconnected $R$ (§11). v1.11 adds Theorem KD-Ore (§8), the 2-switch threshold (§9), and $t(6)$; see `CHANGELOG.md`.*
 
 ## Abstract
 
@@ -456,6 +456,20 @@ The proof is computer-assisted. The full text is in `kd/KD_PROOF.md`, with code 
 
 *Status.* The proof is computer-assisted and not refereed. A second agent carried out an independent audit with its own world generator, its own checker and 41,688 semantic replays on concrete graphs. It found no flaw (`kd/audit/AUDIT.md`). There is no Lean formalization yet. The skeleton (edge-deletion induction, exits, finite worlds, split rule) follows [Es], re-implemented from their text. The anchored setting, the universal-anchor rotation rule, the world list and the certificates are new; see `kd/KD_PROOF.md` §7.
 
+**Theorem KD-Ore.** Let $H$ be a graph on $m$ vertices with $d(u)+d(v)\ge m-1$ for every pair of distinct non-adjacent vertices $u,v$. Then $R(H)$ is connected.
+
+This contains Theorem KD: for odd $m$, $\delta\ge(m-1)/2$ gives $\sigma_2\ge m-1$. It also contains the Ore form of the theorem of [Es], $\sigma_2\ge m$, and so Conjecture 7.8 itself. The new cases include graphs with vertices of small degree, of either parity, since only non-adjacent pairs are constrained.
+
+The proof is that of Theorem KD with three changes:
+
+- $H+b$ satisfies Ore's condition, because adding the universal vertex $b$ adds 2 to every degree sum.
+- Ore's condition is preserved under adding edges, so the edge-deletion induction goes through.
+- The split rule uses Lemma 1 only for distinct non-adjacent pairs; this is the Ore variant of [Es]. One world also needs a pure naming split ("Rule N"), whose soundness is a case distinction on the length of a segment.
+
+All 4486 worlds have certificates under these rules: 5033 splits, 925,634 steps, no finite leaves. They pass the checker, and coverage is complete. The write-up is `kd/ore/ORE_PROOF.md`, and the certificates and code are in `kd/ore/`.
+
+*Sharpness.* $\sigma_2\ge m-3$ does not suffice. For $m=7$ the graphs `FCXf_` and `FCXkw` have $\sigma_2=4$, a Hamiltonian path, and disconnected $R$. The case $\sigma_2=m-2$ is open; every graph with $m\le9$ and $\sigma_2\ge m-2$ that has a Hamiltonian path has connected $R$.
+
 In the language of §7, Theorem KD settles the universal-anchor case of the even step. What remains for the anchored backbite conjecture is the anchored Key Lemma for edges at the anchor, which needs a cycle lemma for a non-universal anchor.
 
 ## 9. A consequence for switch chains on Hamiltonian cycles
@@ -496,6 +510,16 @@ So, granting [Es], the answer to the question of [KPS] for $c=0$ is $k\in\{3,4\}
 *Proof.* By Kazazi's theorem [K], $R(G)$ is connected. Follow the proof of Proposition 3, but choose the cycles more carefully. Let $Q\to Q'$ be one backbite with common end $b$, say $Q=a\cdots c\,d\cdots b$ and $Q'=c\cdots a\,d\cdots b$, and assume first that neither path is closable ($a,c\not\sim b$). Let $s$ and $s'$ be the successor maps towards $b$ on $Q$ and $Q'$. The sets $N(b)$, $s^{-1}(N(a))$ and $s'^{-1}(N(c))$ lie in $V\smallsetminus\{b\}$, which has $n-1$ elements, and their sizes add up to $d(a)+d(b)+d(c)\ge 3\delta\ge 2n-1$. So they have a common element $x$. Then $x$ gives a Pósa crossing for $Q$ and for $Q'$, and both closures contain the edge $bx$. The closures therefore differ in at most $2+2+2=6$ edges. If $Q$ or $Q'$ is closable, close it by its end edge instead; the bound $1+2+3$ is again at most 6. $\square$
 
 The 2-switch examples of [KPS] have $\delta=2n/3-1$, just below this range.
+
+**Switches of size 2.** [KPS] also asked for the smallest $\gamma$ such that 2-switches suffice for $\delta\ge\gamma n+c$. Their Example 3.5 extends to every $n\ge6$.
+
+- *The graphs.* Take cliques $A_1=K_p$ and $A_3=K_r$ and an independent set $A_2$ of size $q$, with all $A_1A_2$ and $A_2A_3$ edges.
+- *The invariant.* Every 4-cycle contains an even number of edges inside $A_1$. So the parity of the number of cycle edges inside $A_1$ is invariant under 2-switches.
+- *Both parities occur.* The sizes $(m,m,m)$, $(m,m+1,m)$ and $(m,m+1,m+1)$ give graphs with $\delta=\lceil(2n-1)/3\rceil-1$ and Hamiltonian cycles of both parities. The prism covers $n=6$.
+
+In the other direction, for $6\le n\le11$ every graph with $\delta\ge\lceil(2n-1)/3\rceil$ is 2-switch irreducible (exhaustive), as are all tested graphs at $n=12$. We conjecture that $\lceil(2n-1)/3\rceil$ is the exact 2-switch threshold, i.e. $\gamma=2/3$.
+
+*A limit of the method of Proposition 3.* Below $2n/3$ the closures of consecutive paths can be at 3-switch distance exactly 3. An example is $K_{3,3,2}$ minus a perfect matching (graph6 `GEhf~w`). So switches of size 3 for all $\delta\ge n/2$ would need a global argument.
 
 **Computations.** For every graph with $\delta\ge n/2$ and $n\le11$, $\mathcal H_G$ is 3-switch irreducible. This covers all 868,311 graphs at $n=11$, with 29,334,595,212 Hamiltonian cycles. At $n=12$ it was also checked for all 6-regular graphs and for all 325,575 graphs with $\delta\ge6$ and 37 edges. A SAT search found no graph with $\delta\ge n/2$ and even $n\le30$ having a Hamiltonian cycle with no 3-switch neighbour.
 
@@ -580,9 +604,9 @@ This graph has $\delta=2n/3-1$. No base inside $N[b]$, and no complete tripartit
 
 Let $t(n)$ be the least $d$ such that every graph on $n$ vertices with $\delta\ge d$ and a Hamiltonian path has $R(G)$ connected. By Theorem KD and [Es], $t(n)\le\lfloor n/2\rfloor$. Kazazi's graphs, which have $\delta=\lfloor n/2\rfloor-3$ and disconnected $R$, give $t(n)\ge\lfloor n/2\rfloor-2$ for $n\ge8$.
 
-| $n$ | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 |
-|---|---|---|---|---|---|---|---|---|
-| $t(n)$ | 3 | 3 | 3 | 4 | 4 | 4* | 5* | 5* |
+| $n$ | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 |
+|---|---|---|---|---|---|---|---|---|---|
+| $t(n)$ | 2 | 3 | 3 | 3 | 4 | 4 | 4* | 5* | 5* |
 
 **$n\le11$: exhaustive.** We used `geng` and computed $R(G)$ connectivity exactly with our own C code, cross-checked against an independent program for $n\le9$.
 
@@ -613,7 +637,7 @@ The results are $t(12)=4$ (Kazazi's $\delta=3$ example is sharp at $n=12$), $t(1
 - Consider the Hamiltonian paths of the form $[E_{01}]\,1\,2\,[E_{02}]\,0\,3\,[E_{34}]\,4\,5\,[E_{35}]$, where the ears may be in any order and each half may be swapped, e.g. $[E_{02}]\,2\,1\,[E_{01}]\,0$. This family is closed under backbites, because an end in $E_{01}$ has all its neighbours $E_{01}\cup\{0,1\}$ in its own half.
 - It contains no edge-deletion of the Hamiltonian cycle above, so $R$ is disconnected.
 
-With balanced ears this gives Hamiltonian graphs with $\delta=\lfloor(n-2)/4\rfloor$ and disconnected $R(G)$. We checked it by computer for $n=10,\dots,18$ and $n=22$. For $10\le n\le14$ this is the maximum over Hamiltonian graphs.
+With balanced ears this gives Hamiltonian graphs with $\delta=\lfloor(n-2)/4\rfloor$ and disconnected $R(G)$. We checked it by computer for $n=10,\dots,18$ and $n=22$. For $10\le n\le14$ this is the maximum over Hamiltonian graphs. We conjecture that $\lfloor(n-2)/4\rfloor$ is the maximum minimum degree of a Hamiltonian graph with disconnected $R(G)$ for every $n\ge10$.
 
 **Conjecture.** For $n\ge6$, $t(n)=\max(\lfloor n/2\rfloor-2,\ \lfloor(n-1)/3\rfloor+1)$. In particular $t(n)=\lfloor n/2\rfloor-2$ for $n\ge14$: Kazazi's construction would be sharp, and Conjecture 7.8 would hold with $n/2$ replaced by $\lfloor n/2\rfloor-2$.
 

@@ -1,0 +1,2 @@
+mode: step_k=1 si=None rotb=True univb=True finite_max=0 ore=True
+VERIFIED roots=4486 {'leaf': 106654, 'finite': 0, 'split': 5033, 'cases': 107210, 'steps': 925634, 'rotb': 91033, 'ore_splits': 5033, 'name': 1}
