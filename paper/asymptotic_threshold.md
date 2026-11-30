@@ -1,6 +1,6 @@
 # Backbite reconfiguration of Hamiltonian paths: the minimum-degree threshold is asymptotically $n/2$
 
-*Efe Çam — with AI assistance (see "How this was produced" at the end). Version 1.4, 30 November 2026. v1.2 added precision fixes from an independent audit and a complete Lean formalization. v1.3 added §7, partial results on the anchored backbite conjecture. v1.4 added §8, Conjecture 7.8 at $\delta\ge(n-1)/2$ for odd $n$ (computer-assisted). v1.5 added §9, switches of size 4 on Hamiltonian cycles. v1.6 adds §10, the anchored conjecture above $2n/3$; see `CHANGELOG.md`.*
+*Efe Çam — with AI assistance (see "How this was produced" at the end). Version 1.4, 30 November 2026. v1.2 added precision fixes from an independent audit and a complete Lean formalization. v1.3 added §7, partial results on the anchored backbite conjecture. v1.4 added §8, Conjecture 7.8 at $\delta\ge(n-1)/2$ for odd $n$ (computer-assisted). v1.5 added §9, switches of size 4 on Hamiltonian cycles. v1.6 added §10, the anchored conjecture above $2n/3$. v1.7 adds §11, exact thresholds for small $n$, and computations for §9; see `CHANGELOG.md`.*
 
 ## Abstract
 
@@ -27,6 +27,8 @@ It implies Conjecture 7.8. For odd $n$ it even implies Conjecture 7.8 for graphs
 **Switch chains on Hamiltonian cycles (§9, added 30 November 2026).** Connectivity of $R(G)$ under Ore's condition implies that any two Hamiltonian cycles are joined by switches of size at most 4. Kleer, Patel and Stroh had size 10 at $\delta\ge n/2+7$ and asked for the smallest size.
 
 **The anchored conjecture above $2n/3$ (§10, added 30 November 2026).** For every $\gamma>0$ and $n$ large, $\delta(G)\ge(2/3+\gamma)n$ implies that $R_b(G)$ is connected for every $b$. This is the anchored analogue of Kazazi's $2n/3$ theorem.
+
+**Exact thresholds for small $n$ (§11, added 30 November 2026).** The least minimum degree that forces connectivity of $R(G)$ is 3, 3, 3, 4, 4 for $n=7,\dots,11$ (exhaustive), and 4 and 5 for $n=12,13$ (computer-assisted reduction). We conjecture that it equals $\lfloor n/2\rfloor-2$ for $n\ge14$, which would make Kazazi's construction sharp.
 
 **Priority and later work (note added 29 November 2026).** Version 1.1 of this note became public on 26 November 2026 at 04:23 UTC (GitHub server time; commit `6e5e894`). It contained Theorem 1 and the anchored backbite conjecture. Two later works overlap with it:
 
@@ -489,6 +491,19 @@ Let $C$ and $C'$ be Hamiltonian cycles, and pick edges $e\in C$, $e'\in C'$. Sin
 
 So, granting [Es], the answer to the question of [KPS] for $c=0$ is $k\in\{3,4\}$: the 2-switch examples of [KPS] rule out $k=2$ for every constant $c$. Compared with [KPS], this lowers the switch size from 10 to 4 and the degree condition from $n/2+7$ to $n/2$. It gives irreducibility only, not the stronger notion used for their mixing-time bounds, and it does not decide whether switches of size 3 suffice.
 
+**Computations.** For every graph with $\delta\ge n/2$ and $n\le10$, $\mathcal H_G$ is 3-switch irreducible. At $n=10$ this covers all 108,376 graphs.
+
+- *Method.* All Hamiltonian cycles were enumerated, with union–find over all 2- and 3-switch neighbours. For $n\le8$ the result was cross-checked against an independent brute force.
+- *Switches of size 2 already fail at the Dirac threshold.* Examples:
+  - the prism $C_3\square K_2$, where $n=6$ and none of its three Hamiltonian cycles has a 2-switch neighbour;
+  - $K_{3,4}$ plus a matching on the larger side, $n=7$;
+  - 10, 3 and 90 graphs for $n=8,9,10$.
+
+  All of them are 3-switch irreducible.
+
+We conjecture that switches of size 3 suffice for every graph with $\delta\ge n/2$. Code and logs are in `verification/switch/`.
+
+
 ## 10. The anchored conjecture above $2n/3$
 
 *Section added 30 November 2026.*
@@ -553,6 +568,42 @@ Theorem 5 is the anchored analogue, for large $n$, of Kazazi's $\lceil(2n-1)/3\r
 
 This graph has $\delta=2n/3-1$. No base inside $N[b]$, and no complete tripartite base containing $b$, can ever admit a vertex of $Y_2$. The reason: along the process, $|X\cap H|\le|Y_1\cap H|$ is maintained, whereas the first vertex of $Y_2$ would need $|X\cap H|\ge|Y_1\cap H|+2$. Nevertheless $R_b$ of these graphs is connected for $m\le4$. Going below $2n/3$ needs a *global* anchored structure. For balanced blow-ups of Dirac graphs, the problem is the anchored analogue of the Euler-tour core of [Ga].
 
+## 11. Exact thresholds for small n
+
+*Section added 30 November 2026.*
+
+Let $t(n)$ be the least $d$ such that every graph on $n$ vertices with $\delta\ge d$ and a Hamiltonian path has $R(G)$ connected. By Theorem KD and [Es], $t(n)\le\lfloor n/2\rfloor$. Kazazi's graphs, which have $\delta=\lfloor n/2\rfloor-3$ and disconnected $R$, give $t(n)\ge\lfloor n/2\rfloor-2$ for $n\ge8$.
+
+| $n$ | 7 | 8 | 9 | 10 | 11 | 12 | 13 |
+|---|---|---|---|---|---|---|---|
+| $t(n)$ | 3 | 3 | 3 | 4 | 4 | 4* | 5* |
+
+**$n\le11$: exhaustive.** We used `geng` and computed $R(G)$ connectivity exactly with our own C code, cross-checked against an independent program for $n\le9$.
+
+- $n=7,8$: the data of §6 and [Es].
+- $n=9$: all 197,867 graphs with $\delta\ge2$. There are 773 disconnected ones, all with $\delta=2$.
+- $n=10$: all 5,203,135 graphs with $\delta\ge3$. There are 21 disconnected ones, all with $\delta=3$ and a cut vertex.
+- $n=11$: all 187,095,840 graphs with $\delta\ge4$ have $R(G)$ connected. Hamiltonian graphs were pruned exactly with the 264 bad orderings of $C_{11}$ (§6, item 6); the others were searched in full.
+
+**Lower bounds.** They come from gluing at a cut vertex.
+
+- $K_{3,4}$ glued at a vertex of the larger side to $K_4$: $n=10$, $\delta=3$, three components.
+- The same with $K_5$: $n=11$, $\delta=3$.
+- $K_{4,5}$ glued to $K_5$: $n=13$, $\delta=4$, graph6 `LsaBzx{@?G_b@F`, four components of 3456 paths each.
+
+In general this gives graphs with $\delta=\lfloor(n-1)/3\rfloor$ and disconnected $R(G)$.
+
+**$n=12,13$ (marked \*).** These values come from a computer-assisted reduction, and an independent check of it is pending. By Jung's theorem [Ju], a 1-tough graph on $n\ge11$ vertices with $\sigma_2\ge n-4$ is Hamiltonian. So a graph with $\delta\ge(n-4)/2$ and disconnected $R(G)$ is either Hamiltonian or not 1-tough.
+
+- *Hamiltonian case.* With respect to a Hamiltonian cycle, a component of $R(G)$ that avoids its edge-deletions consists of bad orderings of $C_n$. An exact branch-and-bound over sets of bad orderings shows that Hamiltonian graphs with disconnected $R(G)$ have $\delta\le2$ for $n=10,\dots,13$. There are 3240 and 35,061 bad orderings up to reversal for $n=12$ and $13$. At $n=14$ there is a Hamiltonian example with $\delta=3$.
+- *Non-1-tough case.* These graphs were enumerated by type.
+
+The results are $t(12)=4$, so Kazazi's $\delta=3$ example is sharp at $n=12$, and $t(13)=5$.
+
+**Conjecture.** For $n\ge6$, $t(n)=\max(\lfloor n/2\rfloor-2,\ \lfloor(n-1)/3\rfloor+1)$. In particular $t(n)=\lfloor n/2\rfloor-2$ for $n\ge14$: Kazazi's construction would be sharp, and Conjecture 7.8 would hold with $n/2$ replaced by $\lfloor n/2\rfloor-2$.
+
+Code and logs are in `verification/threshold/`.
+
 ## References
 
 - [K] A. Kazazi, *Connectivity of the reconfiguration graph of Hamiltonian paths*, arXiv:2610.05068 (2026).
@@ -569,6 +620,7 @@ This graph has $\delta=2n/3-1$. No base inside $N[b]$, and no complete tripartit
 - [BGOS] Y. Büyükçolak, D. Gözüpek, S. Özkan, M. Shalom, A simple extension of Dirac's theorem on Hamiltonicity, arXiv:1606.03687 (2016).
 - [LL] Y. Li, R. Luo, Ore's theorem for rainbow Hamiltonian-connected graphs, arXiv:2512.12143 (2025).
 - [SSK] Y.-K. Shih, H. Su, S.-S. Kao, On the Hamiltonian-connectedness for graphs satisfying Ore's theorem, in: *Advances in Intelligent Systems and Applications*, Vol. 1, Springer (2013), 25–31.
+- [Ju] H. A. Jung, On maximal circuits in finite graphs, *Ann. Discrete Math.* 3 (1978), 129–144. See also D. Bauer, H. Broersma, E. Schmeichel, Toughness in graphs — a survey, *Graphs Combin.* 22 (2006), 1–35.
 - [Es] Estereg, *Kazazi's Conjecture 7.8: backbite connectivity at minimum degree n/2*, GitHub repository `Estereg/math-results`, folder `kazazi-backbite-conjecture`, 27–28 November 2026.
 
 ## How this was produced
@@ -584,6 +636,7 @@ This note was produced with AI assistance and then checked.
   - wrote this text.
 - **Independent checks.** A separate Claude instance, with no access to the reasoning above, refereed v1 adversarially and re-ran the computations with its own code; see `VERIFICATION.md`. GPT-6.2 Sol refereed v1 independently; see `REVIEW_GPT-6.2-Sol.md`. Both found the proof of Theorem 1 correct.
 - **Audit of v1.1 (29 Nov 2026).** A further Claude (Opus) instance re-derived the proof of Theorem 1 step by step and recomputed every figure of §6 with its own code, including the full $n=12$ containment test. It found no mathematical error, only the precision fixes listed for v1.2 in `CHANGELOG.md`; see `verification/audit_2026-11-29/`.
+- **Section 11 and the computations in §9 (30 Nov 2026).** Claude (Opus 5.5) agents wrote the enumeration and search code and ran it. The reduction for $n=12,13$ is pending independent verification.
 - **Section 10 (30 Nov 2026).** A Claude (Opus 5.5) agent found Lemma 9 (with its closure hypothesis), Theorem 5 and the obstruction in the Remark, and checked Lemma 9 on about 56,000 test cases with its own code. The coordinating Claude session checked the proofs line by line.
 - **Section 9 (30 Nov 2026).** The coordinating Claude session derived Proposition 3 after a literature scan by a Claude (Sonnet) agent pointed to the open question of [KPS].
 - **Section 8 (30 Nov 2026).** A Claude (Opus 5.5) agent found the universal-anchor route and wrote the generator, prover, checker and certificates. It re-implemented the framework of [Es] from their text. The coordinating Claude session checked the written parts (`kd/KD_PROOF.md` §2–§5) and re-ran the checker, the coverage check and the world generation. A second agent audited the proof independently and found no flaw (`kd/audit/`).

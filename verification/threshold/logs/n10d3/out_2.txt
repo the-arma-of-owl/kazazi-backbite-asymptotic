@@ -1,0 +1,11 @@
+I?`CRhsm_ n=10 delta=3 hp=96 DISC comps=2 sizes: 48 48
+I?`CRhsmo n=10 delta=3 hp=96 DISC comps=2 sizes: 48 48
+I?`CRhsmw n=10 delta=3 hp=96 DISC comps=2 sizes: 48 48
+I?`CRiy\O n=10 delta=3 hp=96 DISC comps=2 sizes: 48 48
+I?`CRhtmo n=10 delta=3 hp=96 DISC comps=2 sizes: 48 48
+I?`CRhtmw n=10 delta=3 hp=96 DISC comps=2 sizes: 48 48
+I?aKZbp{W n=10 delta=3 hp=144 DISC comps=2 sizes: 72 72
+ICOcaQuZO n=10 delta=3 hp=72 DISC comps=2 sizes: 36 36
+ICOcaQuZW n=10 delta=3 hp=72 DISC comps=2 sizes: 36 36
+ICOccfkzG n=10 delta=3 hp=96 DISC comps=2 sizes: 48 48
+ICOcbXkcw n=10 delta=3 hp=96 DISC comps=2 sizes: 48 48

@@ -1,0 +1,9 @@
+I?aJb`oz? n=10 delta=3 hp=144 DISC comps=2 sizes: 72 72
+I?aJb`o~? n=10 delta=3 hp=216 DISC comps=3 sizes: 72 72 72
+I?aJb`qbg n=10 delta=3 hp=144 DISC comps=2 sizes: 72 72
+I?aJb`qbw n=10 delta=3 hp=216 DISC comps=3 sizes: 72 72 72
+I?aJbaM[W n=10 delta=3 hp=144 DISC comps=2 sizes: 72 72
+I?aJbaM[w n=10 delta=3 hp=144 DISC comps=2 sizes: 72 72
+I?aJb`rbo n=10 delta=3 hp=144 DISC comps=2 sizes: 72 72
+I?aJbaN[w n=10 delta=3 hp=216 DISC comps=3 sizes: 72 72 72
+I?aJbdrbw n=10 delta=3 hp=216 DISC comps=3 sizes: 72 72 72

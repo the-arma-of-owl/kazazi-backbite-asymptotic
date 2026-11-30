@@ -1,0 +1,1 @@
+SUMMARY read=5101715 processed=5101715 square=4773392 hamiltonian=328323 nonham_withHP=0 noHP=0 disc=0 badpaths_checked=30247155 overflow=0

@@ -1,0 +1,43 @@
+J?`CSTo|Fh? n=11 delta=3 hp=192 DISC comps=2 sizes: 96 96
+J?`CSTo|Fg_ n=11 delta=3 hp=192 DISC comps=2 sizes: 96 96
+J?`CSTo|Dh_ n=11 delta=3 hp=156 DISC comps=2 sizes: 84 72
+J?`CSTo|Fh_ n=11 delta=3 hp=192 DISC comps=2 sizes: 96 96
+J?`CSTolNh? n=11 delta=3 hp=156 DISC comps=2 sizes: 84 72
+J?`CSTolNh_ n=11 delta=3 hp=156 DISC comps=2 sizes: 84 72
+J?`CSTo|Nh? n=11 delta=3 hp=192 DISC comps=2 sizes: 96 96
+J?`CSTo|Nh_ n=11 delta=3 hp=192 DISC comps=2 sizes: 96 96
+J?`CSVo\Fg? n=11 delta=3 hp=216 DISC comps=2 sizes: 120 96
+J?`CSVo\Dg_ n=11 delta=3 hp=168 DISC comps=2 sizes: 84 84
+J?`CSVo\Fh? n=11 delta=3 hp=216 DISC comps=2 sizes: 120 96
+J?`CSVo\Fg_ n=11 delta=3 hp=216 DISC comps=2 sizes: 120 96
+J?`CSVo\Dh_ n=11 delta=3 hp=168 DISC comps=2 sizes: 84 84
+J?`CSVo\Fh_ n=11 delta=3 hp=216 DISC comps=2 sizes: 120 96
+J?`CSVolJh_ n=11 delta=3 hp=168 DISC comps=2 sizes: 84 84
+J?`CSVolNh_ n=11 delta=3 hp=240 DISC comps=3 sizes: 84 84 72
+J?`CSVo\Nh? n=11 delta=3 hp=216 DISC comps=2 sizes: 120 96
+J?`CSVo\Ng_ n=11 delta=3 hp=216 DISC comps=2 sizes: 120 96
+J?`CSVo\Nh_ n=11 delta=3 hp=216 DISC comps=2 sizes: 120 96
+J?`CSVo|Nh_ n=11 delta=3 hp=312 DISC comps=3 sizes: 120 96 96
+J?`CSTs\Ds? n=11 delta=3 hp=288 DISC comps=2 sizes: 144 144
+J?`CSTs\D`_ n=11 delta=3 hp=96 DISC comps=2 sizes: 48 48
+J?`CSTs\Du? n=11 delta=3 hp=384 DISC comps=2 sizes: 192 192
+J?`CSTs\Dt? n=11 delta=3 hp=288 DISC comps=2 sizes: 144 144
+J?`CSTs\Dp_ n=11 delta=3 hp=192 DISC comps=2 sizes: 96 96
+J?`CSTs\Dv? n=11 delta=3 hp=384 DISC comps=2 sizes: 192 192
+J?`CSTs\Dt_ n=11 delta=3 hp=288 DISC comps=2 sizes: 144 144
+J?`CSTs\Dv_ n=11 delta=3 hp=384 DISC comps=2 sizes: 192 192
+J?`CSTs|F`? n=11 delta=3 hp=216 DISC comps=2 sizes: 120 96
+J?`CSTs|Fh? n=11 delta=3 hp=288 DISC comps=2 sizes: 144 144
+J?`CSTs|Fg_ n=11 delta=3 hp=288 DISC comps=2 sizes: 144 144
+J?`CSTs|Fh_ n=11 delta=3 hp=288 DISC comps=2 sizes: 144 144
+J?`CSTsmbh? n=11 delta=3 hp=288 DISC comps=2 sizes: 144 144
+J?`CSTsmbh_ n=11 delta=3 hp=288 DISC comps=2 sizes: 144 144
+J?`CSTs\Lu? n=11 delta=3 hp=384 DISC comps=2 sizes: 192 192
+J?`CSTs\Lv? n=11 delta=3 hp=384 DISC comps=2 sizes: 192 192
+J?`CSTs\Lt_ n=11 delta=3 hp=288 DISC comps=2 sizes: 144 144
+J?`CSTs\Lv_ n=11 delta=3 hp=384 DISC comps=2 sizes: 192 192
+J?`CSTs|Nh_ n=11 delta=3 hp=288 DISC comps=2 sizes: 144 144
+J?`CSVs|F`_ n=11 delta=3 hp=312 DISC comps=3 sizes: 120 96 96
+J?`CSVs|Bh_ n=11 delta=3 hp=288 DISC comps=2 sizes: 144 144
+J?`CSVs|Fh_ n=11 delta=3 hp=432 DISC comps=3 sizes: 144 144 144
+J?`CSVs|Nh_ n=11 delta=3 hp=432 DISC comps=3 sizes: 144 144 144

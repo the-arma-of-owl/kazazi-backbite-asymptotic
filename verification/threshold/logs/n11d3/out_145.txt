@@ -1,0 +1,22 @@
+J?aKZ`o[F_? n=11 delta=3 hp=216 DISC comps=3 sizes: 72 72 72
+J?aKZ`o[FO? n=11 delta=3 hp=288 DISC comps=2 sizes: 144 144
+J?aKZ`o[Fo? n=11 delta=3 hp=432 DISC comps=3 sizes: 144 144 144
+J?aKZ`o[FW? n=11 delta=3 hp=432 DISC comps=2 sizes: 216 216
+J?aKZ`o[Fw? n=11 delta=3 hp=648 DISC comps=3 sizes: 216 216 216
+J?aKZ`o[F[? n=11 delta=3 hp=576 DISC comps=2 sizes: 288 288
+J?aKZ`o[F{? n=11 delta=3 hp=864 DISC comps=3 sizes: 288 288 288
+J?aKZ`o[SZ? n=11 delta=3 hp=432 DISC comps=2 sizes: 216 216
+J?aKZ`o[SY_ n=11 delta=3 hp=432 DISC comps=2 sizes: 216 216
+J?aKZ`o[SR_ n=11 delta=3 hp=432 DISC comps=3 sizes: 144 144 144
+J?aKZ`o[S^? n=11 delta=3 hp=576 DISC comps=2 sizes: 288 288
+J?aKZ`o[S]_ n=11 delta=3 hp=576 DISC comps=2 sizes: 288 288
+J?aKZ`o[SZ_ n=11 delta=3 hp=648 DISC comps=3 sizes: 216 216 216
+J?aKZ`o[S^_ n=11 delta=3 hp=864 DISC comps=3 sizes: 288 288 288
+J?aKZ`o[[Z? n=11 delta=3 hp=432 DISC comps=2 sizes: 216 216
+J?aKZ`o[[^? n=11 delta=3 hp=576 DISC comps=2 sizes: 288 288
+J?aKZ`o[[]_ n=11 delta=3 hp=576 DISC comps=2 sizes: 288 288
+J?aKZ`o[[Z_ n=11 delta=3 hp=648 DISC comps=3 sizes: 216 216 216
+J?aKZ`o[[^_ n=11 delta=3 hp=864 DISC comps=3 sizes: 288 288 288
+J?aKZ`p[[^? n=11 delta=3 hp=576 DISC comps=2 sizes: 288 288
+J?aKZ`p[[Z_ n=11 delta=3 hp=648 DISC comps=3 sizes: 216 216 216
+J?aKZ`p[[^_ n=11 delta=3 hp=864 DISC comps=3 sizes: 288 288 288

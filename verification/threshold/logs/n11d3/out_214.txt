@@ -1,0 +1,19 @@
+J?`CR`oLC[? n=11 delta=3 hp=96 DISC comps=2 sizes: 48 48
+J?`CR_s\CV? n=11 delta=3 hp=168 DISC comps=2 sizes: 84 84
+J?`CR_s\CU_ n=11 delta=3 hp=156 DISC comps=2 sizes: 84 72
+J?`CR_s\CV_ n=11 delta=3 hp=240 DISC comps=3 sizes: 84 84 72
+J?`CR_sari_ n=11 delta=3 hp=156 DISC comps=2 sizes: 84 72
+J?`CR_sarh_ n=11 delta=3 hp=156 DISC comps=2 sizes: 84 72
+J?`CR_sarj_ n=11 delta=3 hp=156 DISC comps=2 sizes: 84 72
+J?`CR_s\SV_ n=11 delta=3 hp=240 DISC comps=3 sizes: 84 84 72
+J?`CR_sazj? n=11 delta=3 hp=168 DISC comps=2 sizes: 84 84
+J?`CR_sazj_ n=11 delta=3 hp=240 DISC comps=3 sizes: 84 84 72
+J?`CR`s\CT_ n=11 delta=3 hp=192 DISC comps=2 sizes: 96 96
+J?`CR`s\CV_ n=11 delta=3 hp=312 DISC comps=3 sizes: 120 96 96
+J?`CR`s\KV_ n=11 delta=3 hp=312 DISC comps=3 sizes: 120 96 96
+J?`CR`sazi_ n=11 delta=3 hp=312 DISC comps=3 sizes: 120 96 96
+J?`CR`sazj_ n=11 delta=3 hp=312 DISC comps=3 sizes: 120 96 96
+J?`CR_t\CV? n=11 delta=3 hp=168 DISC comps=2 sizes: 84 84
+J?`CR_t\CU_ n=11 delta=3 hp=156 DISC comps=2 sizes: 84 72
+J?`CR_t\CV_ n=11 delta=3 hp=240 DISC comps=3 sizes: 84 84 72
+J?`CR_t\SV_ n=11 delta=3 hp=240 DISC comps=3 sizes: 84 84 72

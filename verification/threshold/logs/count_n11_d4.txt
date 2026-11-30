@@ -1,0 +1,2 @@
+>A geng -d4D10 n=11 e=22-55
+>Z 187095840 graphs generated in 29.02 sec

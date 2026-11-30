@@ -1,0 +1,4 @@
+J?`@`fKr@d_ n=11 delta=3 hp=160 DISC comps=2 sizes: 80 80
+J?`@`fKr@f_ n=11 delta=3 hp=192 DISC comps=2 sizes: 96 96
+J?`@`fKrHf_ n=11 delta=3 hp=192 DISC comps=2 sizes: 96 96
+J?`@`crzFW_ n=11 delta=3 hp=288 DISC comps=2 sizes: 144 144

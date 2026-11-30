@@ -1,0 +1,13 @@
+D2 I?zVfe{^? N=584 c2=2 sizes2=376,208 c3=1
+D2 I?zVfe{~? N=800 c2=2 sizes2=496,304 c3=1
+D2 I?zVfe{^G N=812 c2=2 sizes2=552,260 c3=1
+D2 I?zVfe{~G N=1064 c2=2 sizes2=696,368 c3=1
+D2 I?zVff{~G N=1392 c2=2 sizes2=864,528 c3=1
+D2 ICQfrz{~? N=772 c2=2 sizes2=392,380 c3=1
+D2 ICRtvrwZw N=1052 c2=2 sizes2=580,472 c3=1
+D2 ICZburunO N=735 c2=2 sizes2=734,1 c3=1
+D2 ICXnff[~? N=752 c2=3 sizes2=576,88,88 c3=1
+D2 ICXnff{~? N=1008 c2=3 sizes2=784,112,112 c3=1
+D2 ICfvRrwXo N=576 c2=3 sizes2=420,132,24 c3=1
+D2 IEhf`zmvO N=722 c2=5 sizes2=718,1,1,1,1 c3=1
+SUMMARY graphs=24968 noham=0 totcycles=86000535 maxcycles=141120 fail2=12 fail3=0 fail4=0 lookups=781273732 time=41.1s

@@ -1,0 +1,6 @@
+J?ABBA[fBu? n=11 delta=3 hp=128 DISC comps=2 sizes: 64 64
+J?ABBA[fBv? n=11 delta=3 hp=128 DISC comps=2 sizes: 64 64
+J?ABBA[fBv_ n=11 delta=3 hp=128 DISC comps=2 sizes: 64 64
+J?ABBA[fJu? n=11 delta=3 hp=128 DISC comps=2 sizes: 64 64
+J?ABBA[fJv? n=11 delta=3 hp=128 DISC comps=2 sizes: 64 64
+J?ABBA[fJv_ n=11 delta=3 hp=128 DISC comps=2 sizes: 64 64

@@ -1,0 +1,3 @@
+J?aJCXo[Cs? n=11 delta=3 hp=192 DISC comps=2 sizes: 96 96
+J?aJCXo[C{? n=11 delta=3 hp=288 DISC comps=2 sizes: 144 144
+J?aJCXo[C}? n=11 delta=3 hp=384 DISC comps=2 sizes: 192 192

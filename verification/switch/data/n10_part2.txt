@@ -1,0 +1,26 @@
+D2 I?`vvr{~? N=864 c2=2 sizes2=432,432 c3=1
+D2 I?`vvz{}_ N=1008 c2=2 sizes2=576,432 c3=1
+D2 I?rvnrw}O N=1200 c2=2 sizes2=720,480 c3=1
+D2 I?rvnrwmW N=1160 c2=2 sizes2=800,360 c3=1
+D2 I?rvnrw}W N=1560 c2=2 sizes2=1032,528 c3=1
+D2 I?rvnrx}W N=1944 c2=2 sizes2=1368,576 c3=1
+D2 I?zVvrs|G N=1136 c2=3 sizes2=880,184,72 c3=1
+D2 I?~vfb{{o N=1440 c2=3 sizes2=1152,144,144 c3=1
+D2 I?~vfrs}_ N=1440 c2=2 sizes2=864,576 c3=1
+D2 I?~vfrsyo N=1656 c2=2 sizes2=864,792 c3=1
+D2 I?~vfrs}o N=2160 c2=2 sizes2=1152,1008 c3=1
+D2 I?~vfru|_ N=2304 c2=2 sizes2=1152,1152 c3=1
+D2 I?~vfru}O N=2304 c2=3 sizes2=1728,432,144 c3=1
+D2 I?~vfru|g N=3168 c2=2 sizes2=1728,1440 c3=1
+D2 ICOf~z{~? N=864 c2=3 sizes2=288,288,288 c3=1
+D2 ICZvvrwZo N=1688 c2=2 sizes2=1072,616 c3=1
+D2 ICZvvrwXw N=1584 c2=2 sizes2=864,720 c3=1
+D2 ICZvvrwdw N=1656 c2=3 sizes2=1296,216,144 c3=1
+D2 ICZvvrwZw N=2304 c2=2 sizes2=1368,936 c3=1
+D2 ICZ\vbpZ_ N=544 c2=3 sizes2=400,72,72 c3=1
+D2 ICdbNr}~_ N=744 c2=2 sizes2=408,336 c3=1
+D2 ICdbNzy~_ N=780 c2=2 sizes2=444,336 c3=1
+D2 ICdbNz}~_ N=1008 c2=2 sizes2=624,384 c3=1
+D2 ICdbN~}~_ N=1296 c2=2 sizes2=864,432 c3=1
+D2 IEhrtnkug N=1027 c2=2 sizes2=1026,1 c3=1
+SUMMARY graphs=22930 noham=0 totcycles=82930433 maxcycles=87840 fail2=25 fail3=0 fail4=0 lookups=750493417 time=38.7s

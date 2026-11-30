@@ -1,0 +1,23 @@
+J?ACJpw]EN? n=11 delta=3 hp=216 DISC comps=3 sizes: 72 72 72
+J?ACJpw]EN_ n=11 delta=3 hp=216 DISC comps=3 sizes: 72 72 72
+J?ACJpwpbq? n=11 delta=3 hp=216 DISC comps=3 sizes: 72 72 72
+J?ACJpwp`r? n=11 delta=3 hp=144 DISC comps=2 sizes: 72 72
+J?ACJpwpbo_ n=11 delta=3 hp=216 DISC comps=3 sizes: 72 72 72
+J?ACJpwp`q_ n=11 delta=3 hp=144 DISC comps=2 sizes: 72 72
+J?ACJpwpbr? n=11 delta=3 hp=216 DISC comps=3 sizes: 72 72 72
+J?ACJpwpbq_ n=11 delta=3 hp=216 DISC comps=3 sizes: 72 72 72
+J?ACJpwp`r_ n=11 delta=3 hp=144 DISC comps=2 sizes: 72 72
+J?ACJpwpbr_ n=11 delta=3 hp=216 DISC comps=3 sizes: 72 72 72
+J?ACJpw]UL? n=11 delta=3 hp=216 DISC comps=3 sizes: 72 72 72
+J?ACJpw]UM_ n=11 delta=3 hp=216 DISC comps=3 sizes: 72 72 72
+J?ACJpw]UN_ n=11 delta=3 hp=216 DISC comps=3 sizes: 72 72 72
+J?ACJpwprp_ n=11 delta=3 hp=216 DISC comps=3 sizes: 72 72 72
+J?ACJpwprr_ n=11 delta=3 hp=216 DISC comps=3 sizes: 72 72 72
+J?ACJpw]]N? n=11 delta=3 hp=216 DISC comps=3 sizes: 72 72 72
+J?ACJpwpzr_ n=11 delta=3 hp=216 DISC comps=3 sizes: 72 72 72
+J?ACJrE]Rr? n=11 delta=3 hp=216 DISC comps=3 sizes: 72 72 72
+J?ACJrE]Rq_ n=11 delta=3 hp=216 DISC comps=3 sizes: 72 72 72
+J?ACJrE]Pr_ n=11 delta=3 hp=144 DISC comps=2 sizes: 72 72
+J?ACJrE]Rr_ n=11 delta=3 hp=216 DISC comps=3 sizes: 72 72 72
+J?ACJrE]Zr_ n=11 delta=3 hp=216 DISC comps=3 sizes: 72 72 72
+J?ACJpx]]N_ n=11 delta=3 hp=216 DISC comps=3 sizes: 72 72 72

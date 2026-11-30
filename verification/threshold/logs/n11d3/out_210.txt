@@ -1,0 +1,60 @@
+J?`CP_o\E^? n=11 delta=3 hp=96 DISC comps=2 sizes: 48 48
+J?`CP_o\F^? n=11 delta=3 hp=96 DISC comps=2 sizes: 48 48
+J?`CP_o\E^_ n=11 delta=3 hp=96 DISC comps=2 sizes: 48 48
+J?`CP_o\F~? n=11 delta=3 hp=96 DISC comps=2 sizes: 48 48
+J?`CP_o\F^_ n=11 delta=3 hp=96 DISC comps=2 sizes: 48 48
+J?`CP_o\F~_ n=11 delta=3 hp=96 DISC comps=2 sizes: 48 48
+J?`CP_orbj? n=11 delta=3 hp=96 DISC comps=2 sizes: 48 48
+J?`CP_orbj_ n=11 delta=3 hp=96 DISC comps=2 sizes: 48 48
+J?`CP`oLE]? n=11 delta=3 hp=120 DISC comps=2 sizes: 60 60
+J?`CPaI|Fi? n=11 delta=3 hp=96 DISC comps=2 sizes: 48 48
+J?`CPaI|Fi_ n=11 delta=3 hp=96 DISC comps=2 sizes: 48 48
+J?`CPaI|Vi? n=11 delta=3 hp=96 DISC comps=2 sizes: 48 48
+J?`CPaI|Vi_ n=11 delta=3 hp=96 DISC comps=2 sizes: 48 48
+J?`CP_p\E[? n=11 delta=3 hp=96 DISC comps=2 sizes: 48 48
+J?`CP_p\E[_ n=11 delta=3 hp=96 DISC comps=2 sizes: 48 48
+J?`CP_pP^{? n=11 delta=3 hp=96 DISC comps=2 sizes: 48 48
+J?`CP_pP^}? n=11 delta=3 hp=96 DISC comps=2 sizes: 48 48
+J?`CP_pP^{_ n=11 delta=3 hp=96 DISC comps=2 sizes: 48 48
+J?`CP_pP^~? n=11 delta=3 hp=96 DISC comps=2 sizes: 48 48
+J?`CP_pP^}_ n=11 delta=3 hp=96 DISC comps=2 sizes: 48 48
+J?`CP_pP^~_ n=11 delta=3 hp=96 DISC comps=2 sizes: 48 48
+J?`CP_prbj? n=11 delta=3 hp=144 DISC comps=2 sizes: 72 72
+J?`CP_prbj_ n=11 delta=3 hp=144 DISC comps=2 sizes: 72 72
+J?`CP_p\U[? n=11 delta=3 hp=120 DISC comps=2 sizes: 60 60
+J?`CP_p\U[_ n=11 delta=3 hp=120 DISC comps=2 sizes: 60 60
+J?`CP`D\Ds? n=11 delta=3 hp=120 DISC comps=2 sizes: 60 60
+J?`CP`D\Du? n=11 delta=3 hp=120 DISC comps=2 sizes: 60 60
+J?`CP`D\Ds_ n=11 delta=3 hp=120 DISC comps=2 sizes: 60 60
+J?`CP`D\Du_ n=11 delta=3 hp=120 DISC comps=2 sizes: 60 60
+J?`CP`Dmbj? n=11 delta=3 hp=144 DISC comps=2 sizes: 72 72
+J?`CP`Dmbj_ n=11 delta=3 hp=144 DISC comps=2 sizes: 72 72
+J?`CP`D\Ts? n=11 delta=3 hp=120 DISC comps=2 sizes: 60 60
+J?`CP`D\Tu? n=11 delta=3 hp=120 DISC comps=2 sizes: 60 60
+J?`CP`D\Ts_ n=11 delta=3 hp=120 DISC comps=2 sizes: 60 60
+J?`CP`D\Tu_ n=11 delta=3 hp=120 DISC comps=2 sizes: 60 60
+J?`CP`D\Ls? n=11 delta=3 hp=144 DISC comps=2 sizes: 72 72
+J?`CP`D\Lu? n=11 delta=3 hp=144 DISC comps=2 sizes: 72 72
+J?`CP`D\Ls_ n=11 delta=3 hp=144 DISC comps=2 sizes: 72 72
+J?`CP`D\Lu_ n=11 delta=3 hp=144 DISC comps=2 sizes: 72 72
+J?`CP`D\\u? n=11 delta=3 hp=144 DISC comps=2 sizes: 72 72
+J?`CP`D\\u_ n=11 delta=3 hp=144 DISC comps=2 sizes: 72 72
+J?`CP`s\CU? n=11 delta=3 hp=96 DISC comps=2 sizes: 48 48
+J?`CP`s\CV? n=11 delta=3 hp=144 DISC comps=3 sizes: 48 48 48
+J?`CP`s\CV_ n=11 delta=3 hp=192 DISC comps=4 sizes: 48 48 48 48
+J?`CP`sari? n=11 delta=3 hp=96 DISC comps=2 sizes: 48 48
+J?`CP`sarh? n=11 delta=3 hp=96 DISC comps=2 sizes: 48 48
+J?`CP`sarj? n=11 delta=3 hp=96 DISC comps=2 sizes: 48 48
+J?`CP`sari_ n=11 delta=3 hp=144 DISC comps=3 sizes: 48 48 48
+J?`CP`sarh_ n=11 delta=3 hp=144 DISC comps=3 sizes: 48 48 48
+J?`CP`sarj_ n=11 delta=3 hp=144 DISC comps=3 sizes: 48 48 48
+J?`CP`s\SV? n=11 delta=3 hp=144 DISC comps=3 sizes: 48 48 48
+J?`CP`s\KV_ n=11 delta=3 hp=192 DISC comps=4 sizes: 48 48 48 48
+J?`CP`sazj? n=11 delta=3 hp=144 DISC comps=3 sizes: 48 48 48
+J?`CP`sazi_ n=11 delta=3 hp=192 DISC comps=4 sizes: 48 48 48 48
+J?`CP`sazj_ n=11 delta=3 hp=192 DISC comps=4 sizes: 48 48 48 48
+J?`CPaJ\Rj? n=11 delta=3 hp=144 DISC comps=3 sizes: 48 48 48
+J?`CPaJ\Ri_ n=11 delta=3 hp=96 DISC comps=2 sizes: 48 48
+J?`CPaJ\Rj_ n=11 delta=3 hp=144 DISC comps=3 sizes: 48 48 48
+J?`CPaJ\Zj_ n=11 delta=3 hp=192 DISC comps=4 sizes: 48 48 48 48
+J?`CP`t\SV_ n=11 delta=3 hp=192 DISC comps=4 sizes: 48 48 48 48

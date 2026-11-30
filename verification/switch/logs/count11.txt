@@ -1,0 +1,2 @@
+>A geng -d6D10 n=11 e=33-55
+>Z 868311 graphs generated in 0.37 sec

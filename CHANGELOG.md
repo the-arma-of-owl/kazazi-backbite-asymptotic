@@ -1,5 +1,15 @@
 # Changelog
 
+## v1.7 (30 Nov 2026)
+
+- **New §11: exact thresholds $t(n)$ for small $n$.**
+  - Exhaustive for $n\le11$: $t=3,3,3,4,4$ for $n=7,\dots,11$; 187,095,840 graphs at $n=11$, $\delta\ge4$.
+  - Via a reduction through Jung's theorem, pending independent verification: $t(12)=4$ (Kazazi's example is sharp) and $t(13)=5$.
+  - Lower bounds by cut-vertex gluing.
+  - Conjecture: $t(n)=\lfloor n/2\rfloor-2$ for $n\ge14$.
+- **§9 computations.** 3-switch irreducibility holds for all graphs with $\delta\ge n/2$ and $n\le10$. There are small Dirac graphs that are not 2-switch irreducible, the smallest being the prism.
+- New folders `verification/threshold/` and `verification/switch/` hold the code and logs.
+
 ## v1.6 (30 Nov 2026)
 
 - **New §10: the anchored conjecture above $2n/3$.**
