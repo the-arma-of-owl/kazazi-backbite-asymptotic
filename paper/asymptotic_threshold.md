@@ -1,6 +1,6 @@
 # Backbite reconfiguration of Hamiltonian paths: the minimum-degree threshold is asymptotically $n/2$
 
-*Efe Çam — with AI assistance (see "How this was produced" at the end). Version 1.4, 30 November 2026. v1.2 added precision fixes from an independent audit and a complete Lean formalization. v1.3 added §7, partial results on the anchored backbite conjecture. v1.4 added §8, Conjecture 7.8 at $\delta\ge(n-1)/2$ for odd $n$ (computer-assisted). v1.5 adds §9, switches of size 4 on Hamiltonian cycles; see `CHANGELOG.md`.*
+*Efe Çam — with AI assistance (see "How this was produced" at the end). Version 1.4, 30 November 2026. v1.2 added precision fixes from an independent audit and a complete Lean formalization. v1.3 added §7, partial results on the anchored backbite conjecture. v1.4 added §8, Conjecture 7.8 at $\delta\ge(n-1)/2$ for odd $n$ (computer-assisted). v1.5 added §9, switches of size 4 on Hamiltonian cycles. v1.6 adds §10, the anchored conjecture above $2n/3$; see `CHANGELOG.md`.*
 
 ## Abstract
 
@@ -25,6 +25,8 @@ It implies Conjecture 7.8. For odd $n$ it even implies Conjecture 7.8 for graphs
 **One below the Dirac threshold (§8, added 30 November 2026).** For odd $n$, minimum degree $(n-1)/2$ already suffices for Conjecture 7.8. The proof is computer-assisted: 4486 finite cases are certified and checked independently. Together with the theorem of [Es] for $\delta\ge n/2$, minimum degree $\lfloor n/2\rfloor$ suffices for every $n$.
 
 **Switch chains on Hamiltonian cycles (§9, added 30 November 2026).** Connectivity of $R(G)$ under Ore's condition implies that any two Hamiltonian cycles are joined by switches of size at most 4. Kleer, Patel and Stroh had size 10 at $\delta\ge n/2+7$ and asked for the smallest size.
+
+**The anchored conjecture above $2n/3$ (§10, added 30 November 2026).** For every $\gamma>0$ and $n$ large, $\delta(G)\ge(2/3+\gamma)n$ implies that $R_b(G)$ is connected for every $b$. This is the anchored analogue of Kazazi's $2n/3$ theorem.
 
 **Priority and later work (note added 29 November 2026).** Version 1.1 of this note became public on 26 November 2026 at 04:23 UTC (GitHub server time; commit `6e5e894`). It contained Theorem 1 and the anchored backbite conjecture. Two later works overlap with it:
 
@@ -487,6 +489,70 @@ Let $C$ and $C'$ be Hamiltonian cycles, and pick edges $e\in C$, $e'\in C'$. Sin
 
 So, granting [Es], the answer to the question of [KPS] for $c=0$ is $k\in\{3,4\}$: the 2-switch examples of [KPS] rule out $k=2$ for every constant $c$. Compared with [KPS], this lowers the switch size from 10 to 4 and the degree condition from $n/2+7$ to $n/2$. It gives irreducibility only, not the stronger notion used for their mixing-time bounds, and it does not decide whether switches of size 3 suffice.
 
+## 10. The anchored conjecture above $2n/3$
+
+*Section added 30 November 2026.*
+
+For a graph $H$ and $c\in V(H)$:
+
+- $\mathcal P^*_c(H)$ is the statement that $R_c(H')$ is connected for every spanning supergraph $H'$ of $H$;
+- $F_c(H)$ is the set of first vertices of Hamiltonian paths of $H$ that end at $c$.
+
+**Lemma 9 (vertex extension with closure).** Let $H$ have $h\ge2$ vertices, let $c\in V(H)$, and let $G=H+v$, where the new vertex $v$ has neighbourhood $N\subseteq V(H)$. Suppose that
+
+- $\mathcal P^*_c(H)$ holds,
+- $|N|\ge h/2+1$, and
+- $F_c(H)\cap N\neq\emptyset$.
+
+Then $\mathcal P^*_c(G)$ holds and $F_c(G)\supseteq F_c(H)\cup\{v\}$.
+
+*Proof.* Let $G'$ be a spanning supergraph of $G$, and put $H'=G'-v$ and $N'=N_{G'}(v)\supseteq N$. By hypothesis $R_c(H')$ and $R_c(H'+xy)$ are connected for every pair $xy$.
+
+Call an edge of a Hamiltonian path $P=p_1\cdots p_h$ of $H'$ ending at $c$ *eligible* if both its ends lie in $N'$.
+
+- The vertices of $N'$ form at most $h-|N'|+1$ runs along $P$, so $P$ has at least $2|N'|-h-1\ge1$ eligible edges.
+- Inserting $v$ into an eligible edge $e$ gives a *lift* $P_e$.
+- If $p_1\in N'$, prepending $v$ gives the *front attachment* $(v,P)$.
+
+We prove four claims.
+
+- *(1) If $p_1\in N'$, then $(v,P)$ is joined in $R_c(G')$ to every lift of $P$.*
+  - The move from $v$ with target $p_2$ gives $P_{p_1p_2}$.
+  - For an eligible edge $p_jp_{j+1}$ with $j\ge2$: the move from $v$ with target $p_{j+1}$, followed by the move from $p_j$ with target $v$, gives $P_{p_jp_{j+1}}$.
+- *(2) If a move of $R_c(H')$ takes $P$ to $Q$ and deletes $g=p_{k-1}p_k$, then every lift of $P$ is joined to some lift of $Q$.*
+  - For $e\neq g$, the same move applied to $P_e$ is legal and gives $Q_e$.
+  - $P_g$ is taken by the same move to the front attachment $(v,Q)$, which is joined to every lift of $Q$ by (1).
+- *(3) All lifts lie in one component $K$, which contains every front attachment.* Take $P^*$ with front in $N$. All its lifts are joined by (1). A walk in $R_c(H')$ from any $P$ to $P^*$, combined with (2), joins the lifts of $P$ to them.
+- *(4) Every Hamiltonian path $Q$ of $G'$ ending at $c$ lies in $K$.*
+  - If $v$ is first, $Q$ is a front attachment.
+  - Otherwise let $x,y$ be the neighbours of $v$ on $Q$. If $xy\in E(H')$, then $Q$ is a lift.
+  - Otherwise $O=Q-v$ is a Hamiltonian path of $H'+xy$. Walk in $R_c(H'+xy)$ from $O$ to a path of $H'$. Until the move that first deletes $xy$, each move is legal on the path with $v$ kept between $x$ and $y$. The added edge is not $xy$, since $xy$ is still on the path. The move deleting $xy$ produces a front attachment.
+
+Finally, lifts keep their first vertex, and $(v,P^*)$ has first vertex $v$. $\square$
+
+Lemma 9 is the anchored analogue of Lemma 3. It needs no minimum-degree condition on $H$, because the closure hypothesis $\mathcal P^*$ is inherited.
+
+**Theorem 5.** For every $\gamma\in(0,1/3]$ there is $n_1(\gamma)$ such that every graph $G$ on $n\ge n_1$ vertices with $\delta(G)\ge(2/3+\gamma)n$ has $R_b(G)$ connected for every vertex $b$.
+
+*Proof.* Let $Z=N[b]$.
+
+- *Density of $N(b)$.* For $v\in N(b)$ we have $d_{N(b)}(v)\ge|N(b)|-(1/3-\gamma)n$. Since $|N(b)|\ge(2/3+\gamma)n$, this is at least $(1/2+\gamma)|N(b)|$.
+- *The base.* Let $H'$ be any spanning supergraph of $G[Z]$. Then $b$ is adjacent to everything in $H'$, and $H'-b$ satisfies the hypothesis of Theorem 1. So $R(H'-b)$ is connected for $n$ large, and Proposition 2 shows that $R_b(H')$ is connected. Hence $\mathcal P^*_b(G[Z])$ holds.
+- *Fronts.* $G[N(b)]$ is Hamiltonian-connected by Ore's theorem, so $F_b(G[Z])\supseteq N(b)$.
+- *Adding the rest.* Add the non-neighbours of $b$ one at a time, in any order. If $H\supseteq Z$ is the current set, the next vertex has at least $|H|-(1/3-\gamma)n\ge|H|/2+1$ neighbours in $H$.
+- *The front condition.* By induction $|F_b(H)|\ge|H|/2$, so it meets this neighbourhood.
+- Lemma 9 applies at every step. $\square$
+
+Theorem 5 is the anchored analogue, for large $n$, of Kazazi's $\lceil(2n-1)/3\rceil$ theorem.
+
+**Remark (limits of the method).** The method "dense base containing $b$, then add vertices that see more than half of the current set" cannot reach the threshold $n/2$. Consider $X\cup Y_1\cup Y_2$ with:
+
+- $X$ independent, $Y_1$ and $Y_2$ cliques, all of size $m$;
+- $X$ complete to $Y_1\cup Y_2$;
+- $b\in Y_1$.
+
+This graph has $\delta=2n/3-1$. No base inside $N[b]$, and no complete tripartite base containing $b$, can ever admit a vertex of $Y_2$. The reason: along the process, $|X\cap H|\le|Y_1\cap H|$ is maintained, whereas the first vertex of $Y_2$ would need $|X\cap H|\ge|Y_1\cap H|+2$. Nevertheless $R_b$ of these graphs is connected for $m\le4$. Going below $2n/3$ needs a *global* anchored structure. For balanced blow-ups of Dirac graphs, the problem is the anchored analogue of the Euler-tour core of [Ga].
+
 ## References
 
 - [K] A. Kazazi, *Connectivity of the reconfiguration graph of Hamiltonian paths*, arXiv:2610.05068 (2026).
@@ -518,6 +584,7 @@ This note was produced with AI assistance and then checked.
   - wrote this text.
 - **Independent checks.** A separate Claude instance, with no access to the reasoning above, refereed v1 adversarially and re-ran the computations with its own code; see `VERIFICATION.md`. GPT-6.2 Sol refereed v1 independently; see `REVIEW_GPT-6.2-Sol.md`. Both found the proof of Theorem 1 correct.
 - **Audit of v1.1 (29 Nov 2026).** A further Claude (Opus) instance re-derived the proof of Theorem 1 step by step and recomputed every figure of §6 with its own code, including the full $n=12$ containment test. It found no mathematical error, only the precision fixes listed for v1.2 in `CHANGELOG.md`; see `verification/audit_2026-11-29/`.
+- **Section 10 (30 Nov 2026).** A Claude (Opus 5.5) agent found Lemma 9 (with its closure hypothesis), Theorem 5 and the obstruction in the Remark, and checked Lemma 9 on about 56,000 test cases with its own code. The coordinating Claude session checked the proofs line by line.
 - **Section 9 (30 Nov 2026).** The coordinating Claude session derived Proposition 3 after a literature scan by a Claude (Sonnet) agent pointed to the open question of [KPS].
 - **Section 8 (30 Nov 2026).** A Claude (Opus 5.5) agent found the universal-anchor route and wrote the generator, prover, checker and certificates. It re-implemented the framework of [Es] from their text. The coordinating Claude session checked the written parts (`kd/KD_PROOF.md` §2–§5) and re-ran the checker, the coverage check and the world generation. A second agent audited the proof independently and found no flaw (`kd/audit/`).
 - **Section 7 (30 Nov 2026).** Claude (Opus 5.5) agents ran the exhaustive computations and found and proved Lemmas 6–8, Theorem 2 and Theorem 3. The coordinating Claude session checked the proofs line by line.

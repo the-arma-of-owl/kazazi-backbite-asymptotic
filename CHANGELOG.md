@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.6 (30 Nov 2026)
+
+- **New §10: the anchored conjecture above $2n/3$.**
+  - Lemma 9: vertex extension with the closure hypothesis $\mathcal P^*_c$; no minimum-degree condition is needed.
+  - Theorem 5: $\delta\ge(2/3+\gamma)n$ and $n$ large imply that $R_b(G)$ is connected for every $b$. The proof uses the neighbourhood of $b$ as a base, via Theorem 1 and Proposition 2, then Lemma 9.
+  - Remark: this method cannot go below $2n/3$; a three-part example is given.
+
 ## v1.5 (30 Nov 2026)
 
 - **New §9: switch chains on Hamiltonian cycles.**
