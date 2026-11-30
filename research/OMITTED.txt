@@ -1,0 +1,32 @@
+# Files of the local working folders that are not stored again here (exact duplicates; SHA-256 given).
+# Format: path | bytes | sha256 | where the identical file is
+attack/B_certificates/kd_release/certs/kd_certs.json.gz | 6028355 | 8ebfd4e6a35501bb876b74099f9d126cf74a4df92f37d2bacc81853c17924e3a | identical to kd/certs/kd_certs.json.gz
+attack/B_certificates/ore_release/certs/ore_certs.json.gz | 5632996 | 702f3c138aa6f6d246a534b0e0f7049a604a37de42e88292fd1d4aac0ef3ee9a | identical to kd/ore/certs/ore_certs.json.gz
+attack/D_deficient/data/certcopy/KU_rotb_d2_p0.json | 13681086 | fb96349f6e019c871b7101b7c1cf12575c37d8102edb3bab5c5b1807b4cd91eb | identical to research/attack/B_certificates/certs/KU_rotb_d2_p0.json
+attack/D_deficient/data/certcopy/KU_rotb_d2_p1.json | 13460265 | 04bd285256c7356c2684f11fe301ab3257299fd5a192e0239445f424524e99e8 | identical to research/attack/B_certificates/certs/KU_rotb_d2_p1.json
+attack/D_deficient/data/certcopy/KU_univb_d2_extra_p0.json | 3851090 | 1c51d9f340b540d400d1225ccdc1af54b9e9caea322c9b9cce46739de65fbbb3 | identical to research/attack/B_certificates/certs/KU_univb_d2_extra_p0.json
+attack/D_deficient/data/certcopy/KU_univb_d2_extra_p1.json | 3841458 | 679548dae1640a0afbdaeeec2dbc7961ed7ed2cb6a1ff0276f0a2bede4e7818a | identical to research/attack/B_certificates/certs/KU_univb_d2_extra_p1.json
+attack/D_deficient/data/certcopy/KU_univb_d2_fails_p0.json | 3321655 | 5414b32aa1acb6091a114307e9b446a01954242c0f6d84135ab954558cb16475 | identical to research/attack/B_certificates/certs/KU_univb_d2_fails_p0.json
+attack/D_deficient/data/certcopy/KU_univb_d2_fails_p1.json | 3083354 | 75faa097e1000ac46827921db4bd9db43ef1e1a0ffaad6efd7781a921cb0e383 | identical to research/attack/B_certificates/certs/KU_univb_d2_fails_p1.json
+attack/D_deficient/data/certcopy/KU_univb_d3_fails2.json | 10081067 | 7e146afa1d93786c32b65fb3e1e0f74e877e323b058b8ce5fc30e353c1a32f90 | identical to research/attack/B_certificates/certs/KU_univb_d3_fails2.json
+attack/D_deficient/data/certcopy/KU_univb_d3_xf_0.json | 7403656 | 548ee119db3ed36b28cf3b5fe8b5d3a41b41e94f2a77c72de1cc2c5acf28b3d8 | identical to research/attack/B_certificates/certs/KU_univb_d3_xf_0.json
+attack/D_deficient/data/certcopy/KU_univb_d3_xf_1.json | 7311061 | 877278eaa708ba3db808da37e986c5761e8133684095242d288a5ad959083b64 | identical to research/attack/B_certificates/certs/KU_univb_d3_xf_1.json
+attack/D_deficient/data/certcopy/KU_univb_d3_xf_2.json | 8417522 | 8ce6b0ce0a492b836cd82bda6542a7a9974e514fca0fa01cd2643aa3b18c5568 | identical to research/attack/B_certificates/certs/KU_univb_d3_xf_2.json
+attack/D_deficient/data/certcopy/KU_univb_last2_d4.json | 1373379 | 90f652958fd0289ccd59236a19bad2a439b85b4246e677f05f8b87c0add1b64f | identical to research/attack/B_certificates/certs/KU_univb_last2_d4.json
+attack/D_deficient/data/ore_incr/ORE_d2_p0_c_003.json | 2801297 | 222873adc91aa2217abcd1f1aa21e3665cba5058f49821e9d7c0b72e739d09aa | identical to research/attack/B_certificates/certs/ORE_d2_p0_c_003.json
+attack/D_deficient/data/ore_incr/ORE_d2_p0_c_004.json | 3185332 | 09443a0fb434298679142537bee93b516f61cba7f39975950bec98d35482d2d0 | identical to research/attack/B_certificates/certs/ORE_d2_p0_c_004.json
+attack/D_deficient/data/ore_incr/ORE_d2_p0_c_005.json | 3631217 | 0e8649b82adebb7c4dd86f6ac1e3a890b0d903a8607e6b8c85bc78bcabddd09a | identical to research/attack/B_certificates/certs/ORE_d2_p0_c_005.json
+attack/D_deficient/data/ore_incr/ORE_d2_p0_c_006.json | 4118502 | b804d85ff92790249d17605cf005fc00f1c48ccbfd6c181f0ff4c35b09435b24 | identical to research/attack/B_certificates/certs/ORE_d2_p0_c_006.json
+attack/D_deficient/data/ore_incr/ORE_d2_p0_c_007.json | 1811294 | 9abf2b8cb57d3e9f85e258f82b827e46c155675d83bed3e37614f1f10d75c3dd | identical to research/attack/B_certificates/certs/ORE_d2_p0_c_007.json
+attack/D_deficient/data/ore_incr/ORE_d2_p1_c_000.json | 1136038 | 30b30fe765de04294f9c0695de9c2d78bf582d9c013acbcab08b2feb8f1d62d1 | identical to research/attack/B_certificates/certs/ORE_d2_p1_c_000.json
+attack/D_deficient/data/ore_incr/ORE_d2_p1_c_001.json | 1364410 | cda1f90433707e7e26bd0342ffae2344a888ec8898dcff966b988009e00fe15b | identical to research/attack/B_certificates/certs/ORE_d2_p1_c_001.json
+attack/D_deficient/data/ore_incr/ORE_d2_p1_c_002.json | 1958362 | e786eee8801cbf2ff4c2785ea1be050452f6665bf22e2a00a631c410302a2f8b | identical to research/attack/B_certificates/certs/ORE_d2_p1_c_002.json
+attack/D_deficient/data/ore_incr/ORE_d2_p1_c_003.json | 1280218 | 0f46b5f1e021d4538d8673e307b5f19406fd31074fe93be24ad0adfd5141769c | identical to research/attack/B_certificates/certs/ORE_d2_p1_c_003.json
+attack/D_deficient/data/ore_incr/ORE_d2_p1_c_006.json | 1150001 | 5a8140648a39f5e97b9f4bd298a2f3831d45f6e2560442e93beaa71c64e1d865 | identical to research/attack/B_certificates/certs/ORE_d2_p1_c_006.json
+attack/D_deficient/data/ore_incr/ORE_d2_p1_c_007.json | 1200447 | 11451a8b9273b8a774b953f46f3d89e06c3ab5d726bd34fa6f4bce5b986a1042 | identical to research/attack/B_certificates/certs/ORE_d2_p1_c_007.json
+attack/D_deficient/data/ore_incr/ORE_d2_p1_c_008.json | 1702015 | b363e6982d5351f6222b7dd89f53105dc040cf329addb79ca9f4e71c913547a9 | identical to research/attack/B_certificates/certs/ORE_d2_p1_c_008.json
+attack/D_deficient/data/ore_incr/ORE_d2_p1_c_009.json | 1731405 | feb50270bc4416b59838b135286180e4c741b36f45283811fd1772ef0fee067e | identical to research/attack/B_certificates/certs/ORE_d2_p1_c_009.json
+attack/D_deficient/data/ore_release/ore_certs_final.json | 68515281 | b6b0e940f9865d6e6845071c8669970aca3c6994a40eb296c1ad3ae6879acf83 | identical to kd/ore/certs/ore_certs.json.gz (decompressed)
+attack/D_deficient/data/ore_release/ore_certs_final.json.gz | 5632996 | 702f3c138aa6f6d246a534b0e0f7049a604a37de42e88292fd1d4aac0ef3ee9a | identical to kd/ore/certs/ore_certs.json.gz
+attack/D_deficient/data/release/kd_certs.json | 75079271 | e9e6fa45ccb8f4b899be1918c0bdf45e061254cb9f25864872904a79aa4f4206 | identical to kd/certs/kd_certs.json.gz (decompressed)
+attack/D_deficient/data/release/kd_certs.json.gz | 6028355 | 8ebfd4e6a35501bb876b74099f9d126cf74a4df92f37d2bacc81853c17924e3a | identical to kd/certs/kd_certs.json.gz

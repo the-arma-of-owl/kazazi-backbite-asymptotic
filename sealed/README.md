@@ -1,6 +1,8 @@
 # Sealed priority commitments
 
-SHA-256 hashes of deterministic tar archives of unpublished working documents of this project (proof drafts, reports, code). The archives are kept privately and will be released later; the hash fixes their content at the time of the commit.
+SHA-256 hashes of deterministic tar archives of unpublished working documents of this project (proof drafts, reports, code). The archives were kept privately; the hash fixes their content at the time of the commit.
+
+**Released, 30 Nov 2026 (evening).** The three archives are now public in [`archives/`](archives/). `sha256sum archives/*.tar` reproduces the hashes below, and `tar -tf` lists their files. The same material, together with everything written later, is in [`../research/`](../research/).
 
 | UTC | SHA-256 of archive | Files | Topics |
 |---|---|---|---|

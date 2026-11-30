@@ -1,0 +1,6 @@
+w_0000 d4 rc=137 2704s 
+w_0001 d4 rc=0 2828s FAIL depth 
+w_0003 d4 rc=0 721s FAIL depth 
+w_0004 d4 rc=0 1620s FAIL depth 
+w_0002 d4 rc=137 3240s 
+w_0005 d4 rc=0 985s FAIL depth 

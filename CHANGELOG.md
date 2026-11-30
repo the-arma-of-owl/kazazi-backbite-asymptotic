@@ -1,5 +1,15 @@
 # Changelog
 
+## Research record (30 Nov 2026, evening; the paper is unchanged)
+
+- **[`research/`](research/):** all working folders of the project, published by the author's decision. They contain agent reports, proof notes, code, certificates, data and logs, with certificates, data and logs stored as `.tar.xz`.
+- **[`research/STATUS_ANCHORED.md`](research/STATUS_ANCHORED.md): status of the anchored backbite conjecture.** It is not proved.
+  - **Proved:** the Cycle Lemma (every n, `attack/CL3/notes/CL_PROOF.md`) and the Reversal Lemma at the anchor (`attack/CL3/klb/notes/RL_B_PROOF.md`).
+  - **Certificates:** KL_b holds for 145 of the 156 needed worlds unconditionally, and for 148 assuming the general Reversal Lemma.
+  - **Open:** the Reversal Lemma for even n with a nonempty tail, and certificates for 8 worlds.
+- **[`research/astra_2026-11-30/`](research/astra_2026-11-30/): partial results by GPT-6.2 Astra.** The anchored conjecture holds in a near-bipartite class, and the Reversal Lemma is reduced to a triangle configuration. The base case was re-checked independently.
+- **[`sealed/archives/`](sealed/archives/):** the three sealed archives are released, so their SHA-256 commitments can be checked.
+
 ## v1.11 (30 Nov 2026)
 
 - **§8, Theorem KD-Ore.** $\sigma_2\ge n-1$ implies that $R(G)$ is connected, for every $n$. It contains Theorem KD and the Ore form of [Es].

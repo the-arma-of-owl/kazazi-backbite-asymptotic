@@ -1,0 +1,83 @@
+== A. Existing 141 KL_b certificates (independent checker verify_cert.py, mode rotb, finite r<=12)
+   KLb_c_d3_0_140.json                              roots=134 verified=134 rejected=0 {'leaf': 731, 'finite': 29, 'split': 58, 'cases': 701, 'steps': 4586}
+   KLb_cl_miss_d4_0_repaired.json                   roots=2 verified=2 rejected=0 {'leaf': 2902, 'finite': 7, 'split': 139, 'cases': 3083, 'steps': 24427, 'rotb': 3941}
+   KLb_n3_rotb_d3_part0.json                        roots=72 verified=72 rejected=0 {'leaf': 1159, 'finite': 11, 'split': 75, 'cases': 1209, 'steps': 8043, 'rotb': 1141}
+   KLb_n3_rotb_d3_part1_stopped_repaired.json       roots=62 verified=62 rejected=0 {'leaf': 692, 'finite': 7, 'split': 42, 'cases': 695, 'steps': 5109, 'rotb': 553}
+   KLb_n3_todo_d3_part0.json                        roots=19 verified=19 rejected=0 {'leaf': 1191, 'finite': 4, 'split': 71, 'cases': 1261, 'steps': 10583}
+   KLb_n3_todo_d3_part1_repaired.json               roots=8 verified=8 rejected=0 {'leaf': 978, 'finite': 6, 'split': 67, 'cases': 1064, 'steps': 9887}
+   KLb_need_rest_d3_part0_stopped_repaired.json     roots=21 verified=21 rejected=0 {'leaf': 264, 'finite': 5, 'split': 21, 'cases': 278, 'steps': 1821}
+   KLb_need_rest_d3_part1_stopped_repaired.json     roots=20 verified=20 rejected=0 {'leaf': 642, 'finite': 4, 'split': 38, 'cases': 690, 'steps': 6322}
+   KLb_rotb_p1rest_1_d3.json                        roots=2 verified=2 rejected=0 {'leaf': 212, 'finite': 0, 'split': 12, 'cases': 224, 'steps': 1938, 'rotb': 213}
+   KLb_rotb_p1rest_2_d3.json                        roots=3 verified=3 rejected=0 {'leaf': 37, 'finite': 0, 'split': 2, 'cases': 37, 'steps': 215, 'rotb': 37}
+   needed 156 covered by verified certificates 141 missing 15
+   MISSING ('P', 'P', 'P', 'S', 'P', 'P', 'S', 'P', 'P', 'S', 'P', 'P') (8, 9, 10, 4, -4, 2, 5, 6, 7, 0, 1, 11)
+   MISSING ('P', 'P', 'P', 'S', 'P', 'P', 'P', 'P', 'S', 'P', 'P') (5, 6, 2, 3, 4, 0, 1, 9, -9, 7, 10)
+   MISSING ('P', 'P', 'S', 'P', 'P', 'S', 'P', 'P', 'S', 'P', 'P') (7, 8, 9, 3, -3, 1, 4, 5, 6, 0, 10)
+   MISSING ('P', 'P', 'P', 'S', 'P', 'P', 'S', 'P', 'P', 'S', 'P', 'P') (5, 6, 7, 2, 3, 4, 0, 1, 10, -10, 8, 11)
+   MISSING ('P', 'P', 'S', 'P', 'P', 'S', 'P', 'P', 'S', 'P', 'P') (4, 5, 6, 1, 2, 3, 0, 9, -9, 7, 10)
+   MISSING ('P', 'S', 'P', 'P', 'P', 'P', 'S', 'P', 'P', 'S', 'P', 'P') (8, 9, 10, 4, 3, 5, 6, 7, 0, 1, 2, 11)
+   MISSING ('P', 'S', 'P', 'P', 'P', 'S', 'P', 'P', 'S', 'P', 'P') (7, 8, 9, 3, 4, 5, 6, 0, 1, 2, 10)
+   MISSING ('P', 'S', 'P', 'P', 'S', 'P', 'P', 'S', 'P', 'P', 'S', 'P', 'P') (9, 10, 11, 5, -5, 3, 6, 7, 8, 0, 1, 2, 12)
+   MISSING ('P', 'P', 'P', 'S', 'P', 'P', 'S', 'P', 'P', 'P', 'P') (8, 9, 4, -4, 2, 5, 6, 7, 0, 1, 10)
+   MISSING ('P', 'S', 'P', 'P', 'S', 'P', 'P', 'S', 'P', 'P', 'S', 'P', 'P') (6, 7, 8, 3, 4, 5, 0, 1, 2, 11, -11, 9, 12)
+   MISSING ('P', 'S', 'P', 'P', 'S', 'P', 'P', 'S', 'P', 'P', 'P', 'P') (6, 7, 8, 3, 4, 5, 0, 1, 2, 10, 9, 11)
+   MISSING ('P', 'P', 'P', 'S', 'P', 'P', 'S', 'P', 'P', 'P') (5, 6, 7, 2, 3, 4, 0, 1, 8, 9)
+   MISSING ('P', 'S', 'P', 'P', 'S', 'P', 'P', 'S', 'P', 'P') (6, 7, 8, 3, 4, 5, 0, 1, 2, 9)
+   MISSING ('P', 'S', 'P', 'P', 'S', 'P', 'P', 'S', 'P', 'P', 'P') (6, 7, 8, 3, 4, 5, 0, 1, 2, 9, 10)
+   MISSING ('P', 'P', 'P', 'S', 'P', 'P', 'S', 'P', 'P', 'P', 'P') (5, 6, 7, 2, 3, 4, 0, 1, 9, 8, 10)
+== B. New KL_b certificates (verify_cert2.py, mode a2ob: reversal steps only for a run directly before b = RL_b)
+   certs/final/klb15_miss1_w0.json: VERIFIED roots=1 {'leaf': 1939, 'finite': 0, 'split': 92, 'cases': 2097, 'steps': 19691, 'twin': 715, 'rotb': 1500}
+   certs/final/klb15_miss1_w1.json: VERIFIED roots=1 {'leaf': 1, 'finite': 0, 'split': 0, 'cases': 0, 'steps': 3, 'twin': 1}
+   certs/final/klb15_w_0002.json: VERIFIED roots=1 {'leaf': 346, 'finite': 0, 'split': 12, 'cases': 358, 'steps': 2479, 'rotb': 216, 'twin': 136}
+   certs/final/klb15_w_0009.json: VERIFIED roots=1 {'leaf': 1, 'finite': 0, 'split': 0, 'cases': 0, 'steps': 3, 'twin': 1}
+== C. Coverage of the 156 needed worlds
+   needed 156; covered by the 141 audited certificates: 141; total covered now: 145; missing: 11
+     MISSING ('P', 'S', 'P', 'P', 'S', 'P', 'P', 'S', 'P', 'P', 'S', 'P', 'P') (6, 7, 8, 3, 4, 5, 0, 1, 2, 11, -11, 9, 12)
+     MISSING ('P', 'P', 'P', 'S', 'P', 'P', 'S', 'P', 'P', 'P', 'P') (5, 6, 7, 2, 3, 4, 0, 1, 9, 8, 10)
+     MISSING ('P', 'S', 'P', 'P', 'S', 'P', 'P', 'S', 'P', 'P', 'P', 'P') (6, 7, 8, 3, 4, 5, 0, 1, 2, 10, 9, 11)
+     MISSING ('P', 'P', 'P', 'S', 'P', 'P', 'S', 'P', 'P', 'S', 'P', 'P') (8, 9, 10, 4, -4, 2, 5, 6, 7, 0, 1, 11)
+     MISSING ('P', 'P', 'P', 'S', 'P', 'P', 'P', 'P', 'S', 'P', 'P') (5, 6, 2, 3, 4, 0, 1, 9, -9, 7, 10)
+     MISSING ('P', 'S', 'P', 'P', 'P', 'P', 'S', 'P', 'P', 'S', 'P', 'P') (8, 9, 10, 4, 3, 5, 6, 7, 0, 1, 2, 11)
+     MISSING ('P', 'S', 'P', 'P', 'S', 'P', 'P', 'S', 'P', 'P', 'P') (6, 7, 8, 3, 4, 5, 0, 1, 2, 9, 10)
+     MISSING ('P', 'P', 'P', 'S', 'P', 'P', 'S', 'P', 'P', 'P', 'P') (8, 9, 4, -4, 2, 5, 6, 7, 0, 1, 10)
+     MISSING ('P', 'S', 'P', 'P', 'S', 'P', 'P', 'S', 'P', 'P', 'S', 'P', 'P') (9, 10, 11, 5, -5, 3, 6, 7, 8, 0, 1, 2, 12)
+     MISSING ('P', 'P', 'P', 'S', 'P', 'P', 'S', 'P', 'P', 'S', 'P', 'P') (5, 6, 7, 2, 3, 4, 0, 1, 10, -10, 8, 11)
+     MISSING ('P', 'P', 'S', 'P', 'P', 'S', 'P', 'P', 'S', 'P', 'P') (4, 5, 6, 1, 2, 3, 0, 9, -9, 7, 10)
+== D. Completeness of the 156-world list (needed worlds for n <= 21)
+   n=21 needed configs=2468 distinct needed worlds so far=156 (max points 9, max items 13) 2.5s
+   equal to the 156 list: True extra: 0 missing: 0
+== E. Mutation tests of the reversal / induction / segsplit rules
+   ALL OK
+== F. RL_b proof checks (Steps 1-3, walks M1-M4) on random/adversarial Dirac graphs
+   {'instances': 780, 'S1': 627507, 'S2': 627507, 'W_M4': 721, 'W_M4_FAIL': 0, 'S3': 65142}
+   {'instances': 1000, 'S1': 125062, 'S2': 125062, 'S3': 11642, 'W_M3': 473, 'W_M3_FAIL': 0, 'W_M2': 467, 'W_M2_FAIL': 0, 'W_M4': 669, 'W_M4_FAIL': 0, 'W_M1': 536, 'W_M1_FAIL': 0}
+== G. Conditional certificates for the remaining q worlds (verify_cert2.py, mode a2o: any reversal step = RL)
+   certs/final_rl/klbRL_w_0000.json: VERIFIED roots=1 {'leaf': 1131, 'finite': 0, 'split': 43, 'cases': 1191, 'steps': 10700, 'twin': 652, 'rotb': 1436}
+   certs/final_rl/klbRL_w_0001.json: VERIFIED roots=1 {'leaf': 1286, 'finite': 0, 'split': 50, 'cases': 1363, 'steps': 12120, 'rotb': 925, 'twin': 930}
+   certs/final_rl/klbRL_w_0003.json: VERIFIED roots=1 {'leaf': 1, 'finite': 0, 'split': 0, 'cases': 0, 'steps': 3, 'twin': 1}
+   certs/final_rl/klbRL_w_0003.json in mode a2os1 (only C empty or one vertex; unconditional for odd n): VERIFIED roots=1 {'leaf': 1, 'finite': 0, 'split': 0, 'cases': 0, 'steps': 3, 'twin': 1}
+== H. Coverage: unconditional (RL_b) and conditional on RL
+   needed 156; audited 141; unconditional (RL_b only) 145; with RL steps 148; missing 8
+     RL: klbRL_w_0000.json ('P', 'P', 'P', 'S', 'P', 'P', 'P', 'P', 'S', 'P', 'P') (5, 6, 2, 3, 4, 0, 1, 9, -9, 7, 10)
+     MISSING        ('P', 'P', 'P', 'S', 'P', 'P', 'S', 'P', 'P', 'P', 'P') (5, 6, 7, 2, 3, 4, 0, 1, 9, 8, 10)
+     RL: klbRL_w_0001.json ('P', 'P', 'P', 'S', 'P', 'P', 'S', 'P', 'P', 'P', 'P') (8, 9, 4, -4, 2, 5, 6, 7, 0, 1, 10)
+     MISSING        ('P', 'P', 'P', 'S', 'P', 'P', 'S', 'P', 'P', 'S', 'P', 'P') (5, 6, 7, 2, 3, 4, 0, 1, 10, -10, 8, 11)
+     MISSING        ('P', 'P', 'P', 'S', 'P', 'P', 'S', 'P', 'P', 'S', 'P', 'P') (8, 9, 10, 4, -4, 2, 5, 6, 7, 0, 1, 11)
+     MISSING        ('P', 'P', 'S', 'P', 'P', 'S', 'P', 'P', 'S', 'P', 'P') (4, 5, 6, 1, 2, 3, 0, 9, -9, 7, 10)
+     MISSING        ('P', 'S', 'P', 'P', 'P', 'P', 'S', 'P', 'P', 'S', 'P', 'P') (8, 9, 10, 4, 3, 5, 6, 7, 0, 1, 2, 11)
+     RL: klbRL_w_0003.json ('P', 'S', 'P', 'P', 'S', 'P', 'P', 'S', 'P', 'P', 'P') (6, 7, 8, 3, 4, 5, 0, 1, 2, 9, 10)
+     MISSING        ('P', 'S', 'P', 'P', 'S', 'P', 'P', 'S', 'P', 'P', 'P', 'P') (6, 7, 8, 3, 4, 5, 0, 1, 2, 10, 9, 11)
+     MISSING        ('P', 'S', 'P', 'P', 'S', 'P', 'P', 'S', 'P', 'P', 'S', 'P', 'P') (6, 7, 8, 3, 4, 5, 0, 1, 2, 11, -11, 9, 12)
+     MISSING        ('P', 'S', 'P', 'P', 'S', 'P', 'P', 'S', 'P', 'P', 'S', 'P', 'P') (9, 10, 11, 5, -5, 3, 6, 7, 8, 0, 1, 2, 12)
+== I. Whole-world runs with full RL steps (depth 4; logs/w4_summary.log, logs/w4m_summary.log)
+   w_0001 d4 rc=0 1678s world 0: PROVED depth 4 (leafcalls 19142687 splits 136037315 nodes 150312 evict 2947405)
+   w_0007 d4 rc=124 2400s 
+   w_0004 d4 rc=124 2400s 
+   w_0007 d4 rc=137 6221s 
+   w_0011 d4 rc=137 8106s 
+   w_0010 d4 rc=137 8949s 
+   w_0008 d4 rc=137 9281s 
+   w_0004 d4 rc=137 8362s 
+   w_0005 d4 rc=137 10248s 
+   w_0006 d4 rc=0 10301s world 0: FAIL depth -1 (leafcalls 108273735 splits 701210207 nodes 654253 evict 91496535
+   w_0012 d4 rc=124 10659s 
