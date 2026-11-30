@@ -1,0 +1,11 @@
+K~rMEF?oM?W@ pat=01/01/01/01,c=4,r=2
+K~rMEF?oL?S@ pat=01/01/01/02,c=4,r=2
+K~rMEF?oH_E@ pat=01/01/01/23,c=4,r=2
+K~rMEE_gL?S@ pat=01/01/02/02,c=4,r=2
+K~rMEE_gK_Q@ pat=01/01/02/03,c=4,r=2
+K~rMEE_gJ?K@ pat=01/01/02/12,c=4,r=2
+K~rMEE_gI_I@ pat=01/01/02/13,c=4,r=2
+K~rMEE_gH_E@ pat=01/01/02/23,c=4,r=2
+K~rMECoKH_E@ pat=01/01/23/23,c=4,r=2
+K~rLDEOcJ?K@ pat=01/02/03/12,c=4,r=2
+K~rLDDOSH_E@ pat=01/02/13/23,c=4,r=2

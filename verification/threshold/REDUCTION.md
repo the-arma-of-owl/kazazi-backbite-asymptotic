@@ -151,6 +151,28 @@ Witnesses, verified by `code/rgx`:
 - n = 10, δ = 2: `Ih[JZS@yw`, components 144 and 4.
 - n = 14, δ = 3: `MxCXwCBKxc_@?B{f_`, components 3264 and 64. It is Hamiltonian, and it consists of a 6-vertex dense core with four 2-vertex "ears".
 
+**Lower bound for every n: h(n) ≥ ⌊(n−2)/4⌋ for n ≥ 10.**
+
+*Construction (V–V ears).* Take the core K_6 on {0,…,5} and four disjoint cliques E01, E02, E34 and E35 of sizes r_1, …, r_4 ≥ 1, with Σr_i = n−6. Every vertex of E_xy is joined to x and y. Then:
+
+- the graph is Hamiltonian, by the cycle 0 E01 1 4 E34 3 E35 5 2 E02 0;
+- δ = min r_i + 1.
+
+The family Φ of Hamiltonian paths of the form [E01] 1 2 [E02] 0 3 [E34] 4 5 [E35] is closed under backbites. Here each ear may be in any internal order, and each half may be swapped, as in [E02] 2 1 [E01] 0 and 3 [E35] 5 4 [E34].
+
+*Why Φ is closed.* An endpoint u ∈ E01 has N(u) = E01 ∪ {0,1}, and all of these vertices lie in the first block. The three possible targets act as follows:
+
+- a target in E01 or the target 1 reorders the ear;
+- the target 0 swaps the half.
+
+The back end is symmetric.
+
+The paths C−e are not in Φ, so R is disconnected, and the small component has 4·∏r_i! paths. Choosing min r_i = ⌊(n−6)/4⌋ gives δ = ⌊(n−2)/4⌋.
+
+This is verified with `code/rgxb` (a version of rgx for n ≤ 24) for all ear vectors with n = 10–18 and for (4,4,4,4) at n = 22. See `data/ears/`.
+
+**For 10 ≤ n ≤ 14 the bound is exact: h(n) = ⌊(n−2)/4⌋.**
+
 Consistency with the exhaustive data:
 
 - n = 10: there are 267 Hamiltonian disconnected graphs, all with δ = 2.
@@ -269,6 +291,13 @@ The lower bounds come from these examples, each verified by `rgx -m comp`:
 - **n = 11, δ = 3** (exhaustive): 453 disconnected graphs, all with a cut vertex. This agrees with t(11) = 4 and with h(11) = 2.
 - **n = 12, δ ≥ 4 with 24–28 edges** (exhaustive): all 81,961,038 graphs are connected.
 - **n = 12, δ ≥ 5** (a partial exhaustive run: 214 of 2000 geng shards, 868,076,032 graphs): all connected. The full run needs about 15 CPU-hours.
+- **Hamiltonian bound h(n), checked on sparse classes** (exhaustive over each class; each disconnected graph found is tested for a Hamiltonian cycle by an independent DP, `code/nonham`):
+  - n = 12, δ ≥ 3, 18–22 edges: 6,706,593 graphs. 3,017 are disconnected, all non-Hamiltonian.
+  - n = 13, δ ≥ 3, 20–22 edges: 1,750,178 graphs. 3,066 are disconnected, all non-Hamiltonian.
+  - n = 14, δ ≥ 4, 28 edges: 88,193 graphs. None is disconnected.
+
+  These agree with h(12) = h(13) = 2 and h(14) = 3; see `logs/hamcheck/summary.txt`.
+- **Completeness of the type lists, sampled independently.** `code/typesample.py` builds random graphs of each type with separate code: random connected components and random attachments subject to δ ≥ d. Every sample, after labelg canonicalisation, occurs in the enumerated list; see `logs/typesample_check.log`.
 
 `rgc` is exact and works in three stages:
 

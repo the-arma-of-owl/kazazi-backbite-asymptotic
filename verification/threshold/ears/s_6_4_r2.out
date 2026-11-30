@@ -1,0 +1,6 @@
+M~~}EF?oL?S@c?c?_ pat=01/01/02/03,c=6,r=2 n=14 delta=3 hp=128 comps=2 sizes: 64 64
+M~~}EF?oL?S@S?S?_ pat=01/01/02/13,c=6,r=2 n=14 delta=3 hp=192 comps=2 sizes: 96 96
+M~~}EF?oH_E@K?K?_ pat=01/01/23/23,c=6,r=2 n=14 delta=3 hp=512 comps=8 sizes: 64 64 64 64 64 64 64 64
+M~~}EF?oH_E@I?I?_ pat=01/01/23/24,c=6,r=2 n=14 delta=3 hp=1280 comps=5 sizes: 1024 64 64 64 64
+M~~}EE_gK_Q@a?a?_ pat=01/02/03/04,c=6,r=2 n=14 delta=3 hp=384 comps=6 sizes: 64 64 64 64 64 64
+M~~}EE_gGoB@D?D?_ pat=01/02/34/35,c=6,r=2 n=14 delta=3 hp=3328 comps=2 sizes: 3264 64

@@ -1,0 +1,17 @@
+L~~EMB@oE?w?o@ pat=01/01/01/01,c=5,r=2
+L~~EMB@oE?s?g@ pat=01/01/01/02,c=5,r=2
+L~~EMB@oE?e?K@ pat=01/01/01/23,c=5,r=2
+L~~EMB@gD?s?g@ pat=01/01/02/02,c=5,r=2
+L~~EMB@gD?q?c@ pat=01/01/02/03,c=5,r=2
+L~~EMB@gD?k?W@ pat=01/01/02/12,c=5,r=2
+L~~EMB@gD?i?S@ pat=01/01/02/13,c=5,r=2
+L~~EMB@gD?e?K@ pat=01/01/02/23,c=5,r=2
+L~~EMB@gD?b?E@ pat=01/01/02/34,c=5,r=2
+L~~EMB@K@_e?K@ pat=01/01/23/23,c=5,r=2
+L~~EMB@K@_d?I@ pat=01/01/23/24,c=5,r=2
+L~~ELA`cC_p?a@ pat=01/02/03/04,c=5,r=2
+L~~ELA`cC_k?W@ pat=01/02/03/12,c=5,r=2
+L~~ELA`cC_h?Q@ pat=01/02/03/14,c=5,r=2
+L~~ELA`WB?b?E@ pat=01/02/12/34,c=5,r=2
+L~~ELA`SA_e?K@ pat=01/02/13/23,c=5,r=2
+L~~ELA`SA_d?I@ pat=01/02/13/24,c=5,r=2
